@@ -1,0 +1,106 @@
+%PDF-1.4
+% synthetic fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 926 >>
+stream
+BT
+/F1 8 Tf
+50 760 Td
+12 TL
+(ZERODHA KITE HOLDINGS - CONSOLIDATED CONSOLE STATEMENT) Tj
+T*
+(Client: Rohan Sharma | Client code: XX00AB | As of 15-Nov-2026) Tj
+T*
+(Values in INR. Holdings are illustrative; statement layout is synthetic.) Tj
+T*
+() Tj
+T*
+(Instrument      Qty.   Avg. cost    LTP          Cur. val       P&L        Net chg.) Tj
+T*
+(-----------------------------------------------------------------------------------) Tj
+T*
+(HDFCBANK        84     1,421.50     1,712.00     1,43,808.00   24,402.00  +20.44%) Tj
+T*
+(ICICIBANK       55       986.00     1,310.00       72,050.00   17,820.00  +32.85%) Tj
+T*
+(INFY            31     1,480.00     1,805.00       55,955.00   10,075.00  +21.96%) Tj
+T*
+() Tj
+T*
+(Day change and net change may be signed percentage strings in the source export.) Tj
+T*
+(Header labels can wrap or shift when copied from a narrow console view.) Tj
+ET
+BT
+/F1 8 Tf
+500 24 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 782 >>
+stream
+BT
+/F1 8 Tf
+50 760 Td
+12 TL
+(ZERODHA KITE HOLDINGS - CONTINUED) Tj
+T*
+(Client: Rohan Sharma | Client code: XX00AB | As of 15-Nov-2026) Tj
+T*
+() Tj
+T*
+(Instrument      Qty.   Avg. cost    LTP          Cur. val       P&L        Net chg.) Tj
+T*
+(-----------------------------------------------------------------------------------) Tj
+T*
+(TCS             10     3,455.00     4,030.00       40,300.00    5,750.00  +16.64%) Tj
+T*
+(RELIANCE        22     2,520.00     6,601.39     1,45,230.50   89,790.50  +162.02%) Tj
+T*
+(ITC            125       415.00       481.00       60,125.00    8,250.00  +15.90%) Tj
+T*
+() Tj
+T*
+(Total market value: INR 5,17,468.50) Tj
+T*
+(Source: console holdings statement; values shown before taxes or charges.) Tj
+ET
+BT
+/F1 8 Tf
+500 24 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000029 00000 n 
+0000000078 00000 n 
+0000000141 00000 n 
+0000000267 00000 n 
+0000001243 00000 n 
+0000001369 00000 n 
+0000002201 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2269
+%%EOF

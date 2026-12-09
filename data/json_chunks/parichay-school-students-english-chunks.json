@@ -1,0 +1,5799 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "parichay-school-students-english",
+    "source_pdf": "parichay-school-students-english.pdf",
+    "source_job_id": "pjb-ptjhd3oe0le2inxene5vtccynk20",
+    "source_page_count": 37,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 111,
+  "chunks": [
+    {
+      "chunk_id": "parichay-school-students-english:00001",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00002",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: traffic light with text Soch kar, Samajh kar, Invest kar\n\nicon: financial literacy illustration with bank building, wallet, credit cards, coins, phone, computer, 24/7 service, and people",
+      "token_count_estimate": 48,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [
+        "|| PARICHAY ||"
+      ],
+      "section_path_details": [
+        {
+          "heading": "|| PARICHAY ||",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 1,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00003",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Building a strong foundation for your life goals",
+      "token_count_estimate": 12,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [
+        "|| PARICHAY ||",
+        "Introduction to Financial Literacy",
+        "Program"
+      ],
+      "section_path_details": [
+        {
+          "heading": "|| PARICHAY ||",
+          "original_level": 1
+        },
+        {
+          "heading": "Introduction to Financial Literacy",
+          "original_level": 2
+        },
+        {
+          "heading": "Program",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00004",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- This presentation is prepared to provide information related to securities market for education and awareness purposes only, to the public. The information provided is of a general nature and is not intended to be professional advice, to any user. You may seek appropriate professional advice from a qualified person to suit your individual circumstances.\n- It does not intend to promote any product/ service or provide any advice on particular stocks, trading strategies, etc.\n- The copyright in the presentation is owned by NSE. Any unauthorized use in any manner or sharing or recording of the presentation in any form is strictly prohibited. Unless authorized below, nothing in the presentation shall be copied, circulated, reproduced, distributed, downloaded, displayed or transmitted in any form or by any means without the prior written permission of NSE.\n- We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the information provided. In no event will NSE, its officers or employees be liable for any unauthorized use, decision made, or action taken in reliance on the information provided in the presentation or for any consequential, special or similar damages, even if advised of the possibility of such damages",
+      "token_count_estimate": 335,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00005",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00006",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "1. **The 6 Pillars of Financial Literacy**\n2. **Needs v/s Wants v/s Desire**\n3. **50 -30-20 Rule**\n4. **Sutras of Investing**\n5. **Mutual Funds**\n6. **Types of frauds and how to avoid them**",
+      "token_count_estimate": 70,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "AGENDA"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AGENDA",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": true,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00007",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "AGENDA"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AGENDA",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00008",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "“Money doesn’t buy happiness; money buy choices . It is what you do with those choices that makes you happy”\n\n“If you buy things that you do not need, soon you will have to sell things that you need”.\n\nMoney is a medium of exchange. - Enables trade and commerce. It is essential for meeting basic needs and achieving aspirations.\n\nHence, it is important to manage money.\n\nlogo: NSE",
+      "token_count_estimate": 96,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Money"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Money",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00009",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    P1[\"1 Income\"] --- P2[\"2 Expense\"] --- P3[\"3 Tracking and\"] --- P4[\"4 Saving\"] --- P5[\"5 Investing\"] --- P6[\"6 Debt\"]\n```",
+      "token_count_estimate": 67,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "The 6 Pillars of Financial Literacy"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The 6 Pillars of Financial Literacy",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00010",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: money bag with rupee symbol and coins\n\n**Income**\n\nphoto: hand using a calculator and pen\n\n**Expense**\n\nphoto: hand writing on a document with a pen\n\n**Tracking and**\n\nphoto: hand placing coins into a glass jar\n\n**Saving**\n\nphoto: hand holding a laptop showing a stock market chart\n\n**Investing**\n\nphoto: money bag labeled DEBT\n\n**Debt**\n\nlogo: NSE",
+      "token_count_estimate": 89,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "The 6 Pillars of Financial Literacy"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The 6 Pillars of Financial Literacy",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00011",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Money bag with rupee symbol and coins",
+      "token_count_estimate": 11,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Income"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Income",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00012",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Active income icon",
+      "token_count_estimate": 6,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Income",
+        "Money earned from various sources.",
+        "Two types of income"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Income",
+          "original_level": 1
+        },
+        {
+          "heading": "Money earned from various sources.",
+          "original_level": 2
+        },
+        {
+          "heading": "Two types of income",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00013",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "What one gets by working and deploying their time and skills.\n\nicon: Salary icon **Salary**\n\nicon: Professional fees icon **Professional Fees**\n\nicon: Business income icon **Business Income**\n\nicon: Passive income icon",
+      "token_count_estimate": 55,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Income",
+        "Money earned from various sources.",
+        "Active income"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Income",
+          "original_level": 1
+        },
+        {
+          "heading": "Money earned from various sources.",
+          "original_level": 2
+        },
+        {
+          "heading": "Active income",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00014",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "The income from investments. Keeps accruing even when one takes a break or even in retirement.\n\nicon: Dividends icon **Dividends**\n\nicon: Interest icon **Interest**\n\nicon: Rent icon **Rent**\n\nlogo: NSE",
+      "token_count_estimate": 51,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Income",
+        "Money earned from various sources.",
+        "Passive income"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Income",
+          "original_level": 1
+        },
+        {
+          "heading": "Money earned from various sources.",
+          "original_level": 2
+        },
+        {
+          "heading": "Passive income",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 17,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00015",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Person typing on a computer keyboard with coins in the foreground",
+      "token_count_estimate": 18,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Expenses"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Expenses",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00016",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"Mandatory or non-discretionary expenses\"]\n    B[\"Two Types of Expenses\"]\n    C[\"Discretionary expenses\"]\n    A -.-> B\n    B -.-> C\n```",
+      "token_count_estimate": 48,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Expenses",
+        "Expenditure - Money spent on various items"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Expenses",
+          "original_level": 1
+        },
+        {
+          "heading": "Expenditure - Money spent on various items",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00017",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Mandatory or non-discretionary expenses**\n\nexpenses that every family must incur, largely on basic needs.\n\n**Money spent towards needs and responsibilities**\n\n**Two Types of Expenses**\n\n**Discretionary expenses**\n\nexpenses relate to wants and desires.\n\n**Money spent towards wants and desires**\n\nlogo: NSE",
+      "token_count_estimate": 77,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Expenses",
+        "Expenditure - Money spent on various items"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Expenses",
+          "original_level": 1
+        },
+        {
+          "heading": "Expenditure - Money spent on various items",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00018",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Essential for our survival and well-being. Food, a roof over the head, water, clothing, and healthcare. It is not possible to live without these.",
+      "token_count_estimate": 37,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Needs vs Wants vs Desires",
+        "Needs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants vs Desires",
+          "original_level": 1
+        },
+        {
+          "heading": "Needs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00019",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    subgraph L [\"Needs\"]\n        A[\"Functional Need\"]\n        B[\"NEEDS\"]\n    end\n    subgraph M [\"Wants\"]\n        C[\"WANTS\"]\n        D[\"Physical Benefit\"]\n    end\n    subgraph R [\"Desires\"]\n        E[\"Emotional Satisfaction\"]\n        F[\"DESIRES\"]\n    end\n    A --- B\n    B --- C\n    C --- D\n    C --- E\n    E --- F\n```",
+      "token_count_estimate": 97,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Needs vs Wants vs Desires",
+        "Needs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants vs Desires",
+          "original_level": 1
+        },
+        {
+          "heading": "Needs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00020",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Wants:**\nOnce the needs are met, we strive for things beyond those, for things that are not essential for our survival but enhance the quality of life. Entertainment, travel, and luxury items.",
+      "token_count_estimate": 49,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Needs vs Wants vs Desires",
+        "Needs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants vs Desires",
+          "original_level": 1
+        },
+        {
+          "heading": "Needs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.781
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00021",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "The big difference between wants and desires could be in the form of affordability.\n\nUnderstanding the difference helps prioritise the allocation of money first towards needs and then towards wants and desires.\n\nlogo: NSE",
+      "token_count_estimate": 56,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Needs vs Wants vs Desires",
+        "Desires:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants vs Desires",
+          "original_level": 1
+        },
+        {
+          "heading": "Desires:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00022",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Win with prioritization | Urgent                                                          | Not Urgent                                               |\n| ----------------------- | --------------------------------------------------------------- | -------------------------------------------------------- |\n| Important               | I. Urgent and important as well Action: Need to do now          | II. Important but not urgent Action: Plan to do it later |\n| Not Important           | III. Urgent but not important Action: Do it if cash flows allow | IV. Nethier urgent nor important Action: Ignore          |",
+      "token_count_estimate": 216,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Needs vs Wants"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Win with prioritization",
+          "Urgent",
+          "Not Urgent"
+        ],
+        [
+          "Important",
+          "I. Urgent and important as well Action: Need to do now",
+          "II. Important but not urgent Action: Plan to do it later"
+        ],
+        [
+          "Not Important",
+          "III. Urgent but not important Action: Do it if cash flows allow",
+          "IV. Nethier urgent nor important Action: Ignore"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00023",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Demand<br/>Shawl for Mr. Singh's mother<br/>Sahil's Cycle | Urgent Important<br/>Y<br/>N | Important Action<br/>Y<br/>Y | Action<br/>Buy<br/>Plan for later                         |\n| --------------------------------------------------------- | ---------------------------- | ---------------------------- | --------------------------------------------------------- |\n| Rohan's new videogame                                     | N                            | N                            | Don't buy                                                 |\n| Marriage gift for common friend                           | Y                            | N                            | Buy a less expensive gift to the extent cash flows permit |\n| House decoration                                          | N                            | N                            | Ignore                                                    |",
+      "token_count_estimate": 287,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Needs vs Wants"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Demand<br/>Shawl for Mr. Singh's mother<br/>Sahil's Cycle",
+          "Urgent Important<br/>Y<br/>N",
+          "Important Action<br/>Y<br/>Y",
+          "Action<br/>Buy<br/>Plan for later"
+        ],
+        [
+          "Rohan's new videogame",
+          "N",
+          "N",
+          "Don't buy"
+        ],
+        [
+          "Marriage gift for common friend",
+          "Y",
+          "N",
+          "Buy a less expensive gift to the extent cash flows permit"
+        ],
+        [
+          "House decoration",
+          "N",
+          "N",
+          "Ignore"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00024",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Needs vs Wants"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Needs vs Wants",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00025",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Hand holding a pen over a document with a calculator in the background\n\nicon: Hand holding a coin with arrows\n\nThe first step in managing your income and expenses is to create a budget.\n\nicon: Person holding a lightbulb\n\nA budget is a proactive and realistic plan that outlines ALL your spending each month.\n\nicon: Hand holding gears with a rupee coin\n\nMake a list of all your income sources and expenses.\n\nicon: Wallet with an arrow\n\nThen, subtract your expenses from your income to see how much money you have left over.\n\nicon: Hand holding a gear with a rupee symbol\n\nIn fact, you can be making good money and can still end up broke because you don’t know how to manage it.\n\nlogo: NSE",
+      "token_count_estimate": 174,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Budgeting"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Budgeting",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00026",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: basket of groceries\n\n**50%**",
+      "token_count_estimate": 11,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "50-30-20 rule",
+        "The 50/30/20 Budgeting Rule"
+      ],
+      "section_path_details": [
+        {
+          "heading": "50-30-20 rule",
+          "original_level": 1
+        },
+        {
+          "heading": "The 50/30/20 Budgeting Rule",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00027",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Groceries\n\nUtilities\n\nHousing\n\nHealth insurance\n\nicon: shopping bags\n\n**30%**",
+      "token_count_estimate": 20,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "50-30-20 rule",
+        "The 50/30/20 Budgeting Rule",
+        "Needs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "50-30-20 rule",
+          "original_level": 1
+        },
+        {
+          "heading": "The 50/30/20 Budgeting Rule",
+          "original_level": 2
+        },
+        {
+          "heading": "Needs",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00028",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Shopping\n\nDining Out\n\nHobbies\n\nicon: hand holding a rupee coin\n\n**20%**",
+      "token_count_estimate": 18,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "50-30-20 rule",
+        "The 50/30/20 Budgeting Rule",
+        "Wants"
+      ],
+      "section_path_details": [
+        {
+          "heading": "50-30-20 rule",
+          "original_level": 1
+        },
+        {
+          "heading": "The 50/30/20 Budgeting Rule",
+          "original_level": 2
+        },
+        {
+          "heading": "Wants",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 16,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00029",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: pie chart\n\nCategorize the pocket money you receive into needs, wants, and savings. The spending threshold for each category should be **50%**, **30%, and 20%** respectively.\n\nicon: hierarchy with rupee symbol\n\nFor example, if you get pocket money of **Rs 1000** per month, you will allocate **Rs 500** to your needs, **Rs 300** to your wants, and **Rs 200** to your savings and investments.\n\nlogo: NSE",
+      "token_count_estimate": 108,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "50-30-20 rule",
+        "The 50/30/20 Budgeting Rule",
+        "Savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "50-30-20 rule",
+          "original_level": 1
+        },
+        {
+          "heading": "The 50/30/20 Budgeting Rule",
+          "original_level": 2
+        },
+        {
+          "heading": "Savings",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 22,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00030",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Salary is a form of Active income or Passive income ?** icon: document with envelope and ₹ symbol\n\n**Give one example of Passive income?** icon: hand holding coins\n\n**Rent is a Discretionary expenses or Nondiscretionary expenses?** icon: RENT sign\n\n**The first step in managing your income and expenses is to create a___** icon: hand holding a coin with arrows\n\n**What is the difference between wants and desires?** icon: double arrows\n\n**What is the 50, 20, 30 rule?** icon: pie chart\n\nlogo: NSE",
+      "token_count_estimate": 125,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Test your understanding"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00031",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: hand dropping a coin into a glass jar filled with coins\n\nicon: rising stack of coins with an upward arrow",
+      "token_count_estimate": 28,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Savings",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00032",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Earnings from work or investments.\n\nicon: hand holding a coin with rupee symbol",
+      "token_count_estimate": 20,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Savings",
+        "Income:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Savings",
+          "original_level": 1
+        },
+        {
+          "heading": "Income:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00033",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Portion of income set aside in a bank account to meet future expenses.\n\nBut, if Saving and Investing both mean putting money aside for future consumption, what’s the difference?",
+      "token_count_estimate": 45,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Savings",
+        "Saving:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Savings",
+          "original_level": 1
+        },
+        {
+          "heading": "Saving:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00034",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "|      | SAVINGS                                                                                                                                                                                | INVESTING                                                                                                                           |\n| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |\n| Pros | ▪ What does money mean to you? ▪ Helps meet short-term expenses like buying groceries, or goals such as purchasing a new phone, or going on a vacation. ▪ What does money mean to you? | ▪ Can earn higher returns than savings ▪ Can help achieve long-term financial goals ▪ Several options to diversify help reduce risk |\n| cons | ▪ Much lower yields compared to other options ▪ Does not help to beat inflation                                                                                                        | ▪ Subject to a risk of loss, especially in the short-run                                                                            |",
+      "token_count_estimate": 432,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Savings",
+        "Saving:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Savings",
+          "original_level": 1
+        },
+        {
+          "heading": "Saving:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 10,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "",
+          "SAVINGS",
+          "INVESTING"
+        ],
+        [
+          "Pros",
+          "▪ What does money mean to you? ▪ Helps meet short-term expenses like buying groceries, or goals such as purchasing a new phone, or going on a vacation. ▪ What does money mean to you?",
+          "▪ Can earn higher returns than savings ▪ Can help achieve long-term financial goals ▪ Several options to diversify help reduce risk"
+        ],
+        [
+          "cons",
+          "▪ Much lower yields compared to other options ▪ Does not help to beat inflation",
+          "▪ Subject to a risk of loss, especially in the short-run"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00035",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Savings",
+        "Saving:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Savings",
+          "original_level": 1
+        },
+        {
+          "heading": "Saving:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00036",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: person looking at a laptop showing a stock market chart\n\nicon: budgeting with document, pencil, calculator and rupee coin\n\n**Create a budget**\n\nicon: cutting a receipt with a knife and rupee coin\n\n**Cut unnecessary expenses**\n\nicon: wallet with rupee coin and upward arrow\n\n**Prioritize your expenses**\n\nicon: first aid kit with rupee coin\n\n**Save for emergencies**\n\nicon: clock, rising bar chart and upward arrow\n\n**Invest for the future (The 6 Sutras)**\n\nlogo: NSE",
+      "token_count_estimate": 119,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00037",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Investing is a way to grow your money over time by putting it to work in financial instruments such as stocks, bonds, and mutual funds. Investing involves taking on some risk, but it also has the potential to earn higher returns over the long term.\n\nlogo: NSE",
+      "token_count_estimate": 65,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "What is more important? (Savings or Investment)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is more important? (Savings or Investment)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00038",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: hand dropping coins into a glass jar",
+      "token_count_estimate": 11,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Illustration: Savings Vs. Investment",
+        "Savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Illustration: Savings Vs. Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Savings",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00039",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "|          | Savings at 4% p.a. |\n| -------- | ------------------ |\n| 5 Years  | ₹ 33,259.99        |\n| 10 Years | ₹ 73,870.32        |\n| 15 Years | ₹ 1,83,998.60      |",
+      "token_count_estimate": 75,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Illustration: Savings Vs. Investment",
+        "Savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Illustration: Savings Vs. Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Savings",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "",
+          "Savings at 4% p.a."
+        ],
+        [
+          "5 Years",
+          "₹ 33,259.99"
+        ],
+        [
+          "10 Years",
+          "₹ 73,870.32"
+        ],
+        [
+          "15 Years",
+          "₹ 1,83,998.60"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00040",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: hand holding a glowing upward arrow over a candlestick chart",
+      "token_count_estimate": 17,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Illustration: Savings Vs. Investment",
+        "Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Illustration: Savings Vs. Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00041",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "|          | Investments at 12% p.a. |\n| -------- | ----------------------- |\n| 5 Years  | ₹ 41,243.18             |\n| 10 Years | ₹ 1,16,169.54           |\n| 15 Years | ₹ 4,99,573.96           |",
+      "token_count_estimate": 82,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Illustration: Savings Vs. Investment",
+        "Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Illustration: Savings Vs. Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 8,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "",
+          "Investments at 12% p.a."
+        ],
+        [
+          "5 Years",
+          "₹ 41,243.18"
+        ],
+        [
+          "10 Years",
+          "₹ 1,16,169.54"
+        ],
+        [
+          "15 Years",
+          "₹ 4,99,573.96"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00042",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE\n\nlogo: **DID YOU** **KNOW?**",
+      "token_count_estimate": 17,
+      "page_start": 16,
+      "page_end": 17,
+      "section_path": [
+        "Illustration: Savings Vs. Investment",
+        "Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Illustration: Savings Vs. Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00043",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- Raj’s grandparents bought a house for Rs. 50,000 in the 1970s. It costs Rs. 9.5 crores to buy the same house today!\n- Do you remember how much these things cost 10 years ago? Bread | Milk | Eggs | Tea\n- What do these things cost now? How has the cost of living changed for you over the years?",
+      "token_count_estimate": 74,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Money Loses Value Over Time..."
+      ],
+      "section_path_details": [
+        {
+          "heading": "Money Loses Value Over Time...",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00044",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "It can also affect our savings. If **inflation is 7%**, but your savings account only pays you an **interest of 3%**, is your money growing to meet the prices of things you buy?\n\nlogo: NSE",
+      "token_count_estimate": 50,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Money Loses Value Over Time...",
+        "Inflation is the general rise in prices over time, eroding purchasing power."
+      ],
+      "section_path_details": [
+        {
+          "heading": "Money Loses Value Over Time...",
+          "original_level": 1
+        },
+        {
+          "heading": "Inflation is the general rise in prices over time, eroding purchasing power.",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00045",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Two circular images of white rice in wooden spoons on a wooden board, with a dashed orange line connecting them\n\n**2021**\n\nicon: Orange price tag reading 2kg rice ₹100\n\n**2024**\n\nicon: Dark blue price tag reading 1.5kg rice ₹100",
+      "token_count_estimate": 59,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Impact of inflation on value of money"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Impact of inflation on value of money",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.581
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00046",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Impact of inflation on value of money",
+        "Inflation reduces the value of money."
+      ],
+      "section_path_details": [
+        {
+          "heading": "Impact of inflation on value of money",
+          "original_level": 1
+        },
+        {
+          "heading": "Inflation reduces the value of money.",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00047",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Period    | Cost of Living (per month) |\n| --------- | -------------------------- |\n| Base Year | 50,000                     |\n| 5 Years   | 66,911                     |\n| 10 Years  | 89,542                     |\n| 15 Years  | 119828                     |\n| 20 Years  | 160357                     |",
+      "token_count_estimate": 85,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Inflation & its impact on savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Inflation & its impact on savings",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [chart, image, paragraph_title, footer, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "Period",
+          "Cost of Living (per month)"
+        ],
+        [
+          "Base Year",
+          "50,000"
+        ],
+        [
+          "5 Years",
+          "66,911"
+        ],
+        [
+          "10 Years",
+          "89,542"
+        ],
+        [
+          "15 Years",
+          "119828"
+        ],
+        [
+          "20 Years",
+          "160357"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00048",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Period    | Value of Money |\n| --------- | -------------- |\n| Base Year | 150000         |\n| 5 Years   | 74,725.82      |\n| 10 Years  | 55,839.48      |\n| 15 Years  | 41,726.51      |\n| 20 Years  | 31,180.47      |",
+      "token_count_estimate": 79,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Inflation & its impact on savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Inflation & its impact on savings",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [chart, image, paragraph_title, footer, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "Period",
+          "Value of Money"
+        ],
+        [
+          "Base Year",
+          "150000"
+        ],
+        [
+          "5 Years",
+          "74,725.82"
+        ],
+        [
+          "10 Years",
+          "55,839.48"
+        ],
+        [
+          "15 Years",
+          "41,726.51"
+        ],
+        [
+          "20 Years",
+          "31,180.47"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00049",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Inflation assumed @ 6% p.a.**\n\n**Cost of living increases year on year due to inflation. Money value reduces due to the same impact**\n\nlogo: NSE",
+      "token_count_estimate": 39,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Inflation & its impact on savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Inflation & its impact on savings",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00050",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: orange speech bubble\n\n**\"Compound interest is the eighth wonder of the world.\"**\nAlbert Einstein.",
+      "token_count_estimate": 26,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "The power of compounding"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The power of compounding",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00051",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Earning returns on reinvested earnings i.e. you earn an interest on your principal amount and earn an interest on the interest accumulated too!",
+      "token_count_estimate": 36,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "The power of compounding",
+        "What is compounding?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The power of compounding",
+          "original_level": 1
+        },
+        {
+          "heading": "What is compounding?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00052",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Earning returns on reinvested earnings i.e. you earn an interest on your principal amount and earn an interest on the interest accumulated too!",
+      "token_count_estimate": 36,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "The power of compounding",
+        "What is compounding?",
+        "Example"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The power of compounding",
+          "original_level": 1
+        },
+        {
+          "heading": "What is compounding?",
+          "original_level": 2
+        },
+        {
+          "heading": "Example",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00053",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Years | Value          |\n| ----- | -------------- |\n| 1     | ₹ 1,12,682.50  |\n| 3     | ₹ 1,43,076.88  |\n| 5     | ₹ 1,81,669.67  |\n| 7     | ₹ 2,30,672.27  |\n| 10    | ₹ 3,30,038.69  |\n| 15    | ₹ 5,99,580.20  |\n| 20    | ₹ 10,89,255.37 |",
+      "token_count_estimate": 111,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "The power of compounding",
+        "What is compounding?",
+        "Example"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The power of compounding",
+          "original_level": 1
+        },
+        {
+          "heading": "What is compounding?",
+          "original_level": 2
+        },
+        {
+          "heading": "Example",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Years' expects datetime, got '1' in row 1"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "Years",
+          "Value"
+        ],
+        [
+          "1",
+          "₹ 1,12,682.50"
+        ],
+        [
+          "3",
+          "₹ 1,43,076.88"
+        ],
+        [
+          "5",
+          "₹ 1,81,669.67"
+        ],
+        [
+          "7",
+          "₹ 2,30,672.27"
+        ],
+        [
+          "10",
+          "₹ 3,30,038.69"
+        ],
+        [
+          "15",
+          "₹ 5,99,580.20"
+        ],
+        [
+          "20",
+          "₹ 10,89,255.37"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00054",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**The longer you stay invested, the more your money can grow!**\n\nlogo: NSE",
+      "token_count_estimate": 20,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "The power of compounding",
+        "What is compounding?",
+        "Example"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The power of compounding",
+          "original_level": 1
+        },
+        {
+          "heading": "What is compounding?",
+          "original_level": 2
+        },
+        {
+          "heading": "Example",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00055",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Point        | Corpus (₹ Crores) | Time label | Notes |\n| ------------ | ----------------- | ---------- | ----- |\n| Start        | 0                 |            | 8Y 3M |\n| ₹ 50 Lakhs   | 0.5               | 8Y 3M      |       |\n| ₹ 1.0 Crores | 1.0               | 12Y 4M     | 4Y 1M |\n| ₹ 1.5 Crores | 1.5               | 15Y 1M     | 2Y 9M |\n| ₹ 2.0 Crores | 2.0               | 17Y 1M     | 1Y 8M |\n| ₹ 2.5 Crores | 2.5               | 18Y 9M     | 1Y 4M |\n| ₹ 3.0 Crores | 3.0               | 20Y 1M     | 1Y 3M |\n| ₹ 3.5 Crores | 3.5               | 21Y 4M     | 1Y 0M |\n| ₹ 4.0 Crores | 4.0               | 22Y 4M     | 11 M  |\n| ₹ 4.5 Crores | 4.5               | 23Y 3M     | 10 M  |\n| ₹ 5.0 Crores | 5.0               | 24Y 1M     |       |",
+      "token_count_estimate": 236,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "The Power Of Compounding - Slowly & Then Suddenly",
+        "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Compounding - Slowly & Then Suddenly",
+          "original_level": 1
+        },
+        {
+          "heading": "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Time label' expects datetime, got '8Y 3M' in row 2"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, footer, key-value-region, chart] but no table/form"
+        },
+        {
+          "type": "possible_merged_columns",
+          "details": "col 2 'Time label': 10/10 (100%) have interior whitespace"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Point",
+          "Corpus (₹ Crores)",
+          "Time label",
+          "Notes"
+        ],
+        [
+          "Start",
+          "0",
+          "",
+          "8Y 3M"
+        ],
+        [
+          "₹ 50 Lakhs",
+          "0.5",
+          "8Y 3M",
+          ""
+        ],
+        [
+          "₹ 1.0 Crores",
+          "1.0",
+          "12Y 4M",
+          "4Y 1M"
+        ],
+        [
+          "₹ 1.5 Crores",
+          "1.5",
+          "15Y 1M",
+          "2Y 9M"
+        ],
+        [
+          "₹ 2.0 Crores",
+          "2.0",
+          "17Y 1M",
+          "1Y 8M"
+        ],
+        [
+          "₹ 2.5 Crores",
+          "2.5",
+          "18Y 9M",
+          "1Y 4M"
+        ],
+        [
+          "₹ 3.0 Crores",
+          "3.0",
+          "20Y 1M",
+          "1Y 3M"
+        ],
+        [
+          "₹ 3.5 Crores",
+          "3.5",
+          "21Y 4M",
+          "1Y 0M"
+        ],
+        [
+          "₹ 4.0 Crores",
+          "4.0",
+          "22Y 4M",
+          "11 M"
+        ],
+        [
+          "₹ 4.5 Crores",
+          "4.5",
+          "23Y 3M",
+          "10 M"
+        ],
+        [
+          "₹ 5.0 Crores",
+          "5.0",
+          "24Y 1M",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.53
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00056",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**The Power of Compounding - Remember 8-4-3 rule!**\n\nIt takes a painfully long 8 Years to reach your first Rs 50 lakhs...\n\nBut it only takes half the time 4 Years for the second Rs 50 Lakhs!\n\nIt takes only 3 Years for the third Rs 50 Lakh!\n\nBy the time you reach 20th Year, you add Rs 50 Lakhs almost every year!",
+      "token_count_estimate": 79,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "The Power Of Compounding - Slowly & Then Suddenly",
+        "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Compounding - Slowly & Then Suddenly",
+          "original_level": 1
+        },
+        {
+          "heading": "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.8
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00057",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Contribution to incremental 50 lakh | Investment | 59% | 29% | 20% | 14% | 12% | 10% | 9%  | 7%  | 7%  | 6% |\n| ----------------------------------- | ---------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | -- |\n| Returns                             | 41%        | 71% | 80% | 86% | 88% | 90% | 91% | 93% | 93% | 94% |    |",
+      "token_count_estimate": 160,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "The Power Of Compounding - Slowly & Then Suddenly",
+        "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Compounding - Slowly & Then Suddenly",
+          "original_level": 1
+        },
+        {
+          "heading": "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 8,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, footer, key-value-region, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Contribution to incremental 50 lakh",
+          "Investment",
+          "59%",
+          "29%",
+          "20%",
+          "14%",
+          "12%",
+          "10%",
+          "9%",
+          "7%",
+          "7%",
+          "6%"
+        ],
+        [
+          "Returns",
+          "41%",
+          "71%",
+          "80%",
+          "86%",
+          "88%",
+          "90%",
+          "91%",
+          "93%",
+          "93%",
+          "94%",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00058",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "The Power Of Compounding - Slowly & Then Suddenly",
+        "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Compounding - Slowly & Then Suddenly",
+          "original_level": 1
+        },
+        {
+          "heading": "Portfolio Value when investing Rs. 30,000 every month @12% per annum returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00059",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: hand holding a rising bar chart with an upward arrow\n\nInculcates disciplined investing - Invest a fixed sum consistently and continuously\n\nicon: hand pressing a BUY button\n\nHelps you buy more units when the markets fall and lesser when the markets rise\n\nicon: declining bar chart\n\nReduces risk by spreading investments over a long period of time and at different market levels\n\nicon: rupee symbol with downward arrow\n\nReduces the average cost of investment\n\nHere’s how an SIP of **₹5000** a month grows over time, at assumed returns of **12%** compounded annually.",
+      "token_count_estimate": 143,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "The Power Of Systematic Investments"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Systematic Investments",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00060",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Years<br/>1<br/>3 | Invested<br/>₹ 60,000.00<br/>₹ 1,80,000.00 | Value<br/>₹ 64,046.64<br/>₹ 2,17,538.24 | Difference<br/>₹ 4,046.64<br/>₹ 37,538.24 |\n| ----------------- | ------------------------------------------ | --------------------------------------- | ----------------------------------------- |\n| 5                 | ₹ 3,00,000.00                              | ₹ 4,12,431.83                           | ₹ 1,12,431.83                             |\n| 7                 | ₹ 4,20,000.00                              | ₹ 6,59,894.99                           | ₹ 2,39,894.99                             |\n| 10                | ₹ 6,00,000.00                              | ₹ 11,61,695.38                          | ₹ 5,61,695.38                             |\n| 15                | ₹ 9,00,000.00                              | ₹ 25,22,880.00                          | ₹ 16,22,880.00                            |\n| 20                | ₹ 12,00,000.00                             | ₹ 49,95,739.60                          | ₹ 37,95,739.60                            |",
+      "token_count_estimate": 377,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "The Power Of Systematic Investments"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Systematic Investments",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 10,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Years' expects datetime, got '1' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "Years<br/>1<br/>3",
+          "Invested<br/>₹ 60,000.00<br/>₹ 1,80,000.00",
+          "Value<br/>₹ 64,046.64<br/>₹ 2,17,538.24",
+          "Difference<br/>₹ 4,046.64<br/>₹ 37,538.24"
+        ],
+        [
+          "5",
+          "₹ 3,00,000.00",
+          "₹ 4,12,431.83",
+          "₹ 1,12,431.83"
+        ],
+        [
+          "7",
+          "₹ 4,20,000.00",
+          "₹ 6,59,894.99",
+          "₹ 2,39,894.99"
+        ],
+        [
+          "10",
+          "₹ 6,00,000.00",
+          "₹ 11,61,695.38",
+          "₹ 5,61,695.38"
+        ],
+        [
+          "15",
+          "₹ 9,00,000.00",
+          "₹ 25,22,880.00",
+          "₹ 16,22,880.00"
+        ],
+        [
+          "20",
+          "₹ 12,00,000.00",
+          "₹ 49,95,739.60",
+          "₹ 37,95,739.60"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00061",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "The Power Of Systematic Investments"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Power Of Systematic Investments",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00062",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Starting Age | Monthly SIP amount (₹) |\n| ------------ | ---------------------- |\n| 20           | 8,416                  |\n| 21           | 9,493                  |\n| 22           | 10,710                 |\n| 23           | 12,085                 |\n| 24           | 13,639                 |\n| 25           | 15,396                 |\n| 26           | 17,383                 |\n| 27           | 19,631                 |\n| 28           | 22,176                 |\n| 29           | 25,060                 |\n| 30           | 28,329                 |\n| 31           | 32,038                 |\n| 32           | 36,250                 |\n| 33           | 41,039                 |\n| 34           | 46,488                 |\n| 35           | 52,697                 |\n| 36           | 59,784                 |\n| 37           | 67,886                 |\n| 38           | 77,167                 |\n| 39           | 87,821                 |\n| 40           | 1,00,085               |\n| 41           | 1,14,243               |\n| 42           | 1,30,644               |\n| 43           | 1,49,718               |\n| 44           | 1,72,005               |\n| 45           | 1,98,186               |\n| 46           | 2,29,138               |\n| 47           | 2,66,006               |\n| 48           | 3,10,316               |\n| 49           | 3,64,146               |\n| 50           | 4,30,405               |\n| 51           | 5,13,290               |\n| 52           | 6,19,093               |\n| 53           | 7,57,696               |\n| 54           | 9,45,564               |\n| 55           | 12,12,322              |",
+      "token_count_estimate": 399,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Start Investing Early"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Start Investing Early",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer] but no table/form"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "Starting Age",
+          "Monthly SIP amount (₹)"
+        ],
+        [
+          "20",
+          "8,416"
+        ],
+        [
+          "21",
+          "9,493"
+        ],
+        [
+          "22",
+          "10,710"
+        ],
+        [
+          "23",
+          "12,085"
+        ],
+        [
+          "24",
+          "13,639"
+        ],
+        [
+          "25",
+          "15,396"
+        ],
+        [
+          "26",
+          "17,383"
+        ],
+        [
+          "27",
+          "19,631"
+        ],
+        [
+          "28",
+          "22,176"
+        ],
+        [
+          "29",
+          "25,060"
+        ],
+        [
+          "30",
+          "28,329"
+        ],
+        [
+          "31",
+          "32,038"
+        ],
+        [
+          "32",
+          "36,250"
+        ],
+        [
+          "33",
+          "41,039"
+        ],
+        [
+          "34",
+          "46,488"
+        ],
+        [
+          "35",
+          "52,697"
+        ],
+        [
+          "36",
+          "59,784"
+        ],
+        [
+          "37",
+          "67,886"
+        ],
+        [
+          "38",
+          "77,167"
+        ],
+        [
+          "39",
+          "87,821"
+        ],
+        [
+          "40",
+          "1,00,085"
+        ],
+        [
+          "41",
+          "1,14,243"
+        ],
+        [
+          "42",
+          "1,30,644"
+        ],
+        [
+          "43",
+          "1,49,718"
+        ],
+        [
+          "44",
+          "1,72,005"
+        ],
+        [
+          "45",
+          "1,98,186"
+        ],
+        [
+          "46",
+          "2,29,138"
+        ],
+        [
+          "47",
+          "2,66,006"
+        ],
+        [
+          "48",
+          "3,10,316"
+        ],
+        [
+          "49",
+          "3,64,146"
+        ],
+        [
+          "50",
+          "4,30,405"
+        ],
+        [
+          "51",
+          "5,13,290"
+        ],
+        [
+          "52",
+          "6,19,093"
+        ],
+        [
+          "53",
+          "7,57,696"
+        ],
+        [
+          "54",
+          "9,45,564"
+        ],
+        [
+          "55",
+          "12,12,322"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.873
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00063",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**(@12% returns per annum)**",
+      "token_count_estimate": 12,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Start Investing Early",
+        "Monthly SIP Amount required to Reach Rs 10 crore at 60 years"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Start Investing Early",
+          "original_level": 1
+        },
+        {
+          "heading": "Monthly SIP Amount required to Reach Rs 10 crore at 60 years",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.875
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00064",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- If you start investing via SIP at the **age of 25,** the monthly SIP required is only **Rs 15,000.**\n- But if you delay and start at the **age of 30** the monthly SIP required is **2 times more at Rs 28,000!**\n- If you delay and start at the **age of 40** the monthly SIP required is **6 times more at Rs 1,00,000!**",
+      "token_count_estimate": 101,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Start Investing Early",
+        "Monthly SIP Amount required to Reach Rs 10 crore at 60 years"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Start Investing Early",
+          "original_level": 1
+        },
+        {
+          "heading": "Monthly SIP Amount required to Reach Rs 10 crore at 60 years",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00065",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Start Investing Early",
+        "Monthly SIP Amount required to Reach Rs 10 crore at 60 years"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Start Investing Early",
+          "original_level": 1
+        },
+        {
+          "heading": "Monthly SIP Amount required to Reach Rs 10 crore at 60 years",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00066",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: target with arrow and rupee symbol\n\nHelp you reach your Financial Goals, such as buying a home, funding a child's education or saving for retirement.\n\nicon: medical kit with rupee symbol\n\nHelp you stay prepared for emergencies\n\nicon: gears with rupee symbol\n\nProvide liquidity, for example open-ended mutual fund schemes, can be easily redeemed to meet your financial needs.\n\nicon: hand holding coins with rupee and tax symbol\n\nProvide tax benefits, helping you save on tax\n\nlogo: NSE",
+      "token_count_estimate": 123,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Investing Can Beat Inflation, But What Else?",
+        "Investing can:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing Can Beat Inflation, But What Else?",
+          "original_level": 1
+        },
+        {
+          "heading": "Investing can:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00067",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: balance scale with Risk on one pan and Reward on the other",
+      "token_count_estimate": 16,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Risk and Reward Matrix"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk and Reward Matrix",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00068",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    C((\"Center\"))\n    subgraph Q1 [\"Upper left\"]\n        A[\"Scheme Promising Unrealistic return\"]\n    end\n    subgraph Q2 [\"Upper right\"]\n        B[\"Derivatives – Futures & Options\"]\n    end\n    subgraph Q3 [\"Lower right\"]\n        D[\"Why take High risk for low reward?\"]\n    end\n    subgraph Q4 [\"Lower left\"]\n        E[\"FDs Post Office Savings PPF\"]\n    end\n    C -->|\"High Reward\"| B\n    C -->|\"High Risk\"| D\n    C -->|\"Low Risk\"| E\n    C -->|\"low Reward\"| A\n    A -->|\"Beware\"| C\n```",
+      "token_count_estimate": 149,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Risk and Reward Matrix"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk and Reward Matrix",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00069",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Risk and Reward Matrix"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk and Reward Matrix",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00070",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: target with clock\n\nSavings account Fixed Deposit Recurring Deposit Post Office Savings account Money Market Instruments\n\n**Short Term goals & Emergencies**\n\nicon: calendar with target\n\nStocks ETF & Index funds Bonds & Debentures Mutual Funds, Public Provident Funds, Gold, Real Estate\n\n**Medium & Long-term goals**\n\nicon: medical document with shield\n\nMedical Insurance Life Insurance Other insurance\n\n**Insurance needs**\n\nlogo: NSE",
+      "token_count_estimate": 110,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Financial Products as per your Goals"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Financial Products as per your Goals",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00071",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: rising stacks of coins with upward arrows",
+      "token_count_estimate": 12,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "2 tips to increase your savings"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "2 tips to increase your savings",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00072",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: medical kit with rupee symbol",
+      "token_count_estimate": 9,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "How much of emergency fund should one have"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "How much of emergency fund should one have",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00073",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: target with arrow in the bullseye\n\nicon: light bulb",
+      "token_count_estimate": 15,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "Goal is to reach 1 Crore. If you start 5 years later, how much more amount you must save per month?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "Goal is to reach 1 Crore. If you start 5 years later, how much more amount you must save per month?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00074",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: target with clock",
+      "token_count_estimate": 6,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "What Financial Products you should invest in for short term goals"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "What Financial Products you should invest in for short term goals",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00075",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: calendar with clock and target\n\nicon: hand holding rupee coin with sparkles",
+      "token_count_estimate": 21,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "What Financial Products you should invest in for long term goals"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "What Financial Products you should invest in for long term goals",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00076",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Test your understanding",
+        "Why You Should Start Investing Young"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Test your understanding",
+          "original_level": 1
+        },
+        {
+          "heading": "Why You Should Start Investing Young",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00077",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Hand pointing at a digital screen showing a stock market line chart with numbers\n\nicon: Scales of justice",
+      "token_count_estimate": 28,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Diving Into Investments In The Capital Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Capital Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00078",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Shares, representing ownership in a company.\n\nicon: Certificate with rupee symbol",
+      "token_count_estimate": 21,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Diving Into Investments In The Capital Market",
+        "Equity"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Capital Market",
+          "original_level": 1
+        },
+        {
+          "heading": "Equity",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00079",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Also called debentures and bonds, these represent money borrowed by companies/ institutions from an investor.\n\nicon: Document with dollar sign and coins",
+      "token_count_estimate": 38,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Diving Into Investments In The Capital Market",
+        "Fixed Income/ Bonds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Capital Market",
+          "original_level": 1
+        },
+        {
+          "heading": "Fixed Income/ Bonds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00080",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "Financial instruments linked to the value of other assets (e.g., shares, bonds, commodities).\n\nicon: Hand holding a globe with rupee symbol",
+      "token_count_estimate": 35,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Diving Into Investments In The Capital Market",
+        "Derivatives"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Capital Market",
+          "original_level": 1
+        },
+        {
+          "heading": "Derivatives",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00081",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "A product that pools money collected from several investors and deploys it in diverse securities like shares, bonds, money market instruments, and other assets.\n\nlogo: NSE",
+      "token_count_estimate": 43,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Diving Into Investments In The Capital Market",
+        "Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Capital Market",
+          "original_level": 1
+        },
+        {
+          "heading": "Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00082",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Class         | Returns |\n| ------------- | ------- |\n| Inflation CPI | 6.7     |\n| Silver        | 8.51    |\n| Fixed Deposit | 8.78    |\n| Gold          | 8.83    |\n| PPF           | 9.64    |\n| Equity        | 15.4    |",
+      "token_count_estimate": 72,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Returns from different Classes in last 30 years"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Returns from different Classes in last 30 years",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, footer] but no table/form"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ],
+      "table_rows": [
+        [
+          "Class",
+          "Returns"
+        ],
+        [
+          "Inflation CPI",
+          "6.7"
+        ],
+        [
+          "Silver",
+          "8.51"
+        ],
+        [
+          "Fixed Deposit",
+          "8.78"
+        ],
+        [
+          "Gold",
+          "8.83"
+        ],
+        [
+          "PPF",
+          "9.64"
+        ],
+        [
+          "Equity",
+          "15.4"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00083",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Returns from different Classes in last 30 years"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Returns from different Classes in last 30 years",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00084",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"Generates returns\"] --- B[\"Investors pool money\"]\n    B --- C[\"Fund manager\"]\n    C --- D[\"Invests in securities\"]\n```",
+      "token_count_estimate": 50,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 1,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00085",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Generates returns**",
+      "token_count_estimate": 6,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.813
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00086",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- Hand holding a circular arrow around a ₹ coin",
+      "token_count_estimate": 12,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00087",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Investors pool money**",
+      "token_count_estimate": 7,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.79
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00088",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- ₹ symbols, with a downward arrow, beside a stack of coins and a small stack",
+      "token_count_estimate": 20,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00089",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Fund manager**",
+      "token_count_estimate": 6,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.759
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00090",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- Man in a suit with a bar chart and clock around him",
+      "token_count_estimate": 14,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00091",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Invests in securities**",
+      "token_count_estimate": 7,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.844
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00092",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- Money bag with ₹ symbol, a shield with a check mark, and a coin with a ₹ symbol",
+      "token_count_estimate": 21,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 9,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00093",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00094",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Risk Level           | Investor Type                     |\n| -------------------- | --------------------------------- |\n| Low Risk             | Conservative Investors            |\n| Low to Moderate Risk | Moderately Conservative Investors |\n| Moderate Risk        | Moderate Investors                |\n| Moderately High Risk | Moderately Aggressive Investors   |\n| High Risk            | Aggressive Investors              |\n| Very High Risk       | Very Aggressive Investors         |",
+      "token_count_estimate": 122,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Risk classification of mutual funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk classification of mutual funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Risk Level",
+          "Investor Type"
+        ],
+        [
+          "Low Risk",
+          "Conservative Investors"
+        ],
+        [
+          "Low to Moderate Risk",
+          "Moderately Conservative Investors"
+        ],
+        [
+          "Moderate Risk",
+          "Moderate Investors"
+        ],
+        [
+          "Moderately High Risk",
+          "Moderately Aggressive Investors"
+        ],
+        [
+          "High Risk",
+          "Aggressive Investors"
+        ],
+        [
+          "Very High Risk",
+          "Very Aggressive Investors"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00095",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Risk classification of mutual funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk classification of mutual funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00096",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "When you give your investments time, you are leveraging the power of compounding",
+      "token_count_estimate": 20,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.98
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00097",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Monthly Investment   | 5000 ₹ | ₹500 | ₹50,00,000 |\n| -------------------- | ------ | ---- | ---------- |\n| Expected Return Rate | 12 %   | 1 %  | 50%        |\n| Time Period          | 20 Yrs | 1 yr | 30 yrs     |",
+      "token_count_estimate": 89,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Monthly Investment",
+          "5000 ₹",
+          "₹500",
+          "₹50,00,000"
+        ],
+        [
+          "Expected Return Rate",
+          "12 %",
+          "1 %",
+          "50%"
+        ],
+        [
+          "Time Period",
+          "20 Yrs",
+          "1 yr",
+          "30 yrs"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00098",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| The total value of your investment will be | ₹ 49,95,740 |\n| ------------------------------------------ | ----------- |\n| Invested Amount                            | ₹ 12,00,000 |\n| Est. Returns                               | ₹ 37,95,740 |",
+      "token_count_estimate": 96,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 5,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'The total value of your investment will be' expects numeric, got 'Invested Amount' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "The total value of your investment will be",
+          "₹ 49,95,740"
+        ],
+        [
+          "Invested Amount",
+          "₹ 12,00,000"
+        ],
+        [
+          "Est. Returns",
+          "₹ 37,95,740"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00099",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| Monthly Investment   | 10000 ₹ | ₹500 | ₹50,00,000 |\n| -------------------- | ------- | ---- | ---------- |\n| Expected Return Rate | 12 %    | 1 %  | 50%        |\n| Time Period          | 10 Yrs  | 1 yr | 30 yrs     |",
+      "token_count_estimate": 90,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 6,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Monthly Investment",
+          "10000 ₹",
+          "₹500",
+          "₹50,00,000"
+        ],
+        [
+          "Expected Return Rate",
+          "12 %",
+          "1 %",
+          "50%"
+        ],
+        [
+          "Time Period",
+          "10 Yrs",
+          "1 yr",
+          "30 yrs"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00100",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "table",
+      "content": "| The total value of your investment will be | ₹ 23,23,391 |\n| ------------------------------------------ | ----------- |\n| Invested Amount                            | ₹ 12,00,000 |\n| Est. Returns                               | ₹ 11,23,391 |",
+      "token_count_estimate": 96,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'The total value of your investment will be' expects numeric, got 'Invested Amount' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "The total value of your investment will be",
+          "₹ 23,23,391"
+        ],
+        [
+          "Invested Amount",
+          "₹ 12,00,000"
+        ],
+        [
+          "Est. Returns",
+          "₹ 11,23,391"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00101",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Plan to buy a house?",
+        "Start Early, Be disciplined, Invest Long Term"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Plan to buy a house?",
+          "original_level": 1
+        },
+        {
+          "heading": "Start Early, Be disciplined, Invest Long Term",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00102",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "photo: magnifying glass over a burlap sack labeled DEBT",
+      "token_count_estimate": 14,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Debt Trap"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt Trap",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00103",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- When you take a loan, compounding will work against you.\n- Loans with a longer tenure to reduce the EMI will translate into a higher compounding effect and you end up paying more as interest over the longer tenure.\n- Interest that is due (i.e credit card) and unpaid will add up to the principal. You pay interest on interest",
+      "token_count_estimate": 82,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Debt Trap",
+        "Loans"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt Trap",
+          "original_level": 1
+        },
+        {
+          "heading": "Loans",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00104",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "list",
+      "content": "- Debt Trap – When one is compelled to take new loans to pay off your old loans.\n- A good debt is a debt taken to purchase an asset can help generate revenue for you for a long time.\n- A loan taken against an asset that does not generate any revenue is known as a bad debt.",
+      "token_count_estimate": 69,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Debt Trap",
+        "Debt Trap"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt Trap",
+          "original_level": 1
+        },
+        {
+          "heading": "Debt Trap",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00105",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Debt Trap",
+        "Debt Trap"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt Trap",
+          "original_level": 1
+        },
+        {
+          "heading": "Debt Trap",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00106",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: email with warning sign\n\nNetwork marketing fraud\n\nicon: network of people\n\nLottery scam\n\nicon: lottery ticket\n\nCredit/debit card fraud\n\nicon: hand holding credit card\n\nVishing calls\n\nicon: smartphone with warning sign\n\nMass marketing fraud\n\nicon: hooded figure with binary code\n\nATM card skimming\n\nicon: credit card\n\nlogo: NSE",
+      "token_count_estimate": 83,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Types of fraud",
+        "Phishing links"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of fraud",
+          "original_level": 1
+        },
+        {
+          "heading": "Phishing links",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00107",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: hacker icon Be aware of the various types of online fraud and be alert\n\nicon: lock icon Make sure your internet connection is secure and use smart and verified apps only\n\nicon: credit card icon If you lose your debit or credit card, call your bank and get yours cards blocked immediately",
+      "token_count_estimate": 74,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Beware of fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Beware of fraud",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00108",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: download and cross icon Refrain from downloading files from unfamiliar websites\n\nicon: shield with lock icon Don’t share your password or account details with anyone\n\nicon: hand holding coin icon Invest only with registered intermediary",
+      "token_count_estimate": 61,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "How to avoid them"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to avoid them",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00109",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n**हर निवेशक की ताकत**\n**Har Investor Ki Taaqat**\n\n**https://investor.sebi.gov.in**\n\nicon: hand holding a coin\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: book and scales of justice\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with handshake\n\nEvaluate your Financial Health with the easy check.\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE\n\n*Empower yourself in the world of investing*\n\nscreenshot: SEBI Investor Website homepage with financial tools and QR code\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\ncode: QR code linking to SEBI Investor website\n\ninvestor.sebi.gov.in/index.html\n\nlogo: Saarthi App\n\nSaarthi App\n\nscreenshot: NSE website home page\n\n[www.nseindia.com](http://www.nseindia.com)\n\nlogo: NSE",
+      "token_count_estimate": 251,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "To know more about securities market……"
+      ],
+      "section_path_details": [
+        {
+          "heading": "To know more about securities market……",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text",
+        "link"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 22,
+          "type": "link"
+        },
+        {
+          "page_number": 36,
+          "item_index": 23,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00110",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Facebook **NSE India**\n\nicon: Instagram **@nseindia**\n\nicon: X **@NSEIndia**\n\nicon: YouTube **NSE India**\n\nicon: LinkedIn **NSE India**\n\nFollow us on your favourite social media channel to stay connected with valuable content on Financial & Capital Market.\n\n**Your interest means a lot!**",
+      "token_count_estimate": 75,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "We're also on"
+      ],
+      "section_path_details": [
+        {
+          "heading": "We're also on",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "parichay-school-students-english:00111",
+      "document_id": "parichay-school-students-english",
+      "source_pdf": "parichay-school-students-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE\n\nSoch kar Samajh kar Invest kar",
+      "token_count_estimate": 11,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "Thank You!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Thank You!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 9,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "item_index": 2,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 9,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 12,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 16,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 16,
+      "item_index": 8,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 18,
+      "item_index": 9,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 19,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [chart, image, paragraph_title, footer, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 19,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [chart, image, paragraph_title, footer, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 20,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Years' expects datetime, got '1' in row 1"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Time label' expects datetime, got '8Y 3M' in row 2"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, footer, key-value-region, chart] but no table/form"
+        },
+        {
+          "type": "possible_merged_columns",
+          "details": "col 2 'Time label': 10/10 (100%) have interior whitespace"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 8,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, footer, key-value-region, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 22,
+      "item_index": 10,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Years' expects datetime, got '1' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 23,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer] but no table/form"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 29,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, footer] but no table/form"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: navy"
+        }
+      ]
+    },
+    {
+      "page_number": 31,
+      "item_index": 4,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 32,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 32,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 32,
+      "item_index": 5,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'The total value of your investment will be' expects numeric, got 'Invested Amount' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 32,
+      "item_index": 6,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 32,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'The total value of your investment will be' expects numeric, got 'Invested Amount' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, paragraph_title, image, footer, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "4 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 35,
+      "item_index": 1,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 6,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 12,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 14,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 15,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

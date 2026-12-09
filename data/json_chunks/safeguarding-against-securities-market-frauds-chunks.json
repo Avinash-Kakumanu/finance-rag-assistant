@@ -1,0 +1,4602 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "safeguarding-against-securities-market-frauds",
+    "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+    "source_job_id": "pjb-eyhrc4i14ksqrj5sxkjv7njw8r5y",
+    "source_page_count": 24,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 111,
+  "chunks": [
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00001",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India\n\nlogo: SEBI\n\nphoto: SEBI headquarters building with the Indian flag flying in front",
+      "token_count_estimate": 49,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 1,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 1,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00002",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Safeguarding Against Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Safeguarding Against Securities Market Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00003",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "An overview of what constitutes securities market fraud.",
+      "token_count_estimate": 14,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "01",
+        "What is meant by Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "01",
+          "original_level": 2
+        },
+        {
+          "heading": "What is meant by Securities Market Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00004",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Exploration of the factors that lead individuals to become victims of fraud.",
+      "token_count_estimate": 19,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "02",
+        "Reason why people fall prey of Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "02",
+          "original_level": 2
+        },
+        {
+          "heading": "Reason why people fall prey of Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00005",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Discussion of different categories of fraud found in the securities market.",
+      "token_count_estimate": 19,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "03",
+        "Types of Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "03",
+          "original_level": 2
+        },
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00006",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Analysis of the methods and techniques used by fraudsters in the securities market.",
+      "token_count_estimate": 21,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "04",
+        "Modus Operandi of Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "04",
+          "original_level": 2
+        },
+        {
+          "heading": "Modus Operandi of Securities Market Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.893
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00007",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Understanding the consequences and effects of fraud on the market and investors.",
+      "token_count_estimate": 20,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "05",
+        "Impact of Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "05",
+          "original_level": 2
+        },
+        {
+          "heading": "Impact of Securities Market Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 16,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.971
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00008",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Guidance on recognizing signs and characteristics of potential fraud.",
+      "token_count_estimate": 18,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "06",
+        "How to identify Frauds - Common features of frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "06",
+          "original_level": 2
+        },
+        {
+          "heading": "How to identify Frauds - Common features of frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00009",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Overview of the to combat securities fraud.",
+      "token_count_estimate": 11,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "07",
+        "Measure Undertaken by SEBI and Stock Exchanges"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "07",
+          "original_level": 2
+        },
+        {
+          "heading": "Measure Undertaken by SEBI and Stock Exchanges",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 22,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.915
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00010",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Information on the appropriate channels for reporting fraud and filing complaints",
+      "token_count_estimate": 21,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Flow of Presentation",
+        "08",
+        "Where to Report/Whom to Complaint"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "08",
+          "original_level": 2
+        },
+        {
+          "heading": "Where to Report/Whom to Complaint",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 25,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00011",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Strategies and tips for individuals to safeguard against fraud in the securities market.\n\nlogo: SEBI",
+      "token_count_estimate": 25,
+      "page_start": 2,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation",
+        "09",
+        "How to protect Yourself from Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        },
+        {
+          "heading": "09",
+          "original_level": 2
+        },
+        {
+          "heading": "How to protect Yourself from Securities Market Frauds",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 28,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00012",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "photo: wooden gavel resting on a document on a desk",
+      "token_count_estimate": 13,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "What is meant by Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is meant by Securities Market Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00013",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Market fraud involves deceptive or manipulative practices aimed at profiting from the misuse of information or the exploitation of investors.",
+      "token_count_estimate": 36,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "What is meant by Securities Market Frauds",
+        "What is Fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is meant by Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "What is Fraud",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00014",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Illegal activities that exploit technology to deceive or steal information from individuals or organizations.",
+      "token_count_estimate": 28,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "What is meant by Securities Market Frauds",
+        "Cyber Fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is meant by Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Cyber Fraud",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00015",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Protect your investments, maintain market integrity, and contribute to a healthy financial ecosystem\n\nlogo: SEBI",
+      "token_count_estimate": 28,
+      "page_start": 3,
+      "page_end": 4,
+      "section_path": [
+        "What is meant by Securities Market Frauds",
+        "Importance of Understanding Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is meant by Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Importance of Understanding Frauds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00016",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: WIN starburst\n\n**Greed for High Returns**\n\nicon: LACK sign\n\n**Lack of Awareness**\n\nicon: folder with documents\n\n**Trust in Unverified Sources**\n\nicon: pressure gauge\n\n**Pressure to Act Quickly**\n\nicon: phone with cross mark\n\n**Reliance on Unregistered Entities**\n\nicon: worried face with FOMO label\n\n**Fear of Missing Out (FOMO)**\n\nicon: shield with checkmark\n\n**False Trust in Online Platforms**\n\nlogo: SEBI",
+      "token_count_estimate": 104,
+      "page_start": 4,
+      "page_end": 5,
+      "section_path": [
+        "Reasons Why People Fall Prey to Securities Market Fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Reasons Why People Fall Prey to Securities Market Fraud",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00017",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Through unverified/fake apps and websites for trading and investment.",
+      "token_count_estimate": 18,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "01 Social Media /Cyber Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Social Media /Cyber Frauds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00018",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Misuse of social media and dissemination of unauthentic news/rumors.",
+      "token_count_estimate": 17,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "02 Unregistered Entities and Other Fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Unregistered Entities and Other Fraud",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00019",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Influencers promoting fraudulent financial schemes.",
+      "token_count_estimate": 13,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "03 Fin-influencer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Fin-influencer",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.853
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00020",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Involves artificially inflating stock prices.",
+      "token_count_estimate": 12,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "04 Pump and Dump Schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Pump and Dump Schemes",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.906
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00021",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Stealing personal information for fraudulent purposes.",
+      "token_count_estimate": 14,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "05 Identity Theft/Phishing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Identity Theft/Phishing",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.884
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00022",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Frauds related to investment advisory services",
+      "token_count_estimate": 12,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "06 Investment Advisors/ PMS/Research Analyst"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Investment Advisors/ PMS/Research Analyst",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.884
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00023",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Receiving unsolicited advice can lead to scams.",
+      "token_count_estimate": 12,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "07 Unsolicited Investment Tips"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Unsolicited Investment Tips",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.915
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00024",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Investment scams that pay returns to earlier investors using new investors' funds\n\nlogo: SEBI",
+      "token_count_estimate": 24,
+      "page_start": 5,
+      "page_end": 6,
+      "section_path": [
+        "Types of Securities Market Frauds",
+        "08 Ponzi Schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "08 Ponzi Schemes",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00025",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: eye with cursor",
+      "token_count_estimate": 6,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Modus Operandi Social Media Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00026",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Illegal activities that exploit technology to deceive or steal from individuals or organizations.\n\nicon: FAKE document",
+      "token_count_estimate": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Recruitment of Victims"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Recruitment of Victims",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00027",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Once the individual joins the group, they provide misleading investment advice or recommendations, often based on insider information or fraudulent claims.\n\nicon: FAKE testimonial",
+      "token_count_estimate": 45,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Misleading Investment Advice"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Misleading Investment Advice",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00028",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They also share fake testimonials or success stories to build credibility and attract money investors\n\nicon: gear with shield",
+      "token_count_estimate": 32,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Fake Testimonials"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Fake Testimonials",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00029",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They may offer access to fake trading platforms or apps that simulate real-time trading activity\n\nicon: two masked users",
+      "token_count_estimate": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Access to Fake Trading Platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Access to Fake Trading Platforms",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00030",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Fake trading apps/websites\nImpersonating SEBI registered Intermediaries\n\nlogo: SEBI",
+      "token_count_estimate": 21,
+      "page_start": 6,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Impersonation of Registered Intermediaries"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Impersonation of Registered Intermediaries",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00031",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: money transfer icon",
+      "token_count_estimate": 7,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00032",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Victims are asked to transfer funds to third party bank accounts (not in the name of alleged SEBI registered intermediary).\n\nicon: bank building icon",
+      "token_count_estimate": 38,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Transfer of Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Transfer of Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00033",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "These third party bank accounts are 'Mule Bank Accounts' and funds are siphoned off through multiple layered transfers within India or abroad\n\nicon: hacker/murderer icon",
+      "token_count_estimate": 43,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Mule Bank Accounts"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Mule Bank Accounts",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00034",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The fake apps will reflect funds transferred by the victims.\n\nicon: cash register icon",
+      "token_count_estimate": 22,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Fake Apps"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Fake Apps",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00035",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Based on huge paper profits, the victims are encouraged to transfer more funds.\n\nicon: hands holding a dollar sign with halo icon",
+      "token_count_estimate": 33,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Encouragement for More Transfers"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Encouragement for More Transfers",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00036",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Although huge profits are reflected in the App, the App stops functioning when the victims try to withdraw funds.\n\nicon: video camera icon",
+      "token_count_estimate": 35,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Withdrawal Issues"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Withdrawal Issues",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 17,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00037",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "For more information, refer to the following links:\n\n**https://www.youtube.com/watch?v=RU8Vk_3nvos**",
+      "token_count_estimate": 29,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Modus Operandi Social Media Frauds",
+        "Video Resources"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi Social Media Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "Video Resources",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 20,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00038",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Modus Operandi of Social Media Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Social Media Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00039",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    subgraph G [\"Arc\"]\n        direction LR\n        A[\"Instagram\"] --- B[\"Twitter\"] --- C[\"YouTube\"] --- D[\"Facebook\"] --- E[\"Telegram\"] --- F[\"What's App\"]\n    end\n```",
+      "token_count_estimate": 73,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Modus Operandi of Social Media Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Social Media Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00040",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Modus Operandi of Social Media Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Social Media Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00041",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "screenshot: WhatsApp chat screenshots showing a scam message about gift items and an Amazon purchase link\n\nlogo: SEBI",
+      "token_count_estimate": 30,
+      "page_start": 9,
+      "page_end": 10,
+      "section_path": [
+        "Social Media Fraud Messages"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Social Media Fraud Messages",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00042",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Phishers identify potential victims through various methods, such as email lists, social media profiles, or public records.",
+      "token_count_estimate": 31,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "01 Social Media/Cyber Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Social Media/Cyber Frauds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00043",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They create emails, text messages, or other communications that appear to be from legitimate sources (e.g., banks, online retailers, government agencies)",
+      "token_count_estimate": 39,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "02 Crafting Phishing Messages"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Crafting Phishing Messages",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00044",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Phishers often use a sense of urgency or fear to pressure victims into acting quickly",
+      "token_count_estimate": 22,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "03 Creating a Sense of Urgency"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Creating a Sense of Urgency",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00045",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They include malicious links or attachments that, when clicked, download malware or lead to fraudulent websites",
+      "token_count_estimate": 28,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "04 Tricking Victims into Clicking"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Tricking Victims into Clicking",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00046",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Once a victim clicks on the malicious link or attachment, their personal or financial information can be stolen",
+      "token_count_estimate": 28,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "05 Information Gathering"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Information Gathering",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00047",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Phishers use the stolen information for various purposes, such as identity theft, financial fraud, or spreading malware\n\nlogo: SEBI",
+      "token_count_estimate": 33,
+      "page_start": 10,
+      "page_end": 11,
+      "section_path": [
+        "Modus Operandi of Identity -Theft/Phishing",
+        "06 Exploitation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Identity -Theft/Phishing",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Exploitation",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00048",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Social media has become a primary source of information, with a rise in 'finfluencers' providing financial advice",
+      "token_count_estimate": 29,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "01 Emergence of Finfluencers"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Emergence of Finfluencers",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00049",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Individuals sharing financial advice, investment tips, and money management strategies on platforms like Instagram and YouTube..",
+      "token_count_estimate": 32,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "02 Definition of Finfluencers"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Definition of Finfluencers",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00050",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Finfluencers might promote misleading information to increase their following or earn commissions.",
+      "token_count_estimate": 25,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "03 Risks of Biased Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Risks of Biased Information",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00051",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Scams where finfluencers use online platforms to mislead followers into poor financial decisions",
+      "token_count_estimate": 24,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "04 Description of Finfluencer Scams"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Description of Finfluencer Scams",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00052",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Finfluencers promote specific stocks to inflate prices before selling their own holdings.",
+      "token_count_estimate": 23,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "05 Pump-and-Dump Schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Pump-and-Dump Schemes",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00053",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Finfluencers often promise unrealistic high returns or quick wealth accumulation.",
+      "token_count_estimate": 21,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "06 False Promises"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "06 False Promises",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00054",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Finfluencers frequently give advice without proper registration or qualifications.",
+      "token_count_estimate": 21,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Finfluencer Frauds",
+        "07 Unregistered Advice"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Unregistered Advice",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00055",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They promote financial products for commissions without disclosing affiliations.\n\nlogo: SEBI",
+      "token_count_estimate": 23,
+      "page_start": 11,
+      "page_end": 12,
+      "section_path": [
+        "Finfluencer Frauds",
+        "08 Affiliate Marketing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Finfluencer Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "08 Affiliate Marketing",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00056",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The scammer chooses a stock, often a microcap or penny stock, with a low market capitalization and limited public information.",
+      "token_count_estimate": 32,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "01 Target Selection"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Target Selection",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00057",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They quietly buy large quantities of the targeted stock at a low price.",
+      "token_count_estimate": 18,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "02 Accumulation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Accumulation",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00058",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The perpetrators spread false or misleading information about the company or its prospects to create a buying frenzy. This can be done through social media, online forums, or paid promotions",
+      "token_count_estimate": 48,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "03 Promotion"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Promotion",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00059",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "As more investors buy the stock, the price rises due to increased demand.",
+      "token_count_estimate": 19,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "04 Pumping"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Pumping",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00060",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Once the price reaches a peak, the perpetrators sell their shares at a significant profit, causing the price to fall.",
+      "token_count_estimate": 30,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "05 Dumping"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Dumping",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00061",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The perpetrators often disappear, leaving investors holding the devalued stock.\n\nlogo: SEBI",
+      "token_count_estimate": 23,
+      "page_start": 12,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Pump and Dump Scheme",
+        "06 Disappearance"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Pump and Dump Scheme",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Disappearance",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00062",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They make false or misleading statements about their qualifications, experience, or investment strategies.",
+      "token_count_estimate": 27,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "01 Misrepresentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Misrepresentation",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00063",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They aggressively solicit investments through cold calls or unsolicited emails, often targeting vulnerable individuals.",
+      "token_count_estimate": 30,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "02 Unsolicited Calls and Emails"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Unsolicited Calls and Emails",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00064",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They use high-pressure tactics to persuade investors to make immediate decisions without proper due diligence.",
+      "token_count_estimate": 28,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "03 High-Pressure Sales Tactics"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "03 High-Pressure Sales Tactics",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00065",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They promise unrealistic or guaranteed returns, which are often too good to be true .",
+      "token_count_estimate": 22,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "04 Guaranteed Returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Guaranteed Returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00066",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They charge excessive or hidden fees, which can significantly erode investment returns",
+      "token_count_estimate": 22,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "05 Hidden Fees"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Hidden Fees",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00067",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They engage in excessive trading to generate commissions, regardless of the investor's best interests.",
+      "token_count_estimate": 26,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "06 Churning"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Churning",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00068",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They trade without proper authorization from the investor, potentially leading to significant losses.",
+      "token_count_estimate": 26,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "07 Unauthorized Trading"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Unauthorized Trading",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00069",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "They may use misappropriate investor funds for personal use or other fraudulent purposes.\n\nlogo: SEBI",
+      "token_count_estimate": 26,
+      "page_start": 13,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+        "08 Misappropriation of Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregulated Investment Advisor/PMS/RA",
+          "original_level": 1
+        },
+        {
+          "heading": "08 Misappropriation of Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00070",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Potential victims are lured through social media platform",
+      "token_count_estimate": 15,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "01 Social Media Recruitment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Social Media Recruitment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00071",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Investor are promised consistent high return in a short timeframe.",
+      "token_count_estimate": 17,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "02 Promise High Returns"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Promise High Returns",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00072",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Fictitious testimonials are presented to build credibility.",
+      "token_count_estimate": 15,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "03 Fake Testimonials"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Fake Testimonials",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00073",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Investor are encouraged to download an app and start investing.",
+      "token_count_estimate": 16,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "04 App-Based Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "04 App-Based Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00074",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Bank account details are provided for fund transfer.",
+      "token_count_estimate": 13,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "05 Bank Account Details"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Bank Account Details",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00075",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Deposited funds are immediately visible in the app",
+      "token_count_estimate": 13,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "06 Deposit Amount Reflecting in App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Deposit Amount Reflecting in App",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00076",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Deposited amount are visible in the app to gain trust",
+      "token_count_estimate": 14,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "07 Unauthorized Trading"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Unauthorized Trading",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00077",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Trade occur within the app, not on actual stock exchange platform",
+      "token_count_estimate": 17,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "08 In App Trading"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "08 In App Trading",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 17,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00078",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Attempt to withdraw large sum are met with demands for additional payment (e.g , TDS , GST )",
+      "token_count_estimate": 23,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "09 Withdrawal Obstacles"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "09 Withdrawal Obstacles",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00079",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The app becomes non-functional when investors try to withdraw significant amount.\n\nlogo: SEBI",
+      "token_count_estimate": 24,
+      "page_start": 14,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services",
+        "10 App Malfunction"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services",
+          "original_level": 1
+        },
+        {
+          "heading": "10 App Malfunction",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00080",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Potential victims are referred by family/friends or lured through social media platform with promise of high return.",
+      "token_count_estimate": 29,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "01 Luring the victim"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Luring the victim",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00081",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Falsely inflated profits are displayed to attract more clients.",
+      "token_count_estimate": 16,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "02 False Profit"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "02 False Profit",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00082",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The alleged entity request victim to share their trading account credentials",
+      "token_count_estimate": 19,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "03 Seeking account credentials"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Seeking account credentials",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00083",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Once victims provide their credentials the alleged entity executed trade using the investor’s account",
+      "token_count_estimate": 26,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "04 Trade Execution"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Trade Execution",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00084",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Terms of services involve either profit-sharing or fee based agreement",
+      "token_count_estimate": 18,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "05 Informal Agreement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Informal Agreement",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00085",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Excessive fees are charged for managing the account",
+      "token_count_estimate": 13,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "06 Excessive fees"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Excessive fees",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00086",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Initially, victims may see profits in their trading accounts, followed by losses",
+      "token_count_estimate": 20,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "07 Initial Profits followed by losses"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Initial Profits followed by losses",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00087",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The alleged entity promise to recovery losses and generate substantial profits.\n\nlogo: SBI",
+      "token_count_estimate": 23,
+      "page_start": 15,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+        "08 Promise of Recovery"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Unregistered Portfolio Management Services /Account Handling",
+          "original_level": 1
+        },
+        {
+          "heading": "08 Promise of Recovery",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00088",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: people around a dollar coin",
+      "token_count_estimate": 9,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00089",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The Scheme’s operator attracts new investor by offering attractive or guarantee returns\n\nicon: document with dollar sign and bar chart",
+      "token_count_estimate": 34,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes",
+        "Recruiting Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Recruiting Investors",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00090",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The operator uses money from new investor to pay return to existing investor, creating the illusion of profitability\n\nicon: hidden document with keyhole",
+      "token_count_estimate": 38,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes",
+        "Paying Returns from New Investments"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Paying Returns from New Investments",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00091",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The operator avoid disclosing the scheme’s true nature and risks\n\nicon: flower growing from soil",
+      "token_count_estimate": 24,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes",
+        "Hiding the Truth"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Hiding the Truth",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00092",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "As the scheme grows, the operator recruits more investor to sustain the payments\n\nicon: document with prohibition sign and person",
+      "token_count_estimate": 33,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes",
+        "Growing the Scheme"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Growing the Scheme",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00093",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "The Scheme eventually collapses when the operator can no longer find new investor to cover the pay-outs, or when investor become suspicious and withdraw their funds\n\nlogo: SBI",
+      "token_count_estimate": 44,
+      "page_start": 16,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi of Ponzi Schemes",
+        "Collapse"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi of Ponzi Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Collapse",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00094",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: camera\n\nGathering authentic footage of target individuals (e.g., CEOs, financial experts)",
+      "token_count_estimate": 24,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "01 Gathering Authentic Footage"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Gathering Authentic Footage",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00095",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: AI brain\n\nUsing AI algorithms to manipulate facial expressions, voices, and gestures",
+      "token_count_estimate": 23,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "02 AI Algorithms for Manipulation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "02 AI Algorithms for Manipulation",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00096",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: deepfake video\n\nCreating realistic deepfake videos or audio recordings",
+      "token_count_estimate": 19,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "03 Creating Realistic Deepfakes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Creating Realistic Deepfakes",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00097",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: megaphone\n\nSharing deepfakes on social media platforms, messaging apps, or through email",
+      "token_count_estimate": 24,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "04 Sharing Deepfakes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Sharing Deepfakes",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00098",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: network of people\n\nBuild trust with potential investors",
+      "token_count_estimate": 16,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "05 Building Trust with Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Building Trust with Investors",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 16,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00099",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: laptop with dollar sign\n\nDirecting investors to trade in particular shares",
+      "token_count_estimate": 20,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "06 Directing Investor Trades"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Directing Investor Trades",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00100",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: stock market chart\n\nSelling the share after increase in prices\n\nlogo: SEBI",
+      "token_count_estimate": 20,
+      "page_start": 17,
+      "page_end": 18,
+      "section_path": [
+        "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+        "07 Selling Shares for Profit"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modus Operandi to Manipulate the Price of Stock by Using Deepfake",
+          "original_level": 1
+        },
+        {
+          "heading": "07 Selling Shares for Profit",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 22,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00101",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Undermines investor confidence in the financial markets, leading to decreased participation and investment.",
+      "token_count_estimate": 27,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "01 Undermines Investor Confidence"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "01 Undermines Investor Confidence",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00102",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Investors lose money due to scams, impacting the overall economy.",
+      "token_count_estimate": 17,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "02 Economic Impact"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "02 Economic Impact",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00103",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Tarnishes the reputation of the financial markets, discouraging investment and economic growth.",
+      "token_count_estimate": 24,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "03 Reputation Damage"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "03 Reputation Damage",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00104",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Hinders the effectiveness of regulatory measures aimed at protecting investors and ensuring market integrity.",
+      "token_count_estimate": 28,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "04 Regulatory Challenges"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "04 Regulatory Challenges",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00105",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Scammers gain an unfair advantage over honest investors, distorting the market and reducing opportunities for legitimate businesses.",
+      "token_count_estimate": 33,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "05 Unfair Advantage"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "05 Unfair Advantage",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00106",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "Undermines regulatory efforts to maintain market integrity.\n\nlogo: SEBI",
+      "token_count_estimate": 18,
+      "page_start": 18,
+      "page_end": 19,
+      "section_path": [
+        "The Impact of Securities Market Frauds",
+        "06 Undermines Regulatory Efforts"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Impact of Securities Market Frauds",
+          "original_level": 1
+        },
+        {
+          "heading": "06 Undermines Regulatory Efforts",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00107",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: BIG WIN\n\n**Guaranteed High Returns**\n\nicon: unregistered entity with location pin\n\n**Unregistered Unverified Entities**\n\nicon: prohibition sign over computer monitor\n\n**Lack of Transparency**\n\nicon: pressure gauge with needle\n\n**Pressure Tactics**\n\nicon: person climbing wall\n\n**Complex or Confusion Schemes**\n\nicon: person with arrows pointing outward\n\n**No clear Schemes**\n\nicon: computer monitor showing FAKE\n\n**Unsolicited Investment Offers**\n\nicon: padlock with face\n\n**Non- Transparent Fee Structure**\n\nicon: document marked FAKE\n\n**Claims of Insider Information**\n\nicon: lightbulb with signal waves\n\n**Too Good to Be True**\n\nlogo: SEBI",
+      "token_count_estimate": 162,
+      "page_start": 19,
+      "page_end": 20,
+      "section_path": [
+        "Common features of Securities Market Fraud"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Common features of Securities Market Fraud",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00108",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Surveillance Measure\n\n**Surveillance Measure**\n\nicon: Enforcement Action\n\n**Enforcement Action**\n\nicon: Regulatory Framework\n\n**Regulatory Framework**\n\nicon: Investor Education\n\n**Investor Education**\n\nicon: Press Release to Caution Investors\n\n**Press Release to Caution Investors**\n\nicon: Taking down of fraudulent content by Media Monitoring Cell\n\n**Taking down of fraudulent content by Media Monitoring Cell**\n\nlogo: SEBI",
+      "token_count_estimate": 108,
+      "page_start": 20,
+      "page_end": 21,
+      "section_path": [
+        "Measure undertaken by SEBI and Stock Exchanges to curb frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Measure undertaken by SEBI and Stock Exchanges to curb frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00109",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "icon: India Gate emblem\n\n**Securities and Exchange Board of India (SEBI)**\n\nicon: hooded figure on laptop\n\n**Indian Cyber Crime Coordination Centre (14C)**\n\nicon: helpline operator with headset and gear\n\n**Cyber Crime Helpline number 1930**\n\nicon: police station building\n\n**Local Police Station**\n\nicon: gavel\n\n**Appropriat e court of law**",
+      "token_count_estimate": 86,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "COMPLAINT LODGING IN SECURITIES MARKET FRAUDS",
+        "Where to Lodge Complaint in cases of Securities Market Frauds/cyber Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMPLAINT LODGING IN SECURITIES MARKET FRAUDS",
+          "original_level": 1
+        },
+        {
+          "heading": "Where to Lodge Complaint in cases of Securities Market Frauds/cyber Frauds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00110",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nicon: 01 **Securities and Exchange Board of India (SEBI)**\n\nOnly deal with SEBI recognized intermediaries/entities. Provides details of all intermediaries registered with SEBI. Link: https://www.sebi.gov.in/sebiweb/other/OtherActi on.do?doRecognised=yes\n\nicon: 02 **Identify Registered Mobile Trading Apps**\n\nIdentify registered mobile trading apps. Link:https://investor.sebi.gov.in/Investor-support.html\n\nicon: 03 **Use SEBI Spot A Scam Toolbar**\n\nHelps to identify the scam/fraud. Link:https://investor.sebi.gov.in/spot-any-scam.html",
+      "token_count_estimate": 142,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "How to Protect Yourself from Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to Protect Yourself from Securities Market Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "safeguarding-against-securities-market-frauds:00111",
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nicon: person sitting with worried expression beside money bag\n\n**No cash dealing /**\n**No assured returns**\n\nicon: people scanning a digital signature with fingerprint and security shield\n\n**Do not sign**\n**blank KYC**\n**read thoroughly**\n**before signing**\n\nicon: man in suit with red prohibition sign over computer screen, people holding warning signs\n\n**Do not deal**\n**with unregistered**\n**intermediaries**\n\nRESET PASSWORD\n\n**Do not share** **password/OTP**\n\nMUTUAL FUND\n\n**Do not keep funds**\n**idle with the**\n**stock broker**\n\nicon: three people standing on green money stacks\n\n**Avoid herd**\n**mentality**\n\nicon: man in suit with lightbulbs, gears and clock\n\n**Invest in financial** **product that you** **understand**\n\nCONGRATS! CLAIM YOUR PRIZE\n\n**Don’t click on** **unknown link**\n\nTIPS!\n\n**Do not trade based**\n**on stock tips from**\n**unauthenticated**\n**sources**\n\nicon: person using magnet to steal email from laptop\n\n**Do not fall prey**\n**to fraudster**\n**sending emails and**\n**SMS promising huge**\n**profits**\n\nlogo: SBI",
+      "token_count_estimate": 283,
+      "page_start": 23,
+      "page_end": 24,
+      "section_path": [
+        "How to Protect Yourself from Securities Market Frauds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to Protect Yourself from Securities Market Frauds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.484
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 23,
+      "item_index": 22,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 23,
+      "item_index": 23,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 23,
+      "item_index": 24,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 23,
+      "item_index": 25,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 23,
+      "item_index": 26,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

@@ -1,0 +1,5859 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "introduction-to-securities-markets",
+    "source_pdf": "introduction-to-securities-markets.pdf",
+    "source_job_id": "pjb-xp6rkn3ywnfqa12i5it0en7xu5xh",
+    "source_page_count": 56,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 149,
+  "chunks": [
+    {
+      "chunk_id": "introduction-to-securities-markets:00001",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India\n\nphoto: SEBI headquarters building with Indian flag flying in front",
+      "token_count_estimate": 45,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 1,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00002",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Information contained in this presentation is as on February 28, 2025.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to **** .\n\nlogo: SEBI",
+      "token_count_estimate": 143,
+      "page_start": 2,
+      "page_end": 3,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00003",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00004",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Introduction to SEBI and Indian Securities Market (MIIs, Companies and Investors).\n- Introduction to Primary Market and Secondary Market.\n- Pre-requisite and Due Diligence for buying/ selling shares in Securities Market.\n- Rights of a Shareholder.\n- Introduction to Mutual Funds.\n- Do’s and Dont’s of buying/ selling shares in securities market.\n- Investor Grievance Redressal – SCORES.\n- Information/ Help Desk of SEBI.",
+      "token_count_estimate": 106,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00005",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Venn diagram showing three circles representing SEBI's mandates",
+      "token_count_estimate": 18,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI) logo: SEBI",
+        "Three Key Mandates of SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI) logo: SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "Three Key Mandates of SEBI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00006",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- **Protection of interests of investors**\n- **Promote development of Securities Market**\n- **Regulation of securities market**",
+      "token_count_estimate": 32,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI) logo: SEBI",
+        "Three Key Mandates of SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI) logo: SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "Three Key Mandates of SEBI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00007",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Venn diagram showing three circles representing SEBI's major works",
+      "token_count_estimate": 18,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI) logo: SEBI",
+        "Major Work done by SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI) logo: SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "Major Work done by SEBI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00008",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- **Improvement in Market design and regulation**\n- **Availability of newer products**\n- **Increase in market efficiency and transparency**",
+      "token_count_estimate": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI) logo: SEBI",
+        "Major Work done by SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI) logo: SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "Major Work done by SEBI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00009",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI) logo: SEBI",
+        "Major Work done by SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI) logo: SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "Major Work done by SEBI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00010",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: Indian Securities Market structure diagram",
+      "token_count_estimate": 14,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Indian Securities Market – Structure"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Indian Securities Market – Structure",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00011",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"SEBI - Regulator\"]\n    B[\"Stock Exchanges\"]\n    C[\"Clearing Corporations\"]\n    D[\"Depositories\"]\n    E[\"Companies\"]\n    F[\"Brokers\"]\n    G[\"Depository Participants (DPs)\"]\n    H[\"Other Intermediaries (Merchant Bankers, RTAs, etc.)\"]\n    A --> B\n    A --> C\n    A --> D\n    A --> E\n    B --> F\n    D --> G\n    E --> H\n```",
+      "token_count_estimate": 110,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Indian Securities Market – Structure"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Indian Securities Market – Structure",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00012",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Pre-requisites for buying/ selling shares in Securities market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Pre-requisites for buying/ selling shares in Securities market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00013",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    A[\"Savings Bank Account - Savings Account can be in any bank - Transfer/ receipt of funds from buying/ selling of securities\"]\n    B[\"Accounts needed to trade in securities market\"]\n    C[\"Trading Account - With SEBI registered Stock Broker( Trading Member/ TM) - To buy/ sell securities\"]\n    D[\"Demat Account - With a SEBI registered Depository Participant (DP) - To hold shares in Demat (electronic) mode\"]\n    A --> B\n    B --> C\n    B --> D\n```",
+      "token_count_estimate": 120,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Pre-requisites for buying/ selling shares in Securities market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Pre-requisites for buying/ selling shares in Securities market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00014",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00015",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    subgraph B [\"Basic Requirements\"]\n        P1[\"Proof of Identity\"]\n        P2[\"Proof of Address\"]\n        B1[\"PAN\"]\n        B2[\"Bank Account\"]\n        B3[\"Passport / Driving License/ Voter ID/ Aadhar / MGNREGA & Proof of Identity / any other Govt. approved Proof of Address\"]\n    end\n    A[\"Opening of Accounts\"]\n    subgraph A1 [\"Demat Account\"]\n    end\n    subgraph A2 [\"Trading Account\"]\n    end\n    B --> A\n```",
+      "token_count_estimate": 111,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00016",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "\\*AADHAR Card is not a compulsory document.",
+      "token_count_estimate": 11,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Pre-requisite for buying/ selling shares in Securities Market – Trading and Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00017",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Primary Market v/s Secondary Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market v/s Secondary Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00018",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "table",
+      "content": "| Features            | Primary Market                                             | Secondary Market                                                                                      |\n| ------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |\n| Definition          | - Securities issued first time to the public.              | - Trading of already issued and listed securities.                                                    |\n| Also called as      | - New Issue Market.                                        | - Post Issue Market.                                                                                  |\n| Price Determination | - By Issuer Company in consultation with Merchant Bankers. | - Supply and Demand Forces of Market.                                                                 |\n| Key Intermediaries  | - Merchant Bankers and RTAs                                | - Stock Brokers and DPs.                                                                              |\n| Purpose             | - Raise capital for expansion, diversification, etc.       | - Trading of securities. - Providing liquidity to investors. - Raising further capital for expansion. |",
+      "token_count_estimate": 331,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Primary Market v/s Secondary Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market v/s Secondary Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Features",
+          "Primary Market",
+          "Secondary Market"
+        ],
+        [
+          "Definition",
+          "- Securities issued first time to the public.",
+          "- Trading of already issued and listed securities."
+        ],
+        [
+          "Also called as",
+          "- New Issue Market.",
+          "- Post Issue Market."
+        ],
+        [
+          "Price Determination",
+          "- By Issuer Company in consultation with Merchant Bankers.",
+          "- Supply and Demand Forces of Market."
+        ],
+        [
+          "Key Intermediaries",
+          "- Merchant Bankers and RTAs",
+          "- Stock Brokers and DPs."
+        ],
+        [
+          "Purpose",
+          "- Raise capital for expansion, diversification, etc.",
+          "- Trading of securities. - Providing liquidity to investors. - Raising further capital for expansion."
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00019",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nflow_chart: Types of Public issues",
+      "token_count_estimate": 12,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Primary Market - Types of Public issues"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market - Types of Public issues",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00020",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Issues\"]\n    B[\"Public Issues\"]\n    C[\"Rights Issues\"]\n    D[\"Bonus Issues\"]\n    E[\"Private Placements\"]\n    F[\"IPO\"]\n    G[\"FPO\"]\n    H[\"Preferential Issue\"]\n    I[\"Qualified Institutional Placement\"]\n    J[\"Fresh Issues\"]\n    K[\"Offer for sale\"]\n    L[\"Fresh Issues\"]\n    M[\"Offer for sale\"]\n    A --> B\n    A --> C\n    A --> D\n    A --> E\n    B --> F\n    B --> G\n    E --> H\n    E --> I\n    F --> J\n    F --> K\n    G --> L\n    G --> M\n```",
+      "token_count_estimate": 160,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Primary Market - Types of Public issues"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market - Types of Public issues",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00021",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Investing - Due Diligence"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing - Due Diligence",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00022",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Investment without analysis is like driving on a highway blindfolded.\n\n❖ Pro active approach enabling investors to know about prospective investment.\n\n❖ Better understanding about the past performance.\n\n❖ Greater possibility of securing future growth of the investment.",
+      "token_count_estimate": 68,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Investing - Due Diligence",
+        "Why Due Diligence?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing - Due Diligence",
+          "original_level": 1
+        },
+        {
+          "heading": "Why Due Diligence?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00023",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Is the company’s revenue increasing?\n\n❖ Is the company actually making a profit?\n\n❖ Is the company able to repay its debts?\n\n❖ Is the company in a position strong enough to compete with its peers?",
+      "token_count_estimate": 50,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Investing - Due Diligence",
+        "What questions to ask before investing?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing - Due Diligence",
+          "original_level": 1
+        },
+        {
+          "heading": "What questions to ask before investing?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00024",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "How to apply in Public Issue?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply in Public Issue?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00025",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "table",
+      "content": "| ASBA                         |   | o Application Supported by Blocked Amount. o Facility provided by Self Certified Syndicate Banks (SCSCBs) o Full Bid Amount blocked in the bank account of the bidder.      |\n| ---------------------------- | - | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| UPI in ASBA                  |   | o For → a) Retail Individual Investors. b) Bidding for retail investors reserved up to Rs.5,00,000/-.                                                                       |\n|                              |   | o Application via UPI facility of Sponsor Bank.                                                                                                                             |\n| 3-in-1 Account               |   | o Applying in IPO through 3-in-1 account (demat, trading and bank account).                                                                                                 |\n| OFFLINE MODE and ONLINE MODE |   |                                                                                                                                                                             |\n| Filled Form                  |   | o To open a Demat Account first. o Investors may obtain Application Form from Stock Broker/ Sponsor Bank/ Exchange Website. o Form submitted to Stock Broker/ Sponsor Bank. |",
+      "token_count_estimate": 369,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "How to apply in Public Issue?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply in Public Issue?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'o Application Supported by Blocked Amount. o Facility provided by Self Certified Syndicate Banks (SCSCBs) o Full Bid Amount blocked in the bank account of the bidder.' expects numeric, got 'o For → a) Retail Individual Investors. b) Bidding...' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "ASBA",
+          "",
+          "o Application Supported by Blocked Amount. o Facility provided by Self Certified Syndicate Banks (SCSCBs) o Full Bid Amount blocked in the bank account of the bidder."
+        ],
+        [
+          "UPI in ASBA",
+          "",
+          "o For → a) Retail Individual Investors. b) Bidding for retail investors reserved up to Rs.5,00,000/-."
+        ],
+        [
+          "",
+          "",
+          "o Application via UPI facility of Sponsor Bank."
+        ],
+        [
+          "3-in-1 Account",
+          "",
+          "o Applying in IPO through 3-in-1 account (demat, trading and bank account)."
+        ],
+        [
+          "OFFLINE MODE and ONLINE MODE",
+          "",
+          ""
+        ],
+        [
+          "Filled Form",
+          "",
+          "o To open a Demat Account first. o Investors may obtain Application Form from Stock Broker/ Sponsor Bank/ Exchange Website. o Form submitted to Stock Broker/ Sponsor Bank."
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00026",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to apply in Public Issue?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply in Public Issue?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00027",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Part-owner of the company.\n- ❖ Right to receive corporate benefits like dividend, whenever declared.\n- ❖ Right to receive:\n  - Annual Reports\n  - Audited Financial Statements\n  - Notices of General Meetings and other notices\n  - Other information disseminated by company.\n- ❖ Right to attend company meetings.\n- ❖ Right to contribute in key corporate governance decisions through postal ballot/ e-voting.",
+      "token_count_estimate": 102,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Rights of a Shareholder"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00028",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Right to:",
+      "token_count_estimate": 7,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Rights of a Shareholder",
+        "(subject to certain limitations/ restrictions)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        },
+        {
+          "heading": "(subject to certain limitations/ restrictions)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00029",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Ask questions to the board of directors.\n- Place items on the agenda of general meetings.\n- Propose resolutions, etc.",
+      "token_count_estimate": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Rights of a Shareholder",
+        "(subject to certain limitations/ restrictions)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        },
+        {
+          "heading": "(subject to certain limitations/ restrictions)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00030",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Right to participate in matters needing shareholder approval like:",
+      "token_count_estimate": 17,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Rights of a Shareholder",
+        "(subject to certain limitations/ restrictions)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        },
+        {
+          "heading": "(subject to certain limitations/ restrictions)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00031",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To vote in company proceedings.\n- To approve mergers & acquisitions, appointment of directors on company board, changing auditors, etc.",
+      "token_count_estimate": 35,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Rights of a Shareholder",
+        "(subject to certain limitations/ restrictions)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        },
+        {
+          "heading": "(subject to certain limitations/ restrictions)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00032",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Right to Inspect company’s statutory books and records.\n\n❖ Right to Transfer shares by applicable laws.\n\n❖ To raise grievances, if any, against the company (using SCORES, etc.).",
+      "token_count_estimate": 45,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Rights of a Shareholder",
+        "(subject to certain limitations/ restrictions)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rights of a Shareholder",
+          "original_level": 1
+        },
+        {
+          "heading": "(subject to certain limitations/ restrictions)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00033",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00034",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Online KYC Process\n- Aadhaar authentication\n- e-Sign signature framework",
+      "token_count_estimate": 19,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "E-KYC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "E-KYC",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00035",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Acceptance of securities by way of pledge by client",
+      "token_count_estimate": 14,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "Pledge/ Re-pledge framework"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "Pledge/ Re-pledge framework",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00036",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To transfer securities held in client toward stock exchange for settlement obligation\n  - To pledge/re-pledge securities\n- DDPI serves the same purpose of PoA and mitigates risk.",
+      "token_count_estimate": 45,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "(Demand Deposit and Pledge Instruction)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "(Demand Deposit and Pledge Instruction)",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 8,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00037",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Demat account at reduced costs\n- For Retail Investors",
+      "token_count_estimate": 14,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "Basic Services Demat Account (BSDA)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "Basic Services Demat Account (BSDA)",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 10,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00038",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00039",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- An online grievance redressal facilitation platform provided by SEBI\n- Two Level Review\n- https://scores.sebi.gov.in/",
+      "token_count_estimate": 30,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00040",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To resolve dispute between the parties\n- Link :- https://smartodr.in/.",
+      "token_count_estimate": 20,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "SMART ODR"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "SMART ODR",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00041",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "Product labelling on basis of risk associated with the scheme.",
+      "token_count_estimate": 16,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "SEBI’s recent Investor Protection measures",
+        "Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI’s recent Investor Protection measures",
+          "original_level": 1
+        },
+        {
+          "heading": "Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00042",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nflow_chart: Mutual fund process diagram",
+      "token_count_estimate": 13,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00043",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Investors\"]\n    B[\"Fund Manager\"]\n    C[\"Securities\"]\n    D[\"Returns\"]\n    A -- \"pool their money with\" --> B\n    B -- \"Invest in\" --> C\n    C -- \"Generates\" --> D\n    D -- \"passed back to\" --> A\n```",
+      "token_count_estimate": 80,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "What is a Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00044",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nflow_chart: Venn diagram showing the reasons for mutual fund investment",
+      "token_count_estimate": 21,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Why Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Why Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00045",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Diversification\"]\n    B[\"Professional Management\"]\n    C[\"Tax Advantages\"]\n    D[\"Flexibility & Liquidity\"]\n    E[\"Return Potential\"]\n    F[\"Convenience\"]\n    G[\"WHY?\"]\n    A --- G\n    B --- G\n    C --- G\n    D --- G\n    E --- G\n    F --- G\n```",
+      "token_count_estimate": 87,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Why Mutual Fund?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Why Mutual Fund?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00046",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI wordmark",
+      "token_count_estimate": 5,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00047",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "a) Classification of mutual funds into 5 scheme",
+      "token_count_estimate": 12,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI",
+        "• Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "• Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00048",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Equity Schemes\n- Debt Schemes\n- Hybrid Schemes\n- Solution Oriented Schemes\n- Other Schemes.",
+      "token_count_estimate": 24,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI",
+        "• Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "• Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00049",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "table",
+      "content": "| Risk category   | Colour band  |\n| --------------- | ------------ |\n| LOW             | Light green  |\n| LOW to MODERATE | Yellow-green |\n| MODERATE        | Yellow       |\n| MODERATELY HIGH | Orange       |\n| HIGH            | Orange       |\n| VERY HIGH       | Red          |",
+      "token_count_estimate": 74,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI",
+        "• Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "• Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "Risk category",
+          "Colour band"
+        ],
+        [
+          "LOW",
+          "Light green"
+        ],
+        [
+          "LOW to MODERATE",
+          "Yellow-green"
+        ],
+        [
+          "MODERATE",
+          "Yellow"
+        ],
+        [
+          "MODERATELY HIGH",
+          "Orange"
+        ],
+        [
+          "HIGH",
+          "Orange"
+        ],
+        [
+          "VERY HIGH",
+          "Red"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00050",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "b) Product labelling of Mutual Funds as under:",
+      "token_count_estimate": 12,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI",
+        "• Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "• Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.88
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00051",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Low - principal at low risk\n- Low to Moderate - principal at moderately low risk\n- Moderate - principal at moderate risk\n- Moderately High - principal at moderately high risk\n- High - principal at high risk\n- Very High- Principal at very high risk.",
+      "token_count_estimate": 63,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Major Development and Investor Protection Measures of SEBI",
+        "• Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Major Development and Investor Protection Measures of SEBI",
+          "original_level": 1
+        },
+        {
+          "heading": "• Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00052",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ **“Investor Charter” for securities markets**",
+      "token_count_estimate": 15,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00053",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- SEBI (Published in November 2021, updated on December 2024)\n- Stock Exchange and Depository\n- Other intermediaries viz. Stock Brokers, Merchant Bankers, etc.",
+      "token_count_estimate": 40,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00054",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ **Objective of ‘Investor Charter’**",
+      "token_count_estimate": 11,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.875
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00055",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To promote transparency in markets\n- To enhance investor protection\n- To enhance trust and confidence among the investors",
+      "token_count_estimate": 31,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00056",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ **Key Elements of the Investor Charter**",
+      "token_count_estimate": 11,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00057",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Services which can be availed by investor\n- Timelines for completion of services\n- Do’s and Don’ts for investors\n- Rights and Responsibilities of investors\n- Grievance Redressal mechanism",
+      "token_count_estimate": 48,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00058",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ **Published on SEBI website and websites of Mlls/ Intermediaries.**",
+      "token_count_estimate": 18,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Investor Charter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.961
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00059",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Investor Charters of SEBI registered Intermediaries and Market Intermediaries Institutions viz. Exchanges and Depositories:",
+      "token_count_estimate": 35,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Investor Charter of Intermediaries"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter of Intermediaries",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00060",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Investor Charter – Stock Exchange\n- Investor Charter – Stock Broker\n- Investor Charter – Depositories & Depository Participants (DPs)\n- Investor Charter – Mutual Fund\n- Investor Charter – Merchant Bankers\n- Investor Charter – Registrar and Share Transfer Agents\n- Investor Charter – Investment Advisers (IAs)\n- Investor Charter of other intermediaries are displayed on SEBI’s Investor website and website of respective institutions.",
+      "token_count_estimate": 109,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Investor Charter of Intermediaries"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Charter of Intermediaries",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00061",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Do’s and Dont’s of buying/ selling shares in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Dont’s of buying/ selling shares in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00062",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Make sure to receive funds / securities in your account within one (1) day of pay-out date.\n- ❖ Please read and understand Power of Attorney (PoA) before executing it. Please remember that PoA is not a mandatory document.\n- ❖ Ensure to receive Contract Notes within 24 hours of your trades.\n- ❖ Ensure to receive statement of account **on weekly basis** from your stock broker.\n- ❖ Avoid keeping excess money in broking account.\n- ❖ Ensure that Stock Broker doesn’t pledge your securities to raise funds.\n- ❖ Don’t keep signed delivery instruction slip with DP/ stock broker.\n- ❖ Regularly verify balances of securities in your demat account.",
+      "token_count_estimate": 162,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Do’s and Dont’s of buying/ selling shares in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Dont’s of buying/ selling shares in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00063",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Do’s and Dont’s of buying/ selling shares in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Dont’s of buying/ selling shares in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00064",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ To receive Email / SMS Alerts : Please ensure that your email id and mobile number are updated periodically with the stock broker/ DP.\n\n❖ Don’t trust any hot investment tips promising unrealistic returns on investments.\n\n❖ Don't blindly imitate investment decisions of others who may have profited from their investment decisions.\n\n❖ Get clear about all brokerage, commissions, fees, other charges.\n\n❖ Make payments by banking channel / cheque only in favour of stock broker.\n\n❖ Don’t share your internet trading account password with anyone.\n\n❖ Don't blindly follow advertisements/ media reports about the financial performance of companies, as they may be misleading.",
+      "token_count_estimate": 168,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Do’s and Dont’s of buying/ selling shares in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Dont’s of buying/ selling shares in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00065",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Advice to Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Advice to Investors",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00066",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Be aware of your Rights and Responsibilities. Read SEBI’s Investor charter which contains rights and responsibilities of investors\n- ❖ Read Investor Charter of Registered Intermediaries. It is available on their respective website\n- ❖ Take informed decision and do proper due diligence while investing.\n- ❖ No impulsive buying or panic selling.\n- ❖ Deal only with SEBI registered Intermediaries.\n- ❖ Caution against unsolicited investment tips.",
+      "token_count_estimate": 112,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Advice to Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Advice to Investors",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00067",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Complaints can be filed against entities like:",
+      "token_count_estimate": 15,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Investor Grievance Redressal - SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal - SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00068",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Listed companies; Stock Brokers; Stock Exchanges; Depository / Depository Participants; Registrars to an Issue / Share Transfer Agent; Mutual Funds / Portfolio Managers; Bankers to an Issue; Collective Investment Schemes; Credit Rating Agencies; Custodians of Securities; Debenture Trustees; Merchant Bankers / Underwriters.",
+      "token_count_estimate": 82,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Investor Grievance Redressal - SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal - SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00069",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "https://scores.sebi.gov.in/ : \\*\\*S\\*\\*EBI \\*\\*C\\*\\*omplaints \\*\\*R\\*\\*edressal \\*\\*S\\*\\*ystem (SCORES)\n\n❖ Investor friendly, Centralized Web based complaints redress system.\n\n❖ Online filing of complaints and status can be viewed online.\n\n❖ SCORES Mobile App: available on both iOS and Android platforms.",
+      "token_count_estimate": 92,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Investor Grievance Redressal - SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal - SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.95
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00070",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ SEBI Investor Website: http://investor.sebi.gov.in\n\n❖ SEBI Toll-Free Help Line No's: **1800 22 7575** and\n\n**1800 266 7575**\n\n(9:00 am - 05:00 pm on all days except declared holidays and Sunday)\n\n❖ ASK SEBI:\n\n(email ID for Investor Assistance for general queries)\n\n❖ Details of SEBI offices in various cities/ towns can be found on the address: https://www.sebi.gov.in/contact-us.html.\n\nlogo: SEBI",
+      "token_count_estimate": 116,
+      "page_start": 26,
+      "page_end": 27,
+      "section_path": [
+        "Investor Grievance Redressal - SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal - SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00071",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00072",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Trading & Demat Account Opening Form\n- ❖ Documents in Account Opening Form - Trading & Demat Account\n- ❖ Modes of Placing Orders to trade\n- ❖ Contract Note\n- ❖ How to settle buy and sell trade?\n- ❖ Payment of Margins\n- ❖ Early Pay-in\n- ❖ Grievance Redressal",
+      "token_count_estimate": 66,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00073",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Trading & Demat Account Opening Form"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading & Demat Account Opening Form",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00074",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "table",
+      "content": "| Proof of Identity (Any one)                                             | Proof of Address (Any one)                      |\n| ----------------------------------------------------------------------- | ----------------------------------------------- |\n| Permanent account number (PAN) card (Mandatory)                         | Voter ID card                                   |\n| Voter ID card                                                           | Driving License                                 |\n| Driving License                                                         | Passport                                        |\n| Passport                                                                | Ration Card                                     |\n| Aadhaar Card                                                            | Aadhaar Card                                    |\n| Any other valid identity card issued by the Central or State government | Bank account statement or bank passbook         |\n|                                                                         | Utility bills e.g. electricity bill or gas bill |",
+      "token_count_estimate": 284,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Trading & Demat Account Opening Form",
+        "Documents required to open Trading and Demat account:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading & Demat Account Opening Form",
+          "original_level": 1
+        },
+        {
+          "heading": "Documents required to open Trading and Demat account:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Proof of Identity (Any one)",
+          "Proof of Address (Any one)"
+        ],
+        [
+          "Permanent account number (PAN) card (Mandatory)",
+          "Voter ID card"
+        ],
+        [
+          "Voter ID card",
+          "Driving License"
+        ],
+        [
+          "Driving License",
+          "Passport"
+        ],
+        [
+          "Passport",
+          "Ration Card"
+        ],
+        [
+          "Aadhaar Card",
+          "Aadhaar Card"
+        ],
+        [
+          "Any other valid identity card issued by the Central or State government",
+          "Bank account statement or bank passbook"
+        ],
+        [
+          "",
+          "Utility bills e.g. electricity bill or gas bill"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00075",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "Documents collected in terms of KYC (Know Your client) Requirements. KYC is a one-time process and is valid across all the stock brokers and DPs.",
+      "token_count_estimate": 37,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Trading & Demat Account Opening Form",
+        "Documents required to open Trading and Demat account:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading & Demat Account Opening Form",
+          "original_level": 1
+        },
+        {
+          "heading": "Documents required to open Trading and Demat account:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00076",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nAccount Opening Form has two type of documents :",
+      "token_count_estimate": 15,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Documents in Account Opening Forms",
+        "- Trading & Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Documents in Account Opening Forms",
+          "original_level": 1
+        },
+        {
+          "heading": "- Trading & Demat Account",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00077",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Rights & Obligations of Stock Broker and Investor.\n- Uniform Risk Disclosure Documents.\n- Do’s and Don’ts for trading on Exchanges.\n- Policies and Procedures of Stock Broker.\n- Tariff Sheet.",
+      "token_count_estimate": 48,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Documents in Account Opening Forms",
+        "- Trading & Demat Account",
+        "MANDATORY DOCUMENTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Documents in Account Opening Forms",
+          "original_level": 1
+        },
+        {
+          "heading": "- Trading & Demat Account",
+          "original_level": 2
+        },
+        {
+          "heading": "MANDATORY DOCUMENTS",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00078",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Running Account Authorization.\n- Power of Attorney (PoA).\n- Demand Debit and Pledge Instruction (DDPI).\n- Electronic Contract Note (ECN) Declaration.\n- Consent for electronic communication and receiving alerts (Email/ SMS).",
+      "token_count_estimate": 57,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Documents in Account Opening Forms",
+        "- Trading & Demat Account",
+        "VOLUNTARY DOCUMENTS**"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Documents in Account Opening Forms",
+          "original_level": 1
+        },
+        {
+          "heading": "- Trading & Demat Account",
+          "original_level": 2
+        },
+        {
+          "heading": "VOLUNTARY DOCUMENTS**",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00079",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "\\*\\*(to be submitted only if investor is availing of additional services)",
+      "token_count_estimate": 19,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Documents in Account Opening Forms",
+        "- Trading & Demat Account",
+        "VOLUNTARY DOCUMENTS**"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Documents in Account Opening Forms",
+          "original_level": 1
+        },
+        {
+          "heading": "- Trading & Demat Account",
+          "original_level": 2
+        },
+        {
+          "heading": "VOLUNTARY DOCUMENTS**",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00080",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Investor to get two options regarding nomination",
+      "token_count_estimate": 16,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Nomination for Trading Account / Demat / Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Nomination for Trading Account / Demat / Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00081",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To provide nomination in the prescribed form up to three person along with their percentage\n- Opting out of nomination through prescribed declaration form",
+      "token_count_estimate": 39,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Nomination for Trading Account / Demat / Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Nomination for Trading Account / Demat / Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00082",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Applicable for opening new Demat account and trading accounts on or after October 01, 2021\n\n❖ Applicable for investor subscribing to mutual fund units on or after October 01, 2022.\n\n❖ For existing unit holder, AMC shall provide an option to submit",
+      "token_count_estimate": 63,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Nomination for Trading Account / Demat / Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Nomination for Trading Account / Demat / Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00083",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- In case of physical option, the form shall carry the wet signature\n- In case of online option, AMC shall validate the form using e-Sign Or through two factor authentication (2FA)",
+      "token_count_estimate": 45,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Nomination for Trading Account / Demat / Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Nomination for Trading Account / Demat / Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00084",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Power of Attorney (PoA) is **Optional** and should not be insisted upon for opening of the client account.\n\n❖ PoA executed in favour of a Stock Broker by the client should limited to the following:",
+      "token_count_estimate": 53,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Power of Attorney (PoA)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Power of Attorney (PoA)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00085",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Transfer of fund of client for settlement obligation\n- Enable stock broker and depository participants to operate bank account to meet settlement obligations",
+      "token_count_estimate": 40,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Power of Attorney (PoA)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Power of Attorney (PoA)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00086",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ A valid PoA must be 'franked' (i.e stamped).\n\n❖ This is applicable with effect from September 18, 2022.",
+      "token_count_estimate": 28,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Power of Attorney (PoA)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Power of Attorney (PoA)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00087",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ To safeguard the interests of investors, a new document called - Demat, Debit and Pledge Instruction (DDPI).\n\n❖ DDPI shall serve the same purpose of PoA and significantly mitigate the misuse of PoA\n\n❖ DDPI limited for following purposes only:",
+      "token_count_estimate": 64,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Demat, Debit and Pledge Instruction (DDPI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat, Debit and Pledge Instruction (DDPI)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00088",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To transfer securities held in your account towards stock exchange related deliveries or settlement obligations\n- To pledge/re-pledge securities\n- Mutual fund transactions being executed on stock exchange order entry platforms (shall be in compliance with SEBI circulars)\n- Tendering shares in open offers (shall be in compliance with SEBI circulars)",
+      "token_count_estimate": 88,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Demat, Debit and Pledge Instruction (DDPI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat, Debit and Pledge Instruction (DDPI)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00089",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Came into effect from November 18, 2022.",
+      "token_count_estimate": 11,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Demat, Debit and Pledge Instruction (DDPI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat, Debit and Pledge Instruction (DDPI)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00090",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nflow_chart: Modes of placing orders to trade",
+      "token_count_estimate": 14,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Modes of Placing Orders to trade"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modes of Placing Orders to trade",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00091",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Visit to Broker's Office\"]\n    B[\"Trade via Phone Call\"]\n    C[\"Through an email to Stock Broker\"]\n    D[\"By using Stock Broker's website\"]\n    E[\"By using Stock Broker's Mobile App\"]\n    F[\"Modes of placing orders to Trade\"]\n    A --> B\n    B --> C\n    C --> D\n    D --> E\n    E --> A\n```",
+      "token_count_estimate": 101,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Modes of Placing Orders to trade"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modes of Placing Orders to trade",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00092",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "While placing order to trade you receive SMS/ Email alerts on your registered mobile number and email account.",
+      "token_count_estimate": 28,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Modes of Placing Orders to trade"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Modes of Placing Orders to trade",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.97
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00093",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Contract Note"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Contract Note",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00094",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Record of any transaction.\n- Confirmation of trade done.\n- In case of discrepancy, contact your broker immediately.",
+      "token_count_estimate": 30,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Contract Note",
+        "What is a Contract note?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Contract Note",
+          "original_level": 1
+        },
+        {
+          "heading": "What is a Contract note?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00095",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Details of transaction.\n- Date, Time, Price, Quantity, Trade ID, various charges/ levies, etc.",
+      "token_count_estimate": 24,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Contract Note",
+        "What does a Contract Note contain?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Contract Note",
+          "original_level": 1
+        },
+        {
+          "heading": "What does a Contract Note contain?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00096",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Within 24 hours from the date of trade execution.\n- Electronic Contract Note sent to registered email ID.\n- Can opt for Physical Contract Note.\n- Quarterly statement of funds and securities.",
+      "token_count_estimate": 48,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Contract Note",
+        "How to receive a Contract Note?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Contract Note",
+          "original_level": 1
+        },
+        {
+          "heading": "How to receive a Contract Note?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00097",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "How to settle buy and sell trade?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to settle buy and sell trade?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00098",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Pay-in of funds/ securities: Transfer of funds/ securities from broker’s account to exchange’s account.\n- Funds / Securities:\n  - Cash Segment - On or before T+1\n  - Derivatives Segment - On or Before T+1\n- Only Cheque/ NEFT/ RTGS to the Stock broker only.",
+      "token_count_estimate": 65,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "How to settle buy and sell trade?",
+        "❖ Pay-in of funds and /securities:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to settle buy and sell trade?",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Pay-in of funds and /securities:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00099",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Transfer of funds/ securities from broker’s account to client’s account once trade of securities has been executed.\n- Funds / Shares to be received in Investor’s Demat Account within 24 hours of pay-out day.",
+      "token_count_estimate": 53,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "How to settle buy and sell trade?",
+        "❖ Pay out of Funds and securities:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to settle buy and sell trade?",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Pay out of Funds and securities:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00100",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Given by Stock Exchange for settlement of every buy/ sell trade, through Settlement Guarantee Fund (SGF).",
+      "token_count_estimate": 27,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "How to settle buy and sell trade?",
+        "❖ Counter Party Guarantee:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to settle buy and sell trade?",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Counter Party Guarantee:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00101",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "Payment of Margins"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Payment of Margins",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00102",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Margin to be placed with broker before placing orders.\n  - Money or Securities or both\n- Check Margin requirement on the website of Stock Exchange.\n- Margin paid in securities form :\n  - By way pledge, instead of transfer of shares in broker’s demat account.\n  - Margin payments – Authenticated by One Time Password (OTP).",
+      "token_count_estimate": 81,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "Payment of Margins"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Payment of Margins",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00103",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Effective from September 01, 2020.\n- Investors can pay margin in form of “Securities”, if :\n  - Securities are pledged in favour of Stock Broker.",
+      "token_count_estimate": 37,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "Payment of Margins",
+        "How to Pay Margin in Securities Margin Pledge"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Payment of Margins",
+          "original_level": 1
+        },
+        {
+          "heading": "How to Pay Margin in Securities Margin Pledge",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00104",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Stock Brokers can accept securities (viz. shares) as collateral only in form of margin pledge created on the securities held in client’s demat account.",
+      "token_count_estimate": 39,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "Payment of Margins",
+        "What’s New?:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Payment of Margins",
+          "original_level": 1
+        },
+        {
+          "heading": "What’s New?:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00105",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "Margin Pledge"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Margin Pledge",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00106",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Give instruction to create margin pledge on securities.\n- Instruction may be given in:\n  - Physical form\n  - Electronically through “SPEED-e” (for NSDL) and “Easi/ Easiest” (for CDSL).",
+      "token_count_estimate": 47,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "Margin Pledge",
+        "❖ What does the Investor need to do?:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Margin Pledge",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ What does the Investor need to do?:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00107",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Created in favor of a “specially designated” demat account of the stock broker/ clearing member.\n- Name of the account :\n  - **TM – Client Securities Margin Pledge Account or TM / CM – Client Securities Margin Pledge Account**.",
+      "token_count_estimate": 58,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "Margin Pledge",
+        "❖ Pledged to whom?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Margin Pledge",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Pledged to whom?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00108",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 39,
+      "page_end": 39,
+      "section_path": [
+        "Early Pay-in"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Early Pay-in",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00109",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Payment of funds/ delivery of shares (in case of buy/sell) to the Exchange by pay-in time on settlement date.\n- ❖ Early Pay-in: When Investor pays funds / delivers shares before this designated time.",
+      "token_count_estimate": 51,
+      "page_start": 39,
+      "page_end": 39,
+      "section_path": [
+        "Early Pay-in"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Early Pay-in",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00110",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Upon early pay-in of Funds: No margin needs to be paid (subject to bank confirmation)\n- Upon early pay-in of securities: No margin needs to be paid. Stock Brokers to provide early pay-in details to the Stock Exchange in a specified format.",
+      "token_count_estimate": 61,
+      "page_start": 39,
+      "page_end": 39,
+      "section_path": [
+        "Early Pay-in",
+        "Exemption:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Early Pay-in",
+          "original_level": 1
+        },
+        {
+          "heading": "Exemption:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00111",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ If investor has dispute with his Stock Broker:\n\ni. Immediately question the Stock Broker about any transaction that you do not understand or you did not authorize your trading member.\n\nii. Investor should raise such complaint in writing to the trading member and retain copies of all related correspondence done with the trading member.\n\niii. In case your complaint has not been addressed/ redressed by the trading member file complaint with Stock Exchange.\n\niv. In case you don’t receive any satisfactory response/ redressal of your grievance from Stock Exchange as well, you may file your complaint on SEBI SCORES.",
+      "token_count_estimate": 158,
+      "page_start": 40,
+      "page_end": 40,
+      "section_path": [
+        "Investor Grievance Redressal"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00112",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Complaints at Exchange can be filed by Investor via :\n\ni. Online portal of the Exchange\n\nii. Email\n\niii. Physical letter at any Investor Service Centre\n\niv. Complaint can be filed by investor at the nearest Investor Service Centre (ISC)\n\n❖ In case aggrieved by the resolution given by Stock Exchange\n\n➔ Approach SCORES or SMART ODR\n\nlogo: SEBI",
+      "token_count_estimate": 90,
+      "page_start": 41,
+      "page_end": 42,
+      "section_path": [
+        "Investor Grievance Redressal"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 42,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00113",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 43,
+      "page_end": 43,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 43,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00114",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Demat Account\n- ❖ Basic Services Demat Account (BSDA)\n- ❖ Services offered by Depositories\n- ❖ Investor holding physical shares\n- ❖ Transmission of Securities\n- ❖ What is a Pledge?\n- ❖ Margin Pledge\n- ❖ Consolidated Account Statement\n- ❖ Investor Grievance Redressal",
+      "token_count_estimate": 68,
+      "page_start": 43,
+      "page_end": 43,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 43,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00115",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Depository Participant – Agent of Depository.\n\n– Opens Demat Accounts for clients on behalf of Depository.",
+      "token_count_estimate": 30,
+      "page_start": 44,
+      "page_end": 44,
+      "section_path": [
+        "Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00116",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    A[\"Demat Account Number\"]\n    B[\"CDSL Numeric Character e.g.: 0123456789098765\"]\n    C[\"NSDL Numeric Code starting with “IN” e.g.: IN01234567890987\"]\n    A --- B\n    A --- C\n```",
+      "token_count_estimate": 60,
+      "page_start": 44,
+      "page_end": 44,
+      "section_path": [
+        "Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00117",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "Demat Account Numbers are combinations of DP ID and Customer ID and are unique for every customer.",
+      "token_count_estimate": 25,
+      "page_start": 44,
+      "page_end": 44,
+      "section_path": [
+        "Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00118",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Basic Services Demat Account (BSDA)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Basic Services Demat Account (BSDA)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00119",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "table",
+      "content": "| Value of Holdings in the Demat Account (Debt as well as other than debt securities combined) | Maximum Annual Maintenance Charges     |\n| -------------------------------------------------------------------------------------------- | -------------------------------------- |\n| Up to 4 lakhs                                                                                | NIL                                    |\n| More than ₹ 4 lakhs but up to ₹10 lakhs                                                      | ₹ 100                                  |\n| More than ₹10 lakhs                                                                          | Not a BSDA. Regular AMC may be levied. |",
+      "token_count_estimate": 200,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Basic Services Demat Account (BSDA)",
+        "Facility for retail investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Basic Services Demat Account (BSDA)",
+          "original_level": 1
+        },
+        {
+          "heading": "Facility for retail investors",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Value of Holdings in the Demat Account (Debt as well as other than debt securities combined)",
+          "Maximum Annual Maintenance Charges"
+        ],
+        [
+          "Up to 4 lakhs",
+          "NIL"
+        ],
+        [
+          "More than ₹ 4 lakhs but up to ₹10 lakhs",
+          "₹ 100"
+        ],
+        [
+          "More than ₹10 lakhs",
+          "Not a BSDA. Regular AMC may be levied."
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00120",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "*Eg: Debt securities = Rs.1,50,000/- & Equity Shares = Rs.2,00,000/- ➔ NO AMC Charge.*",
+      "token_count_estimate": 34,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Basic Services Demat Account (BSDA)",
+        "Facility for retail investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Basic Services Demat Account (BSDA)",
+          "original_level": 1
+        },
+        {
+          "heading": "Facility for retail investors",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00121",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 46,
+      "page_end": 46,
+      "section_path": [
+        "Services offered by Depositories"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Services offered by Depositories",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 46,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00122",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Dematerialization (Demat): converting physical certificates to electronic form.\n- Rematerialisation (Remat): Reverse of Demat, i.e. converting electronic securities into physical certificates.\n- Transfer of securities\n- Change of beneficial ownership",
+      "token_count_estimate": 63,
+      "page_start": 46,
+      "page_end": 46,
+      "section_path": [
+        "Services offered by Depositories"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Services offered by Depositories",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 46,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00123",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Settlement of trades done on exchange connected to the Depository.\n\n❖ Service can be availed through **Depository Participant (DP)**\n\n❖ Many Stock Brokers and Banks function as DPs and investors can open a new demat account with them.\n\n❖ Enabled e-voting by way of single login",
+      "token_count_estimate": 73,
+      "page_start": 47,
+      "page_end": 47,
+      "section_path": [
+        "Services offered by Depositories"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Services offered by Depositories",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 47,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00124",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Through client demat accounts\n- Through website of depository and depository participants\n- Confirmatory SMS to the shareholders by depository",
+      "token_count_estimate": 36,
+      "page_start": 47,
+      "page_end": 47,
+      "section_path": [
+        "Services offered by Depositories"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Services offered by Depositories",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 47,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00125",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ **It is mandatory for all holders of physical securities in listed company to furnish the following documents/details to the RTA :-**",
+      "token_count_estimate": 37,
+      "page_start": 48,
+      "page_end": 48,
+      "section_path": [
+        "Investor Holding Physical Shares"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Holding Physical Shares",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00126",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Valid PAN\n- Nomination/Declaration to opt-out\n- Contact Details(Postal Address, email ID and Mobile number)\n- Bank Account Details (Bank Name, Branch, Account Number, IFS Code)\n- Specimen Signature",
+      "token_count_estimate": 50,
+      "page_start": 48,
+      "page_end": 48,
+      "section_path": [
+        "Investor Holding Physical Shares"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Holding Physical Shares",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00127",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ **Procedure for issuance of duplicate securities certificates**",
+      "token_count_estimate": 17,
+      "page_start": 48,
+      "page_end": 48,
+      "section_path": [
+        "Investor Holding Physical Shares"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Holding Physical Shares",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00128",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- If Value of securities is less than Rs. Five Lakhs\n  - Affidavit and indemnity bond\n- If Value of securities is more than Rs. Five Lakhs\n  - Copy of FIR/e-FIR/Court Injunction etc.\n  - Affidavit and Indemnity bond\n  - Advertisement in newspaper regarding loss of securities",
+      "token_count_estimate": 69,
+      "page_start": 48,
+      "page_end": 48,
+      "section_path": [
+        "Investor Holding Physical Shares"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Holding Physical Shares",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00129",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Transfer of securities balances in a demat account due to:",
+      "token_count_estimate": 18,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "Transmission of Securities"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission of Securities",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 49,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00130",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- Death, bankruptcy, lunacy, etc. of the account holder,\n- To legal heir/ another holder.",
+      "token_count_estimate": 23,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "Transmission of Securities"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission of Securities",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00131",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Not a voluntary act of the account holder.\n\n❖ Transfer brought about by operation of law i.e. a person cannot ask for transmission of shares from his/her own Demat account.\n\n❖ Transmission process – Simple and Fast.",
+      "token_count_estimate": 55,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "Transmission of Securities"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission of Securities",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 49,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 49,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.906
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00132",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "❖ The surviving joint holder/s, nominee or legal heirs of the deceased account holder need to approach the Depository Participant (DP).\n\n❖ For shares held in Physical Form: Approach each Company and their respective RTAs.",
+      "token_count_estimate": 56,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "Transmission of Securities",
+        "Steps for Transmission:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission of Securities",
+          "original_level": 1
+        },
+        {
+          "heading": "Steps for Transmission:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 49,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00133",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nPledge: Deposit of some personal property as collateral for a debt.\n\nInvestor wants to Borrow Funds to pay margin\n\nHe may pledge his owned securities (shares, bonds, etc.) to borrow funds.\n\nPledged securities act as collateral for the loan. Pledgee/ Creditor only has possession of pledged securities and not ownership/ title to the pledged securities.\n\nIf borrower of funds(pledger) defaults on repayment → lender of funds (pledgee) can sell the securities and recover his money\n\nSecurities are provisionally moved from pledger’s/ debtor’s securities account to pledgee’s/ creditor’s securities account.",
+      "token_count_estimate": 154,
+      "page_start": 50,
+      "page_end": 50,
+      "section_path": [
+        "What is a Pledge ?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Pledge ?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 50,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00134",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "Consolidated Account Statement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Consolidated Account Statement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00135",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ➢ **Summary of Investments**\n- ➢ **Holding Statement:**",
+      "token_count_estimate": 18,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "Consolidated Account Statement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Consolidated Account Statement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00136",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    H[\"Holding Statement\"] --> E[\"EQUITY\"]\n    H --> D[\"DEBT\"]\n    H --> M[\"MUTUAL FUNDS\"]\n```",
+      "token_count_estimate": 46,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "Consolidated Account Statement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Consolidated Account Statement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00137",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- ➢ **Statement of Transactions:**\n- Debit of securities\n- Credit of securities\n- Pledge of securities\n- Margin Pledge / Re-pledge for trading\n- ➢ Issued by Depository to account of Beneficial Owner (BO).",
+      "token_count_estimate": 51,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "Consolidated Account Statement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Consolidated Account Statement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00138",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 52,
+      "page_end": 52,
+      "section_path": [
+        "Investor Grievance Redressal"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 52,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00139",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- CDSL : https://www.cdslindia.com/Footer/grievances.aspx\n- NSDL: https://nsdl.co.in/nsdlnews/investors.php",
+      "token_count_estimate": 36,
+      "page_start": 52,
+      "page_end": 52,
+      "section_path": [
+        "Investor Grievance Redressal",
+        "Online system :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        },
+        {
+          "heading": "Online system :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 52,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00140",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- CDSL :\n- NSDL:",
+      "token_count_estimate": 6,
+      "page_start": 52,
+      "page_end": 52,
+      "section_path": [
+        "Investor Grievance Redressal",
+        "Via email :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        },
+        {
+          "heading": "Via email :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 52,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00141",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- CDSL : 1800-22-5533\n- NSDL: 1800-22-2990",
+      "token_count_estimate": 16,
+      "page_start": 52,
+      "page_end": 52,
+      "section_path": [
+        "Investor Grievance Redressal",
+        "Toll Free Numbers :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Grievance Redressal",
+          "original_level": 1
+        },
+        {
+          "heading": "Toll Free Numbers :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 52,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00142",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI **भारतीय प्रतिभूति और विनिमय बोर्ड** **Securities and Exchange Board of India** | logo: NISM **National Institute of Securities Markets** A Capacity Building Initiative of SEBI\n\nTEST YOUR KNOWLEDGE WITH",
+      "token_count_estimate": 64,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "SEBI Investor Certification Exam"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Certification Exam",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00143",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead\n\nphoto: person giving a thumbs up with certificate and free badge graphics",
+      "token_count_estimate": 53,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "SEBI-Investor Certification Exam"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI-Investor Certification Exam",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00144",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "icon: computer server Test your knowledge of securities Markets and investment.\n\nicon: server Test yor knowledge about investment process and associated risks\n\nicon: server Test your attitude and behaviour towards Investment\n\nicon: phone **+91 8080806476**\n\nicon: email ****",
+      "token_count_estimate": 69,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "SEBI-Investor Certification Exam",
+        "Think you know the basics of securities market?",
+        "Benefits:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI-Investor Certification Exam",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "Benefits:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00145",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "list",
+      "content": "- To test your Knowledge about securities market",
+      "token_count_estimate": 12,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "SEBI-Investor Certification Exam",
+        "Think you know the basics of securities market?",
+        "FREE ONLINE CERTIFICATION EXAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI-Investor Certification Exam",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "FREE ONLINE CERTIFICATION EXAM",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 14,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00146",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "icon: ribbon badge **Free Study Material**\n\nicon: ribbon badge **No Exam Fee**\n\ncode: registration QR code **SCAN FOR REGISTRATION**\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\ncode: SEBI website QR code **SCAN TO VISIT**\n**SEBI Investor Website** **https://Investor.Sebi.Gov.in**",
+      "token_count_estimate": 87,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "SEBI-Investor Certification Exam",
+        "Think you know the basics of securities market?",
+        "FREE ONLINE CERTIFICATION EXAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI-Investor Certification Exam",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "FREE ONLINE CERTIFICATION EXAM",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00147",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **SaaR̄thi App**\n\nlogo: SEBI SaaR̄thi Investor Education\n\ncode: SEBI SaaR̄thi app download QR code\n\nlogo: SEBI SaaR̄thi app download on App Store\n\ncode: SEBI SaaR̄thi app download on Google Play\n\nicon: user profile icon\n\nUser-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: video conferencing icon\n\nResources and Educational Videos designed to increase investor awareness.\n\nicon: megaphone icon\n\nUnbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass icon\n\nReliable and essential insights into the securities market.\n\nicon: clock icon\n\nVital for young investors, who are at the beginning of their financial journey\n\nicon: calculator icon\n\nAccess a range of Financial Tools and Calculators,\n\nicon: health check icon\n\nDo your Financial Health Check-up,\n\n*Empower yourself in the world of investing*\n\nscreenshot: SEBI SaaR̄thi app interface showing Money Matters, SIP Calculator, and Investment guides",
+      "token_count_estimate": 270,
+      "page_start": 54,
+      "page_end": 54,
+      "section_path": [
+        "SEBI SaaR̄thi App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI SaaR̄thi App",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 54,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 54,
+          "item_index": 22,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00148",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n**https://investor.sebi.gov.in**\n\nicon: hand holding a coin with a dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: stack of books\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with a dollar sign and heartbeat line\n\nEvaluate your Financial Health with the easy check.\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**",
+      "token_count_estimate": 143,
+      "page_start": 55,
+      "page_end": 55,
+      "section_path": [
+        "New SEBI Investor Website"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 55,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-securities-markets:00149",
+      "document_id": "introduction-to-securities-markets",
+      "source_pdf": "introduction-to-securities-markets.pdf",
+      "chunk_type": "prose",
+      "content": "*Empower yourself in the world of investing*\n\nMoney Matters : Lets Understand Investment : Avenue to Grow Your Money Securities Market Investment : Lets Learn\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\ncode: QR code to visit the SEBI Investor Website\n\nphoto: laptop, smartphone and tablet displaying the SEBI investor website\n\nlogo: SEBI",
+      "token_count_estimate": 89,
+      "page_start": 55,
+      "page_end": 56,
+      "section_path": [
+        "New SEBI Investor Website",
+        "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        },
+        {
+          "heading": "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 55,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 55,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 56,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 5,
+      "item_index": 4,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 5,
+      "item_index": 8,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 5,
+      "item_index": 9,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 12,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'o Application Supported by Blocked Amount. o Facility provided by Self Certified Syndicate Banks (SCSCBs) o Full Bid Amount blocked in the bank account of the bidder.' expects numeric, got 'o For → a) Retail Individual Investors. b) Bidding...' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 19,
+      "item_index": 5,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ]
+    }
+  ]
+}

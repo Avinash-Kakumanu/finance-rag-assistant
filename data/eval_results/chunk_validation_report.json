@@ -1,0 +1,535 @@
+{
+  "validator_version": "1.0",
+  "source_directory": "data/json_extracts",
+  "chunk_directory": "data/json_chunks",
+  "document_count": 25,
+  "error_count": 2,
+  "warning_count": 32,
+  "documents": [
+    {
+      "document_id": "beginners-guide-capital-markets",
+      "chunk_count": 55,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "corporate-actions-dividends-bonus-splits",
+      "chunk_count": 39,
+      "error_count": 0,
+      "warning_count": 2,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "corporate-actions-dividends-bonus-splits:00014",
+            "token_count_estimate": 664,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "corporate-actions-dividends-bonus-splits:00016",
+            "token_count_estimate": 647,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "depository-services",
+      "chunk_count": 120,
+      "error_count": 0,
+      "warning_count": 2,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "depository-services:00054",
+            "token_count_estimate": 2631,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "depository-services:00101",
+            "token_count_estimate": 627,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "fame-fourth-edition",
+      "chunk_count": 151,
+      "error_count": 0,
+      "warning_count": 2,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "fame-fourth-edition:00004",
+            "token_count_estimate": 951,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "fame-fourth-edition:00149",
+            "token_count_estimate": 524,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "financial-education-booklet-english",
+      "chunk_count": 322,
+      "error_count": 0,
+      "warning_count": 1,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "financial-education-booklet-english:00110",
+            "token_count_estimate": 643,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "financial-planning-guide-english",
+      "chunk_count": 173,
+      "error_count": 0,
+      "warning_count": 2,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "financial-planning-guide-english:00151",
+            "token_count_estimate": 546,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "financial-planning-guide-english:00158",
+            "token_count_estimate": 935,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "how-to-buy-and-sell-shares",
+      "chunk_count": 267,
+      "error_count": 1,
+      "warning_count": 5,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00092",
+            "token_count_estimate": 614,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00096",
+            "token_count_estimate": 1077,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00099",
+            "token_count_estimate": 1135,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00189",
+            "token_count_estimate": 1649,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "error",
+          "code": "token_limit_exceeded",
+          "message": "Chunk exceeds the configured estimated token limit.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00250",
+            "token_count_estimate": 560,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-buy-and-sell-shares:00252",
+            "token_count_estimate": 748,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "how-to-invest-in-ipo",
+      "chunk_count": 121,
+      "error_count": 0,
+      "warning_count": 6,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00032",
+            "token_count_estimate": 1119,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00034",
+            "token_count_estimate": 1080,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00055",
+            "token_count_estimate": 505,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00070",
+            "token_count_estimate": 664,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00073",
+            "token_count_estimate": 2483,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-ipo:00076",
+            "token_count_estimate": 688,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "how-to-invest-in-rights-issue",
+      "chunk_count": 110,
+      "error_count": 0,
+      "warning_count": 8,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00005",
+            "token_count_estimate": 534,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00006",
+            "token_count_estimate": 596,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00008",
+            "token_count_estimate": 610,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00009",
+            "token_count_estimate": 625,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00040",
+            "token_count_estimate": 550,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00066",
+            "token_count_estimate": 1452,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00067",
+            "token_count_estimate": 1058,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "how-to-invest-in-rights-issue:00078",
+            "token_count_estimate": 1218,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "chunk_count": 71,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "introduction-to-mutual-funds-investing",
+      "chunk_count": 62,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "introduction-to-securities-markets",
+      "chunk_count": 149,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "kyc-trading-and-demat-account-opening",
+      "chunk_count": 167,
+      "error_count": 1,
+      "warning_count": 3,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "kyc-trading-and-demat-account-opening:00064",
+            "token_count_estimate": 3240,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "kyc-trading-and-demat-account-opening:00066",
+            "token_count_estimate": 843,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "kyc-trading-and-demat-account-opening:00072",
+            "token_count_estimate": 1554,
+            "max_tokens": 500
+          }
+        },
+        {
+          "severity": "error",
+          "code": "token_limit_exceeded",
+          "message": "Chunk exceeds the configured estimated token limit.",
+          "details": {
+            "chunk_id": "kyc-trading-and-demat-account-opening:00096",
+            "token_count_estimate": 506,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "mutual-funds-for-advanced",
+      "chunk_count": 40,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "mutual-funds-for-beginners",
+      "chunk_count": 43,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "mutual-funds-for-intermediate",
+      "chunk_count": 40,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "parichay-introduction-financial-literacy-english",
+      "chunk_count": 103,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "parichay-school-students-english",
+      "chunk_count": 111,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "chunk_count": 144,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "pragati-basics-capital-markets-english",
+      "chunk_count": 139,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "pratham-introduction-financial-planning-english",
+      "chunk_count": 93,
+      "error_count": 0,
+      "warning_count": 1,
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "token_limit_exception",
+          "message": "Chunk exceeds the limit with an explicit indivisible-element warning.",
+          "details": {
+            "chunk_id": "pratham-introduction-financial-planning-english:00028",
+            "token_count_estimate": 956,
+            "max_tokens": 500
+          }
+        }
+      ]
+    },
+    {
+      "document_id": "safeguarding-against-securities-market-frauds",
+      "chunk_count": 111,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "samriddhi-active-investing-english-2025",
+      "chunk_count": 95,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "samriddhi-active-investing-english",
+      "chunk_count": 92,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    {
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "chunk_count": 68,
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    }
+  ]
+}

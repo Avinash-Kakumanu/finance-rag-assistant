@@ -1,0 +1,2765 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-0wro0m6dk24lyuri31yemo899qwu",
+    "created_at": "2026-12-07T20:40:16.666803Z",
+    "updated_at": "2026-12-07T20:40:21.017362Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "mutual-funds-for-advanced.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 63.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "logo: SEBI\n\n# **MUTUAL FUNDS: ADVANCED**",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "# **RETURNS IN MUTUAL FUNDS**\n\n- Absolute returns\n- CAGR\n- Risk adjusted returns (RaR)\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "# **THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY**\n\n- Identify your goals\n- Know your risk appetite\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "# **SELECTING RIGHT FUNDS**\n\n## **ACTIVE FUNDS**\n\n- Track record of fund managers\n- Reputation of mutual fund company\n- Schemes should have a track record\n- Consider costs\n- Comparative performance\n- Risk involved\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "# **PASSIVE FUNDS**\n\n## **INDEX FUNDS**\n\n- Tracking error and tracking difference\n\n## **ETF**\n\n- Impact costs\n- Average trading volume\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "# **COMMON PITFALLS IN SELECTING MUTUAL FUNDS**\n\n- NFO is not IPO\n- Investing all your money in one fund\n- Following others\n- Timing the market\n- Exiting mid way\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "# **STEPS TO CREATE AN IDEAL PORTFOLIO**\n\n- 5-6 schemes are adequate\n- Invest in open ended schemes for better flexibility\n- Invest in schemes with good track record\n- Include equity, hybrid, debt and passive funds\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "# **SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO**\n\n- Scheme Information Document (SID)\n- Contains information specific to each MF scheme\n- Concise and detailed information on schemes that investors should know\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **STATEMENT OF ADDITIONAL INFORMATION (SAI)**\n\nContains information with regards to each mutual fund and is common across all schemes of a mutual fund\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "# **KEY INFORMATION MEMORANDUM (KIM)**\n\n- Abridged version of SID\n- Simple to understand and contains key / essential information\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "# **FACTSHEET**\n\n- **Fact sheets help you assess a scheme and keep track of its performance**\n- **Issued every month**\n- **Easy to understand and provides a snapshot of the scheme**\n- **Show following key information at a glance:**\n  - **NAV**\n  - **Returns**\n  - **Fund Managers managing the portfolio**\n  - **Riskometer**\n  - **Other statistics allowing investors to compare mutual funds and decide which ones to invest in**\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "# **STEPS TO INVEST IN MUTUAL FUNDS**\n\n- Pre-requisites\n  1. KYC (Know Your Customer) Process\n  2. PAN Card\n  3. Bank Account\n\n- Steps to complete KYC Process\n  Visit any MF Branch Investor Service Centre / Branch with required KYC Documents, namely\n  1. Address Proof - Aadhaar Card, Passport, Tel. bill etc.\n  2. Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc\n\n- Submit Completed KYC form with photograph with required documents\n- After completing KYC, youcan open a MF Folio with any Mutual Fund and start investing.\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "# **MODE OF INVESTMENT**\n\n- Physical Mode (Traditional/ Paper based)\n- Online Mode\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "# **NOMINATION**\n\n- Facility that enables an individual unitholder to nominate a person, who can claim the units held by the unitholder in the event of death the unitholder\n- Nomination can be made at the time of initial application for purchase of units\n- Nomination once made can be changed subsequently any time and any number of times\n- Investors can nominate up to 10 nominees\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **COMPLIANT REDRESSAL AND SCORES**\n\n- Contact the Investor Relations Officer of the Mutual Fund\n- Name and contact details of the Investor Relations Officer are available in SID and also on the website of fund houses\n- If you are not happy with the resolution, you can reach out to SEBI through SEBI Complaints Redress System (SCORES) platform\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "# **TAXATION**\n\n## **TYPES OF INCOME**\n\n- Capital gains\n- Dividend income\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "markdown": "<table><thead><tr><th colspan=\"4\">Equity Oriented Funds</th></tr><tr><th>Type of Tax</th><th>Individual / HUF</th><th>Domestic Company</th><th>NRI</th></tr></thead><tbody><tr><td>Short Term Capital Gains</td><td>20%</td><td>20%</td><td>20%</td></tr><tr><td>Long Term Capital Gains</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td></tr></tbody></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "markdown": "<table><thead><tr><th colspan=\"4\">Debt Oriented Funds</th></tr><tr><th>Type of Tax</th><th>Individual / HUF</th><th>Domestic Company</th><th>NRI</th></tr></thead><tbody><tr><td>Short Term Capital Gains</td><td>As per investor's slab rate</td><td>As per investor's slab rate</td><td>As per investor's slab rate</td></tr><tr><td>Long Term Capital Gains</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td></tr></tbody></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "markdown": "<table><thead><tr><th colspan=\"3\">TDS on Redemptions by NRIs</th></tr></thead><tbody><tr><td rowspan=\"2\">Equity Funds</td><td>Short Term (Within 12 Months)</td><td>15%</td></tr><tr><td>Long Term (After 12 Months)</td><td>10% on gains over Rs. 1 lakh</td></tr><tr><td rowspan=\"2\">Debt Funds</td><td>Short Term (Within 36 Months)</td><td>As per the applicable tax rate</td></tr><tr><td>Long Term (After 36 Months)</td><td>20% on gains over Rs. 1 lakh</td></tr></tbody></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "markdown": "# **SUMMING UP**\n\n- You can evaluate performance of mutual funds through CaGR and RaR\n- Better to invest in a scheme with good track record\n- For passive funds, you need to look at tracking error and tracking difference\n- Fact sheets help you assess a scheme better\n- You can reach out to SEBI through SCORES platform for resolution of grievances\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "markdown": "# **THANK YOU**\n\nlogo: SBI",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **MUTUAL FUNDS: ADVANCED**",
+            "bbox": [
+              {
+                "x": 315.36,
+                "y": 383.09,
+                "w": 806.6,
+                "h": 38.45,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "MUTUAL FUNDS: ADVANCED"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **RETURNS IN MUTUAL FUNDS**",
+            "bbox": [
+              {
+                "x": 419.38,
+                "y": 88.57,
+                "w": 603.32,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "RETURNS IN MUTUAL FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Absolute returns\n* CAGR\n* Risk adjusted returns (RaR)",
+            "bbox": [
+              {
+                "x": 349.13,
+                "y": 267.38,
+                "w": 431.35,
+                "h": 175.08,
+                "confidence": 0.581,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Absolute returns",
+                "bbox": [
+                  {
+                    "x": 349.13,
+                    "y": 267.38,
+                    "w": 274.8,
+                    "h": 22.43,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  }
+                ],
+                "value": "Absolute returns"
+              },
+              {
+                "type": "text",
+                "md": "CAGR",
+                "bbox": [
+                  {
+                    "x": 349.13,
+                    "y": 341.74,
+                    "w": 110.31,
+                    "h": 21.45,
+                    "confidence": 0.581,
+                    "start_index": 0,
+                    "end_index": 3,
+                    "label": "text"
+                  }
+                ],
+                "value": "CAGR"
+              },
+              {
+                "type": "text",
+                "md": "Risk adjusted returns (RaR)",
+                "bbox": [
+                  {
+                    "x": 349.13,
+                    "y": 413.78,
+                    "w": 431.35,
+                    "h": 28.68,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 26,
+                    "label": "text"
+                  }
+                ],
+                "value": "Risk adjusted returns (RaR)"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY**",
+            "bbox": [
+              {
+                "x": 241.92,
+                "y": 88.57,
+                "w": 952.18,
+                "h": 84.93,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 79,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY"
+          },
+          {
+            "type": "list",
+            "md": "* Identify your goals\n* Know your risk appetite",
+            "bbox": [
+              {
+                "x": 349.13,
+                "y": 266.93,
+                "w": 381.03,
+                "h": 131.3,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Identify your goals",
+                "bbox": [
+                  {
+                    "x": 349.13,
+                    "y": 266.93,
+                    "w": 303.19,
+                    "h": 28.71,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 18,
+                    "label": "text"
+                  }
+                ],
+                "value": "Identify your goals"
+              },
+              {
+                "type": "text",
+                "md": "Know your risk appetite",
+                "bbox": [
+                  {
+                    "x": 349.13,
+                    "y": 369.55,
+                    "w": 381.03,
+                    "h": 28.68,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  }
+                ],
+                "value": "Know your risk appetite"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SELECTING RIGHT FUNDS**",
+            "bbox": [
+              {
+                "x": 437.76,
+                "y": 75.91,
+                "w": 559.21,
+                "h": 28.91,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SELECTING RIGHT FUNDS"
+          },
+          {
+            "type": "heading",
+            "md": "## **ACTIVE FUNDS**",
+            "bbox": [
+              {
+                "x": 565.92,
+                "y": 188.56,
+                "w": 305.28,
+                "h": 26.72,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "ACTIVE FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Track record of fund managers\n* Reputation of mutual fund company\n* Schemes should have a track record\n* Consider costs\n* Comparative performance\n* Risk involved",
+            "bbox": [
+              {
+                "x": 367.2,
+                "y": 298.46,
+                "w": 578.33,
+                "h": 420.01,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Track record of fund managers",
+                "bbox": [
+                  {
+                    "x": 367.2,
+                    "y": 298.46,
+                    "w": 490.13,
+                    "h": 28.41,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 28,
+                    "label": "text"
+                  }
+                ],
+                "value": "Track record of fund managers"
+              },
+              {
+                "type": "text",
+                "md": "Reputation of mutual fund company",
+                "bbox": [
+                  {
+                    "x": 367.2,
+                    "y": 377.68,
+                    "w": 578.33,
+                    "h": 28.68,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 32,
+                    "label": "text"
+                  }
+                ],
+                "value": "Reputation of mutual fund company"
+              },
+              {
+                "type": "text",
+                "md": "Schemes should have a track record",
+                "bbox": [
+                  {
+                    "x": 367.2,
+                    "y": 457.62,
+                    "w": 568.82,
+                    "h": 22.47,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 33,
+                    "label": "text"
+                  }
+                ],
+                "value": "Schemes should have a track record"
+              },
+              {
+                "type": "text",
+                "md": "Consider costs",
+                "bbox": [
+                  {
+                    "x": 370.16,
+                    "y": 536.61,
+                    "w": 242.45,
+                    "h": 22.94,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 13,
+                    "label": "text"
+                  }
+                ],
+                "value": "Consider costs"
+              },
+              {
+                "type": "text",
+                "md": "Comparative performance",
+                "bbox": [
+                  {
+                    "x": 367.2,
+                    "y": 616.12,
+                    "w": 423.11,
+                    "h": 28.5,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  }
+                ],
+                "value": "Comparative performance"
+              },
+              {
+                "type": "text",
+                "md": "Risk involved",
+                "bbox": [
+                  {
+                    "x": 367.2,
+                    "y": 695.61,
+                    "w": 221.78,
+                    "h": 22.86,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 12,
+                    "label": "text"
+                  }
+                ],
+                "value": "Risk involved"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **PASSIVE FUNDS**",
+            "bbox": [
+              {
+                "x": 545.6,
+                "y": 88.57,
+                "w": 351.52,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "PASSIVE FUNDS"
+          },
+          {
+            "type": "heading",
+            "md": "## **INDEX FUNDS**",
+            "bbox": [
+              {
+                "x": 585.11,
+                "y": 199.06,
+                "w": 270.62,
+                "h": 26.03,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "INDEX FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Tracking error and tracking difference",
+            "bbox": [
+              {
+                "x": 305.28,
+                "y": 278.25,
+                "w": 598.02,
+                "h": 28.68,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Tracking error and tracking difference",
+                "bbox": [
+                  {
+                    "x": 305.28,
+                    "y": 278.25,
+                    "w": 598.02,
+                    "h": 28.68,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 37,
+                    "label": "text"
+                  }
+                ],
+                "value": "Tracking error and tracking difference"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **ETF**",
+            "bbox": [
+              {
+                "x": 686.75,
+                "y": 359.98,
+                "w": 67.46,
+                "h": 25.2,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "ETF"
+          },
+          {
+            "type": "list",
+            "md": "* Impact costs\n* Average trading volume",
+            "bbox": [
+              {
+                "x": 305.28,
+                "y": 527.4,
+                "w": 391.68,
+                "h": 109.43,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Impact costs",
+                "bbox": [
+                  {
+                    "x": 308.31,
+                    "y": 527.4,
+                    "w": 216.15,
+                    "h": 26.79,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 11,
+                    "label": "text"
+                  }
+                ],
+                "value": "Impact costs"
+              },
+              {
+                "type": "text",
+                "md": "Average trading volume",
+                "bbox": [
+                  {
+                    "x": 305.28,
+                    "y": 608.13,
+                    "w": 391.68,
+                    "h": 28.7,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "Average trading volume"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **COMMON PITFALLS IN SELECTING MUTUAL FUNDS**",
+            "bbox": [
+              {
+                "x": 344.16,
+                "y": 88.57,
+                "w": 746.61,
+                "h": 84.93,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "COMMON PITFALLS IN SELECTING MUTUAL FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* NFO is not IPO\n* Investing all your money in one fund\n* Following others\n* Timing the market\n* Exiting mid way",
+            "bbox": [
+              {
+                "x": 299.52,
+                "y": 278.13,
+                "w": 573.76,
+                "h": 291.31,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "NFO is not IPO",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 278.13,
+                    "w": 246.49,
+                    "h": 22.94,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 13,
+                    "label": "text"
+                  }
+                ],
+                "value": "NFO is not IPO"
+              },
+              {
+                "type": "text",
+                "md": "Investing all your money in one fund",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 343.82,
+                    "w": 573.76,
+                    "h": 28.68,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 35,
+                    "label": "text"
+                  }
+                ],
+                "value": "Investing all your money in one fund"
+              },
+              {
+                "type": "text",
+                "md": "Following others",
+                "bbox": [
+                  {
+                    "x": 302.14,
+                    "y": 409.46,
+                    "w": 275.61,
+                    "h": 28.68,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  }
+                ],
+                "value": "Following others"
+              },
+              {
+                "type": "text",
+                "md": "Timing the market",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 475.12,
+                    "w": 307.3,
+                    "h": 28.68,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 16,
+                    "label": "text"
+                  }
+                ],
+                "value": "Timing the market"
+              },
+              {
+                "type": "text",
+                "md": "Exiting mid way",
+                "bbox": [
+                  {
+                    "x": 302.14,
+                    "y": 540.76,
+                    "w": 265.77,
+                    "h": 28.68,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 14,
+                    "label": "text"
+                  }
+                ],
+                "value": "Exiting mid way"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **STEPS TO CREATE AN IDEAL PORTFOLIO**",
+            "bbox": [
+              {
+                "x": 407.52,
+                "y": 104.61,
+                "w": 621.5,
+                "h": 84.97,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "STEPS TO CREATE AN IDEAL PORTFOLIO"
+          },
+          {
+            "type": "list",
+            "md": "* 5-6 schemes are adequate\n* Invest in open ended schemes for better flexibility\n* Invest in schemes with good track record\n* Include equity, hybrid, debt and passive funds",
+            "bbox": [
+              {
+                "x": 296.64,
+                "y": 262.93,
+                "w": 778.1,
+                "h": 310.76,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "5-6 schemes are adequate",
+                "bbox": [
+                  {
+                    "x": 299.31,
+                    "y": 262.93,
+                    "w": 420.69,
+                    "h": 28.05,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 23,
+                    "label": "text"
+                  }
+                ],
+                "value": "5-6 schemes are adequate"
+              },
+              {
+                "type": "text",
+                "md": "Invest in open ended schemes for better flexibility",
+                "bbox": [
+                  {
+                    "x": 296.64,
+                    "y": 354.64,
+                    "w": 778.1,
+                    "h": 28.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 50,
+                    "label": "text"
+                  }
+                ],
+                "value": "Invest in open ended schemes for better flexibility"
+              },
+              {
+                "type": "text",
+                "md": "Invest in schemes with good track record",
+                "bbox": [
+                  {
+                    "x": 296.64,
+                    "y": 453.17,
+                    "w": 645.48,
+                    "h": 28.7,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Invest in schemes with good track record"
+              },
+              {
+                "type": "text",
+                "md": "Include equity, hybrid, debt and passive funds",
+                "bbox": [
+                  {
+                    "x": 296.64,
+                    "y": 545.01,
+                    "w": 716.42,
+                    "h": 28.68,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "text"
+                  }
+                ],
+                "value": "Include equity, hybrid, debt and passive funds"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO**",
+            "bbox": [
+              {
+                "x": 315.36,
+                "y": 88.57,
+                "w": 806.4,
+                "h": 84.93,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 51,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO"
+          },
+          {
+            "type": "list",
+            "md": "* Scheme Information Document (SID)\n* Contains information specific to each MF scheme\n* Concise and detailed information on schemes that investors should know",
+            "bbox": [
+              {
+                "x": 299.52,
+                "y": 268.94,
+                "w": 785.01,
+                "h": 267.83,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Scheme Information Document (SID)",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 268.94,
+                    "w": 582.02,
+                    "h": 28.5,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 32,
+                    "label": "text"
+                  }
+                ],
+                "value": "Scheme Information Document (SID)"
+              },
+              {
+                "type": "text",
+                "md": "Contains information specific to each MF scheme",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 370.34,
+                    "w": 767.27,
+                    "h": 28.5,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 46,
+                    "label": "text"
+                  }
+                ],
+                "value": "Contains information specific to each MF scheme"
+              },
+              {
+                "type": "text",
+                "md": "Concise and detailed information on schemes that investors should know",
+                "bbox": [
+                  {
+                    "x": 299.52,
+                    "y": 471.86,
+                    "w": 785.01,
+                    "h": 64.91,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 69,
+                    "label": "text"
+                  }
+                ],
+                "value": "Concise and detailed information on schemes that investors should know"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **STATEMENT OF ADDITIONAL INFORMATION (SAI)**",
+            "bbox": [
+              {
+                "x": 401.76,
+                "y": 136.72,
+                "w": 632.21,
+                "h": 92.25,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "STATEMENT OF ADDITIONAL INFORMATION (SAI)"
+          },
+          {
+            "type": "text",
+            "md": "Contains information with regards to each mutual fund and is common across all schemes of a mutual fund",
+            "bbox": [
+              {
+                "x": 239.04,
+                "y": 343.62,
+                "w": 991.54,
+                "h": 69.41,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 102,
+                "label": "text"
+              }
+            ],
+            "value": "Contains information with regards to each mutual fund and is common across all schemes of a mutual fund"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **KEY INFORMATION MEMORANDUM (KIM)**",
+            "bbox": [
+              {
+                "x": 271.02,
+                "y": 130.43,
+                "w": 898.26,
+                "h": 37.38,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "KEY INFORMATION MEMORANDUM (KIM)"
+          },
+          {
+            "type": "list",
+            "md": "* Abridged version of SID\n* Simple to understand and contains key / essential information",
+            "bbox": [
+              {
+                "x": 387.36,
+                "y": 280.05,
+                "w": 636.51,
+                "h": 133.0,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Abridged version of SID",
+                "bbox": [
+                  {
+                    "x": 390.8,
+                    "y": 280.05,
+                    "w": 377.41,
+                    "h": 28.7,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  }
+                ],
+                "value": "Abridged version of SID"
+              },
+              {
+                "type": "text",
+                "md": "Simple to understand and contains key / essential information",
+                "bbox": [
+                  {
+                    "x": 387.36,
+                    "y": 345.59,
+                    "w": 636.51,
+                    "h": 67.46,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 60,
+                    "label": "text"
+                  }
+                ],
+                "value": "Simple to understand and contains key / essential information"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **FACTSHEET**",
+            "bbox": [
+              {
+                "x": 594.92,
+                "y": 88.57,
+                "w": 252.1,
+                "h": 28.89,
+                "confidence": 0.781,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "FACTSHEET"
+          },
+          {
+            "type": "list",
+            "md": "* **Fact sheets help you assess a scheme and keep track of its performance**\n* **Issued every month**\n* **Easy to understand and provides a snapshot of the scheme**\n* **Show following key information at a glance:**\n  * **NAV**\n  * **Returns**\n  * **Fund Managers managing the portfolio**\n  * **Riskometer**\n  * **Other statistics allowing investors to compare mutual funds and decide which ones to invest in**",
+            "bbox": [
+              {
+                "x": 263.52,
+                "y": 168.14,
+                "w": 914.5,
+                "h": 534.35,
+                "confidence": 0.581,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Fact sheets help you assess a scheme and keep track of its performance**",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 168.14,
+                    "w": 904.49,
+                    "h": 70.5,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 73,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fact sheets help you assess a scheme and keep track of its performance"
+              },
+              {
+                "type": "text",
+                "md": "**Issued every month**",
+                "bbox": [
+                  {
+                    "x": 266.67,
+                    "y": 294.61,
+                    "w": 318.17,
+                    "h": 28.23,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "Issued every month"
+              },
+              {
+                "type": "text",
+                "md": "**Easy to understand and provides a snapshot of the scheme**",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 378.14,
+                    "w": 914.5,
+                    "h": 28.7,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 59,
+                    "label": "text"
+                  }
+                ],
+                "value": "Easy to understand and provides a snapshot of the scheme"
+              },
+              {
+                "type": "text",
+                "md": "**Show following key information at a glance:**",
+                "bbox": [
+                  {
+                    "x": 266.67,
+                    "y": 462.19,
+                    "w": 682.29,
+                    "h": 28.68,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 46,
+                    "label": "text"
+                  }
+                ],
+                "value": "Show following key information at a glance:"
+              },
+              {
+                "type": "list",
+                "md": "* **NAV**\n* **Returns**\n* **Fund Managers managing the portfolio**\n* **Riskometer**\n* **Other statistics allowing investors to compare mutual funds and decide which ones to invest in**",
+                "bbox": [
+                  {
+                    "x": 299.66,
+                    "y": 504.11,
+                    "w": 861.34,
+                    "h": 198.38,
+                    "confidence": 0.581,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "**NAV**",
+                    "bbox": [
+                      {
+                        "x": 299.66,
+                        "y": 504.11,
+                        "w": 86.62,
+                        "h": 18.23,
+                        "confidence": 0.581,
+                        "start_index": 0,
+                        "end_index": 6,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "NAV"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**Returns**",
+                    "bbox": [
+                      {
+                        "x": 299.66,
+                        "y": 540.13,
+                        "w": 132.34,
+                        "h": 18.36,
+                        "confidence": 0.581,
+                        "start_index": 0,
+                        "end_index": 10,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Returns"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**Fund Managers managing the portfolio**",
+                    "bbox": [
+                      {
+                        "x": 299.66,
+                        "y": 574.65,
+                        "w": 542.74,
+                        "h": 24.89,
+                        "confidence": 0.906,
+                        "start_index": 0,
+                        "end_index": 39,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Fund Managers managing the portfolio"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**Riskometer**",
+                    "bbox": [
+                      {
+                        "x": 299.66,
+                        "y": 610.65,
+                        "w": 177.81,
+                        "h": 19.84,
+                        "confidence": 0.581,
+                        "start_index": 0,
+                        "end_index": 13,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Riskometer"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**Other statistics allowing investors to compare mutual funds and decide which ones to invest in**",
+                    "bbox": [
+                      {
+                        "x": 299.66,
+                        "y": 646.65,
+                        "w": 861.34,
+                        "h": 55.84,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 97,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Other statistics allowing investors to compare mutual funds and decide which ones to invest in"
+                  }
+                ],
+                "ordered": false
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **STEPS TO INVEST IN MUTUAL FUNDS**",
+            "bbox": [
+              {
+                "x": 312.48,
+                "y": 88.57,
+                "w": 809.97,
+                "h": 28.89,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 36,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "STEPS TO INVEST IN MUTUAL FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Pre-requisites\n  1. KYC (Know Your Customer) Process\n  2. PAN Card\n  3. Bank Account\n\n* Steps to complete KYC Process\n  Visit any MF Branch Investor Service Centre / Branch with required KYC Documents, namely\n  1. Address Proof - Aadhaar Card, Passport, Tel. bill etc.\n  2. Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc\n\n* Submit Completed KYC form with photograph with required documents\n\n* After completing KYC, youcan open a MF Folio with any Mutual Fund and start investing.",
+            "bbox": [
+              {
+                "x": 230.4,
+                "y": 168.13,
+                "w": 1049.37,
+                "h": 498.78,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Pre-requisites",
+                "bbox": [
+                  {
+                    "x": 230.4,
+                    "y": 168.13,
+                    "w": 219.6,
+                    "h": 26.59,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 13,
+                    "label": "text"
+                  }
+                ],
+                "value": "Pre-requisites"
+              },
+              {
+                "type": "list",
+                "md": "1. KYC (Know Your Customer) Process\n2. PAN Card\n3. Bank Account",
+                "bbox": [
+                  {
+                    "x": 316.8,
+                    "y": 212.17,
+                    "w": 525.58,
+                    "h": 98.95,
+                    "confidence": 0.813,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "KYC (Know Your Customer) Process",
+                    "bbox": [
+                      {
+                        "x": 318.24,
+                        "y": 212.17,
+                        "w": 524.14,
+                        "h": 26.14,
+                        "confidence": 0.906,
+                        "start_index": 0,
+                        "end_index": 31,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "KYC (Know Your Customer) Process"
+                  },
+                  {
+                    "type": "text",
+                    "md": "PAN Card",
+                    "bbox": [
+                      {
+                        "x": 316.8,
+                        "y": 251.17,
+                        "w": 161.09,
+                        "h": 20.94,
+                        "confidence": 0.813,
+                        "start_index": 0,
+                        "end_index": 7,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "PAN Card"
+                  },
+                  {
+                    "type": "text",
+                    "md": "Bank Account",
+                    "bbox": [
+                      {
+                        "x": 318.24,
+                        "y": 290.17,
+                        "w": 224.64,
+                        "h": 20.95,
+                        "confidence": 0.813,
+                        "start_index": 0,
+                        "end_index": 11,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Bank Account"
+                  }
+                ],
+                "ordered": true
+              },
+              {
+                "type": "text",
+                "md": "Steps to complete KYC Process\nVisit any MF Branch Investor Service Centre / Branch with required KYC Documents, namely",
+                "bbox": [
+                  {
+                    "x": 256.13,
+                    "y": 352.4,
+                    "w": 435.08,
+                    "h": 26.14,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 29,
+                    "label": "text"
+                  },
+                  {
+                    "x": 267.86,
+                    "y": 391.99,
+                    "w": 854.76,
+                    "h": 58.94,
+                    "confidence": 1.0,
+                    "start_index": 30,
+                    "end_index": 117,
+                    "label": "text"
+                  }
+                ],
+                "value": "Steps to complete KYC Process\nVisit any MF Branch Investor Service Centre / Branch with required KYC Documents, namely"
+              },
+              {
+                "type": "list",
+                "md": "1. Address Proof - Aadhaar Card, Passport, Tel. bill etc.\n2. Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc",
+                "bbox": [
+                  {
+                    "x": 313.92,
+                    "y": 465.74,
+                    "w": 817.92,
+                    "h": 56.9,
+                    "confidence": 1.0,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "Address Proof - Aadhaar Card, Passport, Tel. bill etc.",
+                    "bbox": [
+                      {
+                        "x": 313.92,
+                        "y": 465.74,
+                        "w": 637.36,
+                        "h": 22.8,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 53,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Address Proof - Aadhaar Card, Passport, Tel. bill etc."
+                  },
+                  {
+                    "type": "text",
+                    "md": "Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc",
+                    "bbox": [
+                      {
+                        "x": 313.92,
+                        "y": 499.65,
+                        "w": 817.92,
+                        "h": 22.99,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 66,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc"
+                  }
+                ],
+                "ordered": true
+              },
+              {
+                "type": "text",
+                "md": "Submit Completed KYC form with photograph with required documents",
+                "bbox": [
+                  {
+                    "x": 230.4,
+                    "y": 562.17,
+                    "w": 1044.0,
+                    "h": 26.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 64,
+                    "label": "text"
+                  }
+                ],
+                "value": "Submit Completed KYC form with photograph with required documents"
+              },
+              {
+                "type": "text",
+                "md": "After completing KYC, youcan open a MF Folio with any Mutual Fund and start investing.",
+                "bbox": [
+                  {
+                    "x": 230.4,
+                    "y": 601.17,
+                    "w": 1049.37,
+                    "h": 65.74,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 85,
+                    "label": "text"
+                  }
+                ],
+                "value": "After completing KYC, youcan open a MF Folio with any Mutual Fund and start investing."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **MODE OF INVESTMENT**",
+            "bbox": [
+              {
+                "x": 468.54,
+                "y": 88.57,
+                "w": 504.94,
+                "h": 28.89,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 23,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "MODE OF INVESTMENT"
+          },
+          {
+            "type": "list",
+            "md": "* Physical Mode (Traditional/ Paper based)\n* Online Mode",
+            "bbox": [
+              {
+                "x": 385.92,
+                "y": 220.5,
+                "w": 637.92,
+                "h": 109.47,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Physical Mode (Traditional/ Paper based)",
+                "bbox": [
+                  {
+                    "x": 385.92,
+                    "y": 220.5,
+                    "w": 637.92,
+                    "h": 31.23,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Physical Mode (Traditional/ Paper based)"
+              },
+              {
+                "type": "text",
+                "md": "Online Mode",
+                "bbox": [
+                  {
+                    "x": 388.81,
+                    "y": 307.03,
+                    "w": 215.76,
+                    "h": 22.94,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 10,
+                    "label": "text"
+                  }
+                ],
+                "value": "Online Mode"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **NOMINATION**",
+            "bbox": [
+              {
+                "x": 575.36,
+                "y": 88.57,
+                "w": 288.11,
+                "h": 28.89,
+                "confidence": 0.781,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "NOMINATION"
+          },
+          {
+            "type": "list",
+            "md": "* Facility that enables an individual unitholder to nominate a person, who can claim the units held by the unitholder in the event of death the unitholder\n* Nomination can be made at the time of initial application for purchase of units\n* Nomination once made can be changed subsequently any time and any number of times\n* Investors can nominate up to 10 nominees",
+            "bbox": [
+              {
+                "x": 197.28,
+                "y": 203.16,
+                "w": 1049.48,
+                "h": 448.59,
+                "confidence": 0.969,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Facility that enables an individual unitholder to nominate a person, who can claim the units held by the unitholder in the event of death the unitholder",
+                "bbox": [
+                  {
+                    "x": 197.28,
+                    "y": 203.16,
+                    "w": 1049.48,
+                    "h": 106.9,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 151,
+                    "label": "text"
+                  }
+                ],
+                "value": "Facility that enables an individual unitholder to nominate a person, who can claim the units held by the unitholder in the event of death the unitholder"
+              },
+              {
+                "type": "text",
+                "md": "Nomination can be made at the time of initial application for purchase of units",
+                "bbox": [
+                  {
+                    "x": 197.28,
+                    "y": 371.23,
+                    "w": 936.98,
+                    "h": 70.5,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 78,
+                    "label": "text"
+                  }
+                ],
+                "value": "Nomination can be made at the time of initial application for purchase of units"
+              },
+              {
+                "type": "text",
+                "md": "Nomination once made can be changed subsequently any time and any number of times",
+                "bbox": [
+                  {
+                    "x": 197.28,
+                    "y": 497.21,
+                    "w": 1047.71,
+                    "h": 70.72,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 80,
+                    "label": "text"
+                  }
+                ],
+                "value": "Nomination once made can be changed subsequently any time and any number of times"
+              },
+              {
+                "type": "text",
+                "md": "Investors can nominate up to 10 nominees",
+                "bbox": [
+                  {
+                    "x": 200.57,
+                    "y": 623.25,
+                    "w": 659.61,
+                    "h": 28.5,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Investors can nominate up to 10 nominees"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **COMPLIANT REDRESSAL AND SCORES**",
+            "bbox": [
+              {
+                "x": 300.1,
+                "y": 105.33,
+                "w": 838.92,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 35,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "COMPLIANT REDRESSAL AND SCORES"
+          },
+          {
+            "type": "list",
+            "md": "* Contact the Investor Relations Officer of the Mutual Fund\n* Name and contact details of the Investor Relations Officer are available in SID and also on the website of fund houses\n* If you are not happy with the resolution, you can reach out to SEBI through SEBI Complaints Redress System (SCORES) platform",
+            "bbox": [
+              {
+                "x": 257.76,
+                "y": 244.2,
+                "w": 944.66,
+                "h": 322.57,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Contact the Investor Relations Officer of the Mutual Fund",
+                "bbox": [
+                  {
+                    "x": 259.2,
+                    "y": 244.2,
+                    "w": 885.26,
+                    "h": 22.94,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 56,
+                    "label": "text"
+                  }
+                ],
+                "value": "Contact the Investor Relations Officer of the Mutual Fund"
+              },
+              {
+                "type": "text",
+                "md": "Name and contact details of the Investor Relations Officer are available in SID and also on the website of fund houses",
+                "bbox": [
+                  {
+                    "x": 257.76,
+                    "y": 328.24,
+                    "w": 910.08,
+                    "h": 64.92,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 117,
+                    "label": "text"
+                  }
+                ],
+                "value": "Name and contact details of the Investor Relations Officer are available in SID and also on the website of fund houses"
+              },
+              {
+                "type": "text",
+                "md": "If you are not happy with the resolution, you can reach out to SEBI through SEBI Complaints Redress System (SCORES) platform",
+                "bbox": [
+                  {
+                    "x": 259.2,
+                    "y": 454.27,
+                    "w": 943.22,
+                    "h": 112.5,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 123,
+                    "label": "text"
+                  }
+                ],
+                "value": "If you are not happy with the resolution, you can reach out to SEBI through SEBI Complaints Redress System (SCORES) platform"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1204.0,
+                "y": 602.08,
+                "w": 236.0,
+                "h": 207.92,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TAXATION**",
+            "bbox": [
+              {
+                "x": 550.08,
+                "y": 117.32,
+                "w": 292.48,
+                "h": 37.39,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 13,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "TAXATION"
+          },
+          {
+            "type": "heading",
+            "md": "## **TYPES OF INCOME**",
+            "bbox": [
+              {
+                "x": 531.36,
+                "y": 262.22,
+                "w": 336.96,
+                "h": 23.86,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 21,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "TYPES OF INCOME"
+          },
+          {
+            "type": "list",
+            "md": "* Capital gains\n* Dividend income",
+            "bbox": [
+              {
+                "x": 440.84,
+                "y": 325.32,
+                "w": 280.23,
+                "h": 70.9,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Capital gains",
+                "bbox": [
+                  {
+                    "x": 440.84,
+                    "y": 325.32,
+                    "w": 218.16,
+                    "h": 28.7,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 12,
+                    "label": "text"
+                  }
+                ],
+                "value": "Capital gains"
+              },
+              {
+                "type": "text",
+                "md": "Dividend income",
+                "bbox": [
+                  {
+                    "x": 440.84,
+                    "y": 373.36,
+                    "w": 280.23,
+                    "h": 22.86,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 14,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dividend income"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "items": [
+          {
+            "type": "table",
+            "md": "### Equity Oriented Funds\n\n| Type of Tax              | Individual / HUF                   | Domestic Company                   | NRI                                |\n| ------------------------ | ---------------------------------- | ---------------------------------- | ---------------------------------- |\n| Short Term Capital Gains | 20%                                | 20%                                | 20%                                |\n| Long Term Capital Gains  | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh |",
+            "bbox": [
+              {
+                "x": 609.28,
+                "y": 254.17,
+                "w": 222.7,
+                "h": 18.76,
+                "confidence": 0.644,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "paragraph_title"
+              },
+              {
+                "x": 233.28,
+                "y": 219.51,
+                "w": 973.44,
+                "h": 343.44,
+                "confidence": 0.9,
+                "start_index": 27,
+                "end_index": 585,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Equity Oriented Funds<br/>Type of Tax",
+                "Equity Oriented Funds<br/>Individual / HUF",
+                "Equity Oriented Funds<br/>Domestic Company",
+                "Equity Oriented Funds<br/>NRI"
+              ],
+              [
+                "Short Term Capital Gains",
+                "20%",
+                "20%",
+                "20%"
+              ],
+              [
+                "Long Term Capital Gains",
+                "12.5% on gains above Rs. 1.25 lakh",
+                "12.5% on gains above Rs. 1.25 lakh",
+                "12.5% on gains above Rs. 1.25 lakh"
+              ]
+            ],
+            "html": "<table><thead><tr><th colspan=\"4\">Equity Oriented Funds</th></tr><tr><th>Type of Tax</th><th>Individual / HUF</th><th>Domestic Company</th><th>NRI</th></tr></thead><tbody><tr><td>Short Term Capital Gains</td><td>20%</td><td>20%</td><td>20%</td></tr><tr><td>Long Term Capital Gains</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td></tr></tbody></table>",
+            "csv": "\"Equity Oriented Funds<br/>Type of Tax\",\"Equity Oriented Funds<br/>Individual / HUF\",\"Equity Oriented Funds<br/>Domestic Company\",\"Equity Oriented Funds<br/>NRI\"\n\"Short Term Capital Gains\",\"20%\",\"20%\",\"20%\"\n\"Long Term Capital Gains\",\"12.5% on gains above Rs. 1.25 lakh\",\"12.5% on gains above Rs. 1.25 lakh\",\"12.5% on gains above Rs. 1.25 lakh\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 225.66,
+                "h": 239.84,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "items": [
+          {
+            "type": "table",
+            "md": "### Debt Oriented Funds\n\n| Type of Tax              | Individual / HUF                   | Domestic Company                   | NRI                                |\n| ------------------------ | ---------------------------------- | ---------------------------------- | ---------------------------------- |\n| Short Term Capital Gains | As per investor's slab rate        | As per investor's slab rate        | As per investor's slab rate        |\n| Long Term Capital Gains  | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh |",
+            "bbox": [
+              {
+                "x": 616.84,
+                "y": 254.17,
+                "w": 207.51,
+                "h": 15.15,
+                "confidence": 0.644,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "paragraph_title"
+              },
+              {
+                "x": 233.28,
+                "y": 219.51,
+                "w": 973.44,
+                "h": 343.44,
+                "confidence": 0.9,
+                "start_index": 25,
+                "end_index": 583,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Debt Oriented Funds<br/>Type of Tax",
+                "Debt Oriented Funds<br/>Individual / HUF",
+                "Debt Oriented Funds<br/>Domestic Company",
+                "Debt Oriented Funds<br/>NRI"
+              ],
+              [
+                "Short Term Capital Gains",
+                "As per investor's slab rate",
+                "As per investor's slab rate",
+                "As per investor's slab rate"
+              ],
+              [
+                "Long Term Capital Gains",
+                "12.5% on gains above Rs. 1.25 lakh",
+                "12.5% on gains above Rs. 1.25 lakh",
+                "12.5% on gains above Rs. 1.25 lakh"
+              ]
+            ],
+            "html": "<table><thead><tr><th colspan=\"4\">Debt Oriented Funds</th></tr><tr><th>Type of Tax</th><th>Individual / HUF</th><th>Domestic Company</th><th>NRI</th></tr></thead><tbody><tr><td>Short Term Capital Gains</td><td>As per investor's slab rate</td><td>As per investor's slab rate</td><td>As per investor's slab rate</td></tr><tr><td>Long Term Capital Gains</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td><td>12.5% on gains above Rs. 1.25 lakh</td></tr></tbody></table>",
+            "csv": "\"Debt Oriented Funds<br/>Type of Tax\",\"Debt Oriented Funds<br/>Individual / HUF\",\"Debt Oriented Funds<br/>Domestic Company\",\"Debt Oriented Funds<br/>NRI\"\n\"Short Term Capital Gains\",\"As per investor's slab rate\",\"As per investor's slab rate\",\"As per investor's slab rate\"\n\"Long Term Capital Gains\",\"12.5% on gains above Rs. 1.25 lakh\",\"12.5% on gains above Rs. 1.25 lakh\",\"12.5% on gains above Rs. 1.25 lakh\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 225.66,
+                "h": 239.84,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "items": [
+          {
+            "type": "table",
+            "md": "| TDS on Redemptions by NRIs | TDS on Redemptions by NRIs    | TDS on Redemptions by NRIs     |\n| -------------------------- | ----------------------------- | ------------------------------ |\n| Equity Funds               | Short Term (Within 12 Months) | 15%                            |\n|                            | Long Term (After 12 Months)   | 10% on gains over Rs. 1 lakh   |\n| Debt Funds                 | Short Term (Within 36 Months) | As per the applicable tax rate |\n|                            | Long Term (After 36 Months)   | 20% on gains over Rs. 1 lakh   |",
+            "bbox": [
+              {
+                "x": 286.56,
+                "y": 205.74,
+                "w": 866.88,
+                "h": 426.87,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 574,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "TDS on Redemptions by NRIs",
+                "TDS on Redemptions by NRIs",
+                "TDS on Redemptions by NRIs"
+              ],
+              [
+                "Equity Funds",
+                "Short Term (Within 12 Months)",
+                "15%"
+              ],
+              [
+                "",
+                "Long Term (After 12 Months)",
+                "10% on gains over Rs. 1 lakh"
+              ],
+              [
+                "Debt Funds",
+                "Short Term (Within 36 Months)",
+                "As per the applicable tax rate"
+              ],
+              [
+                "",
+                "Long Term (After 36 Months)",
+                "20% on gains over Rs. 1 lakh"
+              ]
+            ],
+            "html": "<table><thead><tr><th colspan=\"3\">TDS on Redemptions by NRIs</th></tr></thead><tbody><tr><td rowspan=\"2\">Equity Funds</td><td>Short Term (Within 12 Months)</td><td>15%</td></tr><tr><td>Long Term (After 12 Months)</td><td>10% on gains over Rs. 1 lakh</td></tr><tr><td rowspan=\"2\">Debt Funds</td><td>Short Term (Within 36 Months)</td><td>As per the applicable tax rate</td></tr><tr><td>Long Term (After 36 Months)</td><td>20% on gains over Rs. 1 lakh</td></tr></tbody></table>",
+            "csv": "\"TDS on Redemptions by NRIs\",\"TDS on Redemptions by NRIs\",\"TDS on Redemptions by NRIs\"\n\"Equity Funds\",\"Short Term (Within 12 Months)\",\"15%\"\n,\"Long Term (After 12 Months)\",\"10% on gains over Rs. 1 lakh\"\n\"Debt Funds\",\"Short Term (Within 36 Months)\",\"As per the applicable tax rate\"\n,\"Long Term (After 36 Months)\",\"20% on gains over Rs. 1 lakh\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SUMMING UP**",
+            "bbox": [
+              {
+                "x": 564.48,
+                "y": 88.46,
+                "w": 272.16,
+                "h": 26.72,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SUMMING UP"
+          },
+          {
+            "type": "list",
+            "md": "* You can evaluate performance of mutual funds through CaGR and RaR\n* Better to invest in a scheme with good track record\n* For passive funds, you need to look at tracking error and tracking difference\n* Fact sheets help you assess a scheme better\n* You can reach out to SEBI through SCORES platform for resolution of grievances",
+            "bbox": [
+              {
+                "x": 174.24,
+                "y": 181.95,
+                "w": 1090.53,
+                "h": 508.52,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "You can evaluate performance of mutual funds through CaGR and RaR",
+                "bbox": [
+                  {
+                    "x": 174.24,
+                    "y": 181.95,
+                    "w": 1090.53,
+                    "h": 28.43,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 64,
+                    "label": "text"
+                  }
+                ],
+                "value": "You can evaluate performance of mutual funds through CaGR and RaR"
+              },
+              {
+                "type": "text",
+                "md": "Better to invest in a scheme with good track record",
+                "bbox": [
+                  {
+                    "x": 174.24,
+                    "y": 277.72,
+                    "w": 797.2,
+                    "h": 28.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 50,
+                    "label": "text"
+                  }
+                ],
+                "value": "Better to invest in a scheme with good track record"
+              },
+              {
+                "type": "text",
+                "md": "For passive funds, you need to look at tracking error and tracking difference",
+                "bbox": [
+                  {
+                    "x": 174.24,
+                    "y": 373.75,
+                    "w": 1002.73,
+                    "h": 70.86,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 76,
+                    "label": "text"
+                  }
+                ],
+                "value": "For passive funds, you need to look at tracking error and tracking difference"
+              },
+              {
+                "type": "text",
+                "md": "Fact sheets help you assess a scheme better",
+                "bbox": [
+                  {
+                    "x": 174.24,
+                    "y": 518.22,
+                    "w": 692.64,
+                    "h": 28.23,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 42,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fact sheets help you assess a scheme better"
+              },
+              {
+                "type": "text",
+                "md": "You can reach out to SEBI through SCORES platform for resolution of grievances",
+                "bbox": [
+                  {
+                    "x": 174.24,
+                    "y": 613.77,
+                    "w": 1064.11,
+                    "h": 76.7,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 77,
+                    "label": "text"
+                  }
+                ],
+                "value": "You can reach out to SEBI through SCORES platform for resolution of grievances"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.13,
+                "w": 138.24,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **THANK YOU**",
+            "bbox": [
+              {
+                "x": 478.08,
+                "y": 332.93,
+                "w": 478.08,
+                "h": 52.06,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "THANK YOU"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 0.913,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 0.669,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 0.613,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 0.62,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 0.628,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 0.579,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 0.7,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 0.593,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 0.567,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 0.582,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 0.589,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 0.873,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 0.59,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 0.701,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 0.59,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 0.679,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 17,
+        "confidence": 0.664,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 18,
+        "confidence": 0.634,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 19,
+        "confidence": 0.768,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 20,
+        "confidence": 0.585,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 21,
+        "confidence": 0.625,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-12-07T20:40:16.662226Z",
+      "throttled_at": null,
+      "running_at": "2026-12-07T20:40:16.934822Z",
+      "completed_at": "2026-12-07T20:40:21.029492Z",
+      "failed_at": null,
+      "cancelled_at": null
+    }
+  },
+  "raw_parameters": null,
+  "debug": null
+}

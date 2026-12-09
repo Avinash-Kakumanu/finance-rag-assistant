@@ -1,0 +1,1775 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "mutual-funds-for-intermediate",
+    "source_pdf": "mutual-funds-for-intermediate.pdf",
+    "source_job_id": "pjb-46mgt9seccqny236at6ouevjceny",
+    "source_page_count": 24,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 40,
+  "chunks": [
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00001",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00002",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "MUTUAL FUNDS: INTERMEDIATE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MUTUAL FUNDS: INTERMEDIATE",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00003",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "Invests in equities and equity related instruments of companies\n\nSeeking long term growth, but volatile in the short term\n\nSuitable for investors with higher risk appetite and longer investment horizon\n\nlogo: SEBI",
+      "token_count_estimate": 54,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "EQUITY FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00004",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Multi Cap Fund\\*     | At least 65% investment in equity & equity related instruments        |\n| -------------------- | --------------------------------------------------------------------- |\n| Large Cap Fund       | At least 80% investment in large cap stocks                           |\n| Large & Mid Cap Fund | At least 35% investment in large cap stocks and 35% in mid cap stocks |\n| Mid Cap Fund         | At least 65% investment in mid cap stocks                             |\n| Small Cap Fund       | At least 65% investment in small cap stocks                           |",
+      "token_count_estimate": 180,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "EQUITY FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Multi Cap Fund*",
+          "At least 65% investment in equity & equity related instruments"
+        ],
+        [
+          "Large Cap Fund",
+          "At least 80% investment in large cap stocks"
+        ],
+        [
+          "Large & Mid Cap Fund",
+          "At least 35% investment in large cap stocks and 35% in mid cap stocks"
+        ],
+        [
+          "Mid Cap Fund",
+          "At least 65% investment in mid cap stocks"
+        ],
+        [
+          "Small Cap Fund",
+          "At least 65% investment in small cap stocks"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00005",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "EQUITY FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00006",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Dividend Yield Fund     | Predominantly invest in dividend yielding stocks, with at least 65% in stocks                                |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------ |\n| Value Fund              | Value investment strategy, with at least 65% in stocks                                                       |\n| Contra Fund             | Scheme follows contrarian investment strategy with at least 65% in stocks                                    |\n| Focused Fund            | Focused on the number of stocks (maximum 30) with at least 65% in equity & equity related instruments        |\n| Sectoral/ Thematic Fund | At least 80% investment in stocks of a particular sector/ theme                                              |\n| ELSS                    | At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance |",
+      "token_count_estimate": 258,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "EQUITY FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Dividend Yield Fund",
+          "Predominantly invest in dividend yielding stocks, with at least 65% in stocks"
+        ],
+        [
+          "Value Fund",
+          "Value investment strategy, with at least 65% in stocks"
+        ],
+        [
+          "Contra Fund",
+          "Scheme follows contrarian investment strategy with at least 65% in stocks"
+        ],
+        [
+          "Focused Fund",
+          "Focused on the number of stocks (maximum 30) with at least 65% in equity & equity related instruments"
+        ],
+        [
+          "Sectoral/ Thematic Fund",
+          "At least 80% investment in stocks of a particular sector/ theme"
+        ],
+        [
+          "ELSS",
+          "At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00007",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "EQUITY FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00008",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C           |\n| -------------------------------------------------------------------------- |\n| Invests predominantly in equity                                            |\n| Shortest lock-in period of 3 years as compared to other tax saving options |",
+      "token_count_estimate": 117,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "EQUITY LINKED SAVINGS SCHEME",
+        "(ELSS)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY LINKED SAVINGS SCHEME",
+          "original_level": 1
+        },
+        {
+          "heading": "(ELSS)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C"
+        ],
+        [
+          "Invests predominantly in equity"
+        ],
+        [
+          "Shortest lock-in period of 3 years as compared to other tax saving options"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00009",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "EQUITY LINKED SAVINGS SCHEME",
+        "(ELSS)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EQUITY LINKED SAVINGS SCHEME",
+          "original_level": 1
+        },
+        {
+          "heading": "(ELSS)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00010",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Invest in different types of fixed income securities   |\n| ------------------------------------------------------ |\n| Aims to earn interest income and capital appreciation  |\n| Suitable for investors seeking income at moderate risk |",
+      "token_count_estimate": 86,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Invest in different types of fixed income securities"
+        ],
+        [
+          "Aims to earn interest income and capital appreciation"
+        ],
+        [
+          "Suitable for investors seeking income at moderate risk"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00011",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00012",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Overnight Fund            | Overnight securities having maturity of 1 day                                                                  |\n| ------------------------- | -------------------------------------------------------------------------------------------------------------- |\n| Liquid Fund               | Debt and money market securities with maturity of upto 91 days only                                            |\n| Ultra Short Duration Fund | Debt & Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months            |\n| Low Duration Fund         | Investment in Debt & Money Market instruments with Macaulay duration portfolio between 6 months- 12 months     |\n| Money Market Fund         | Investment in Money Market instruments having maturity upto 1 Year                                             |\n| Short Duration Fund       | Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years |",
+      "token_count_estimate": 255,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Overnight securities having maturity of 1 day' expects datetime, got 'Debt and money market securities with maturity of ...' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "Overnight Fund",
+          "Overnight securities having maturity of 1 day"
+        ],
+        [
+          "Liquid Fund",
+          "Debt and money market securities with maturity of upto 91 days only"
+        ],
+        [
+          "Ultra Short Duration Fund",
+          "Debt & Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months"
+        ],
+        [
+          "Low Duration Fund",
+          "Investment in Debt & Money Market instruments with Macaulay duration portfolio between 6 months- 12 months"
+        ],
+        [
+          "Money Market Fund",
+          "Investment in Money Market instruments having maturity upto 1 Year"
+        ],
+        [
+          "Short Duration Fund",
+          "Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00013",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00014",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Medium Duration Fund         | Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years |\n| ---------------------------- | ----------------------------------------------------------------------------------------------------------- |\n| Medium to Long Duration Fund | Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years   |\n| Long Duration Fund           | Investment in Debt & Money Market Instruments with Macaulay duration of the portfolio greater than 7 years  |\n| Dynamic Bond                 | Investment across duration                                                                                  |\n| Corporate Bond Fund          | Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds                       |\n| Credit Risk Fund             | Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds                       |",
+      "token_count_estimate": 263,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years' expects datetime, got 'Investment in Debt & Money Market instruments with...' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "Medium Duration Fund",
+          "Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years"
+        ],
+        [
+          "Medium to Long Duration Fund",
+          "Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years"
+        ],
+        [
+          "Long Duration Fund",
+          "Investment in Debt & Money Market Instruments with Macaulay duration of the portfolio greater than 7 years"
+        ],
+        [
+          "Dynamic Bond",
+          "Investment across duration"
+        ],
+        [
+          "Corporate Bond Fund",
+          "Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds"
+        ],
+        [
+          "Credit Risk Fund",
+          "Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00015",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00016",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Banking and PSU Fund                     | Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds                   |\n| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |\n| Gilt Fund                                | Minimum 80% in G-secs, across maturity                                                                                                    |\n| Gilt Fund with 10 year constant Duration | Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years                                              |\n| Floater Fund                             | Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives) |",
+      "token_count_estimate": 279,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Banking and PSU Fund",
+          "Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds"
+        ],
+        [
+          "Gilt Fund",
+          "Minimum 80% in G-secs, across maturity"
+        ],
+        [
+          "Gilt Fund with 10 year constant Duration",
+          "Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years"
+        ],
+        [
+          "Floater Fund",
+          "Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives)"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00017",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "DEBT FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DEBT FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00018",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "Invest in a mix of equities and debt\n\nGain from a healthy dose of equities but the debt portion fortifies them against any downturn\n\nIdeal for investors who are looking for a mixture of safety, income and modest capital appreciation\n\nlogo: SEBI",
+      "token_count_estimate": 61,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "HYBRID FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HYBRID FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00019",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Conservative Hybrid Fund                       | 10% to 25% investment in equity & equity related instruments; and 75% to 90% in Debt instruments                                               |\n| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |\n| Balanced Hybrid Fund                           | 40% to 60% investment in equity & equity related instruments; and 40% to 60% in Debt instruments                                               |\n| Aggressive Hybrid Fund                         | 65% to 80% investment in equity & equity related instruments; and 20% to 35% in Debt instruments                                               |\n| Dynamic Asset Allocation or Balanced Advantage | Investment in equity/ debt that is managed dynamically (0% to 100% in equity & equity related instruments; and 0% to 100% in Debt instruments) |\n| Multi Asset Allocation                         | Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class                                           |\n| Arbitrage Fund                                 | Scheme following arbitrage strategy, with minimum 65% investment in equity & equity related instruments                                        |\n| Equity Savings                                 | Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)      |",
+      "token_count_estimate": 402,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "HYBRID FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HYBRID FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Conservative Hybrid Fund",
+          "10% to 25% investment in equity & equity related instruments; and 75% to 90% in Debt instruments"
+        ],
+        [
+          "Balanced Hybrid Fund",
+          "40% to 60% investment in equity & equity related instruments; and 40% to 60% in Debt instruments"
+        ],
+        [
+          "Aggressive Hybrid Fund",
+          "65% to 80% investment in equity & equity related instruments; and 20% to 35% in Debt instruments"
+        ],
+        [
+          "Dynamic Asset Allocation or Balanced Advantage",
+          "Investment in equity/ debt that is managed dynamically (0% to 100% in equity & equity related instruments; and 0% to 100% in Debt instruments)"
+        ],
+        [
+          "Multi Asset Allocation",
+          "Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class"
+        ],
+        [
+          "Arbitrage Fund",
+          "Scheme following arbitrage strategy, with minimum 65% investment in equity & equity related instruments"
+        ],
+        [
+          "Equity Savings",
+          "Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00020",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Retirement Funds                   | Lock-in for at least 5 years or till retirement age whichever is earlier                    |\n| ---------------------------------- | ------------------------------------------------------------------------------------------- |\n| Children’s Funds                   | Lock-in for at least 5 years or till the child attains age of majority whichever is earlier |\n| Index Funds/ ETFs                  | Minimum 95% investment in securities of a particular index                                  |\n| Fund of Funds (Overseas/ Domestic) | Minimum 95% investment in the underlying fund                                               |",
+      "token_count_estimate": 210,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "SOLUTION ORIENTED & OTHER SCHEMES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SOLUTION ORIENTED & OTHER SCHEMES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Lock-in for at least 5 years or till retirement age whichever is earlier' expects datetime, got 'Lock-in for at least 5 years or till the child att...' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "Retirement Funds",
+          "Lock-in for at least 5 years or till retirement age whichever is earlier"
+        ],
+        [
+          "Children’s Funds",
+          "Lock-in for at least 5 years or till the child attains age of majority whichever is earlier"
+        ],
+        [
+          "Index Funds/ ETFs",
+          "Minimum 95% investment in securities of a particular index"
+        ],
+        [
+          "Fund of Funds (Overseas/ Domestic)",
+          "Minimum 95% investment in the underlying fund"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00021",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "Portfolio replicates the index\n\nAims to provide returns in line with index\n\nSuitable for investors seeking returns similar to index\n\nlogo: SEBI",
+      "token_count_estimate": 36,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "INDEX FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "INDEX FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00022",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- Index funds create a portfolio that mirrors a market index like Nifty 50 or Sensex\n- The securities included in the portfolio and their weights are the same as that in the index\n- The fund offers the same return and risk represented by the index it tracks\n- The fees that an index fund can charge is capped at 1.5%",
+      "token_count_estimate": 79,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "INDEX FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "INDEX FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00023",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "INDEX FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "INDEX FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00024",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- ETFs is a basket of assets that tracks an index, a commodity or bonds like Nifty 50, gold and so on\n- However, unlike a regular mutual funds, ETFs trade like a common stock on a stock exchange\n- The trading price of ETFS keeps on changing\n- ETFs simply replicate the performance of the underlying index\n- You need a demat account to buy and sell ETFs\n- ETFs may be bought and sold in real time throughout the trading day. In traditional mutual funds, investors cannot buy and sell at real time",
+      "token_count_estimate": 124,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "EXCHANGE TRADED FUNDS (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EXCHANGE TRADED FUNDS (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00025",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "EXCHANGE TRADED FUNDS (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EXCHANGE TRADED FUNDS (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00026",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- Gold ETF is an open ended scheme which invest pure physical gold bullion of 99.5 per cent purity\n- Gold ETFs issue units against gold held in the portfolio. Each unit represents a defined weight in gold, typically one gram\n- The price of gold ETF unit moves in line with the domestic price of gold",
+      "token_count_estimate": 75,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "GOLD EXCHANGE TRADED FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "GOLD EXCHANGE TRADED FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00027",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "GOLD EXCHANGE TRADED FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "GOLD EXCHANGE TRADED FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00028",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- International funds enable investments in markets outside India\n- International equity funds may also hold some of their portfolios in Indian equity or debt\n- They can hold some portion of the portfolio in money market instruments to manage liquidity",
+      "token_count_estimate": 63,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "INTERNATIONAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "INTERNATIONAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00029",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "INTERNATIONAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "INTERNATIONAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00030",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds\n- Its portfolio contains units of different underlying mutual fund scheme in which the FoF has invested",
+      "token_count_estimate": 58,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "FUND OF FUNDS (FOF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FUND OF FUNDS (FOF)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00031",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "FUND OF FUNDS (FOF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FUND OF FUNDS (FOF)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00032",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "UNDERSTANDING PASSIVES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "UNDERSTANDING PASSIVES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00033",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Features<br/>Minimum Investment<br/>NAV | Index Funds<br/>Rs 5,000 (usually)<br/>End of the day | Index ETF<br/>Each unit is dependent on the value of the index<br/>Real time basis                 |\n| --------------------------------------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| Expense Ratio                           | Usually between 0.3% to 1.5%                          | Usually between 0.3% to 1%                                                                         |\n| Investments                             | The fund house buys and sells the units at all times  | In the initial offer, fund house sells the units .Later, units are bought and sold on the exchange |\n| SIP                                     | Yes                                                   | No                                                                                                 |\n| Demat A/c                               | Not Required                                          | Required                                                                                           |",
+      "token_count_estimate": 335,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "UNDERSTANDING PASSIVES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "UNDERSTANDING PASSIVES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Features<br/>Minimum Investment<br/>NAV",
+          "Index Funds<br/>Rs 5,000 (usually)<br/>End of the day",
+          "Index ETF<br/>Each unit is dependent on the value of the index<br/>Real time basis"
+        ],
+        [
+          "Expense Ratio",
+          "Usually between 0.3% to 1.5%",
+          "Usually between 0.3% to 1%"
+        ],
+        [
+          "Investments",
+          "The fund house buys and sells the units at all times",
+          "In the initial offer, fund house sells the units .Later, units are bought and sold on the exchange"
+        ],
+        [
+          "SIP",
+          "Yes",
+          "No"
+        ],
+        [
+          "Demat A/c",
+          "Not Required",
+          "Required"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00034",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Asset                  | Risks (Low to High) | Returns (Low to High) |\n| ---------------------- | ------------------- | --------------------- |\n| Liquid Funds           | Low                 | High                  |\n| Overnight Funds        | Low                 | High                  |\n| Funds                  | Low                 | High                  |\n| Ultra Short Term Funds | Mid                 | High                  |\n| Short Term Funds       | Mid                 | High                  |\n| Gilt & Bond Funds      | Mid                 | High                  |\n| Debt-oriented Hybrid   | High                | High                  |\n| Debt-oriented Hybrid   | High                | High                  |",
+      "token_count_estimate": 183,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "RISK RETURN HIERARCHY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RISK RETURN HIERARCHY",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: red, teal"
+        }
+      ],
+      "table_rows": [
+        [
+          "Asset",
+          "Risks (Low to High)",
+          "Returns (Low to High)"
+        ],
+        [
+          "Liquid Funds",
+          "Low",
+          "High"
+        ],
+        [
+          "Overnight Funds",
+          "Low",
+          "High"
+        ],
+        [
+          "Funds",
+          "Low",
+          "High"
+        ],
+        [
+          "Ultra Short Term Funds",
+          "Mid",
+          "High"
+        ],
+        [
+          "Short Term Funds",
+          "Mid",
+          "High"
+        ],
+        [
+          "Gilt & Bond Funds",
+          "Mid",
+          "High"
+        ],
+        [
+          "Debt-oriented Hybrid",
+          "High",
+          "High"
+        ],
+        [
+          "Debt-oriented Hybrid",
+          "High",
+          "High"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00035",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "table",
+      "content": "| Asset                  | Risks (Low to High) | Returns (Low to High) |\n| ---------------------- | ------------------- | --------------------- |\n| Equity Savings Funds   | Low                 | High                  |\n| Equity-oriented Hybrid | Low                 | High                  |\n| Large Cap Funds        | Mid                 | High                  |\n| Diversified Funds      | Mid                 | High                  |\n| Mid Cap Funds          | High                | High                  |\n| Sectoral funds         | High                | High                  |",
+      "token_count_estimate": 146,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "RISK RETURN HIERARCHY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RISK RETURN HIERARCHY",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: red, teal"
+        }
+      ],
+      "table_rows": [
+        [
+          "Asset",
+          "Risks (Low to High)",
+          "Returns (Low to High)"
+        ],
+        [
+          "Equity Savings Funds",
+          "Low",
+          "High"
+        ],
+        [
+          "Equity-oriented Hybrid",
+          "Low",
+          "High"
+        ],
+        [
+          "Large Cap Funds",
+          "Mid",
+          "High"
+        ],
+        [
+          "Diversified Funds",
+          "Mid",
+          "High"
+        ],
+        [
+          "Mid Cap Funds",
+          "High",
+          "High"
+        ],
+        [
+          "Sectoral funds",
+          "High",
+          "High"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.55
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00036",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI wordmark",
+      "token_count_estimate": 5,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "RISK RETURN HIERARCHY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RISK RETURN HIERARCHY",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00037",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- Low – liquid funds and ultra-short term bond funds having average maturity of less than 90 days\n- Moderately low – short to medium term funds having average maturity between 91 days and 3 years\n- Moderate- income funds and gilt funds having average maturity of over 3 years; arbitrage funds and debt oriented hybrid funds having up to 20% exposure to equity components in the portfolio\n- Moderately high- diversified equity funds, balanced funds, indexed ETF and gold ETF\n- High- international funds and sectoral ETF\n- Very High - sectoral funds/thematic funds",
+      "token_count_estimate": 141,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "CONCEPT OF RISKOMETER"
+      ],
+      "section_path_details": [
+        {
+          "heading": "CONCEPT OF RISKOMETER",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00038",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "drawing: Riskometer gauge showing Low, Medium, and High risk levels",
+      "token_count_estimate": 17,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "CONCEPT OF RISKOMETER"
+      ],
+      "section_path_details": [
+        {
+          "heading": "CONCEPT OF RISKOMETER",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00039",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "list",
+      "content": "- Equity funds invest in share of companies. It is ideal only if you have long investment horizon\n- Debt funds give exposure to fixed income securities across maturities\n- Hybrid funds invest in a mix of equity and debt\n- Index funds and ETFs replicate index like BSE Sensex and Nifty50\n- Riskometer indicates risk level of a mutual fund scheme",
+      "token_count_estimate": 86,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "TO SUM UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TO SUM UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-intermediate:00040",
+      "document_id": "mutual-funds-for-intermediate",
+      "source_pdf": "mutual-funds-for-intermediate.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nlogo: SEBI",
+      "token_count_estimate": 6,
+      "page_start": 23,
+      "page_end": 24,
+      "section_path": [
+        "TO SUM UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TO SUM UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 8,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Overnight securities having maturity of 1 day' expects datetime, got 'Debt and money market securities with maturity of ...' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years' expects datetime, got 'Investment in Debt & Money Market instruments with...' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Lock-in for at least 5 years or till retirement age whichever is earlier' expects datetime, got 'Lock-in for at least 5 years or till the child att...' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 1,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: red, teal"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        },
+        {
+          "type": "multi_color_table_text",
+          "details": "output markup: red, teal"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 4,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 22,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

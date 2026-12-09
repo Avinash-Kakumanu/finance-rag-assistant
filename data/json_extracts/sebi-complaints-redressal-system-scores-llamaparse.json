@@ -1,0 +1,5796 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-fbshdxeqcbssppb045kf2gcufyns",
+    "created_at": "2026-12-07T20:42:29.701601Z",
+    "updated_at": "2026-12-07T20:42:33.665275Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "sebi-complaints-redressal-system-scores.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 72.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "logo: SEBI\n\n# **भारतीय प्रतिभूति और विनिमय बोर्ड**\n# **Securities and Exchange Board of India**\n\n----\n\nphoto: SEBI office building with Indian flag\n\n# **SCORES**\n\n## **“SEBI Complaints Redressal System”**",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "# Disclaimer\n\nlogo: SEBI\n\n❖ Information contained in this presentation is as on August 1, 2025.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>feedback@sebi.gov.in</u>.",
+        "footer": "2",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "# **Flow of Presentation**\n\nlogo: SBI\n\n- ➤ Introduction to SCORES\n- ➤ Timeline to Lodge Complaint on SCORES\n- ➤ Salient Features of SCORES\n- ➤ Mandatory information for registering on SCORES\n- ➤ How to Lodge a Complaint on SCORES\n- ➤ Matters not treated as complaints on SCORES",
+        "footer": "3",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "# **Introduction to SCORES**\n\nlogo: SEBI\n\nSCORES is an online platform wherein investors can lodge complaints pertaining to securities market.\n\nThis platform is designed for investors to file complaints against:\n\n- Listed companies.\n- SEBI-registered intermediaries\n- Market Infrastructure Institutions\n\nWebsite url: <u>https://scores.sebi.gov.in/</u>\n\nSCORES Mobile App available on IOS and Android.",
+        "footer": "4",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "# **Timeline to lodge complaint on SCORES**\n\nlogo: SEBI\n\n- The complainant have to lodge the Complaint against the concerned entity on SCORES\n  - Within a period of one year from the date of occurrence of the cause of action.\n- If any complaint filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint.",
+        "footer": "5",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "# **Salient Features of SCORES**\n\nlogo: SEBI\n\n----\n\n## **Uniform timelines for redressal of investor complaints**\n\n- 21 Calendar days from date of receipt of complaint\n\n## **Auto-routing**\n\n- Auto routing of the complaints to the concerned regulated entity so as to eliminate time lapses, if any, in the flow of complaints.\n\n## **Monitoring of Complaint**\n\n- Complaints are monitored by the ‘Designated Bodies, for timely redressal of the investors’ complaints.\n\n## **Two levels of review**\n\n- First review by the ‘Designated Body’ if the investor is dissatisfied with the resolution provided by the concerned regulated entity.\n- Second review by SEBI if the investor is still dissatisfied after the first review.\n\n## **Integration with KYC Registration Agency database**\n\n- Integration with database of KYC registration agency database, for easy registration of investor on the SCORES",
+        "footer": "6",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "logo: SBI\n\n# **Mandatory information for registering on SCORES**\n\n----\n\nFor lodging a complaint on SCORES, the following Know Your Customer (KYC) information has to be mandatorily provided by complainants/complainants.\n\nflow_chart: Mandatory information for registering on SCORES\n\n```mermaid\nflowchart TD\n    A[\"Name\"]\n    B[\"Address\"]\n    C[\"Mobile Number\"]\n    D[\"E-mail Address\"]\n    E[\"PAN\"]\n    F[\"Date of Birth\"]\n    G[\"Mandatory information for registering on SCORES\"]\n    A --> G\n    B --> G\n    C --> G\n    D --> G\n    E --> G\n    F --> G\n```",
+        "footer": "7",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SEBI\n\n----\n\n## Step 1: Register on SCORES\n\nlogo: SEBI\n\n**भारतीय प्रतिभूति और विनिमय बोर्ड**\n**Securities and Exchange Board of India**\n\nscreenshot: SEBI login form\n\n**Login**\n\nPlease fill your detail to access your account.\n\n- [x] Investor\n- [ ] Entity\n- [ ] Designated Body\n\n**Login With::**\n\n- [x] User Id\n- [ ] Mobile Number\n- [ ] Email Id\n\nUser Id\n\nForgot User ID?\n\nSend OTP\n\nDon't have an account ?Register",
+        "footer": "8",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SBI\n\n## Step 2: Investors can fetch registration details from KYC Registration Agency\n\nicon: Sign in / Sign up\n\n### Fetch Registration Details\n\n- **PAN/PEKRN***: [___]\n\nEnter your PAN number here\n\n- **Date of Birth***: [___]\n\ndd/mm/yyyy\n\nicon: calendar\n\n[Validate PAN]",
+        "footer": "9",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SEBI\n\nStep 3: login to SCORES by clicking on sign in/sign up and enter following- User ID credentials shared through e-mail/SMS or Mobile Number or E-mail ID\n\nlogo: Sign in / Sign up\n\nlogo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India\n\n## Login\n\nPlease fill your detail to access your account.\n\n- [x] Investor\n- [ ] Entity\n- [ ] Designated Body\n\nLogin With::\n\n- [x] User Id\n- [ ] Mobile Number\n- [ ] Email Id\n- **User Id:** [___]\n\nForgot User ID?\n\nSend OTP\n\nDon't have an account ?Register",
+        "footer": "10",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SEBI\n\n## Step 4: Enter OTP and Enter Password and Captcha\n\nscreenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button\n\nscreenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button\n\nscreenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button",
+        "footer": "**11**",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SBI\n\n## Step 5: Investor dashboard will be opened- Click on lodge a complaint\n\nscreenshot: SBI SCORES Investor Dashboard interface",
+        "footer": "12",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SEBI\n\n## Step 6: Provide Declaration\n\n**The following matters are not treated as complaints on SCORES**\n\na. Suggestions\n\nb. Seeking Information\n\nc. Sub-Judice matters\n\nd. Disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions [as per SEBI master circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145 dated July 31, 2023] etc.\n\ne. References which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such references may be lodged only in Market Intellegence (MI) Portal. For further information with regard to Market Intelligence portal please refer to FAQs.\n\nf. Complaints lodged will directly be forwarded to the concerned Entity. Therefore, do no provide any Market Intelligence input here. You can provide the same in Market Intelligence (MI) Portal.\n\ng. For resolving issues related to freezing of PAN from accessing securities market ,you may launch complaints on secure (secure.sebi.gov.in) portal.\n\n- [ ] I declare that my complaint does not fall under any of the above.\n\n[OK]",
+        "footer": "**13**",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SBI\n\n## Step 7: Select Appropriate Category\n\nflow_chart\n\n```mermaid\nflowchart LR\n    subgraph Sidebar\n        A1[Dashboard]\n        A2[Lodge a Complaint]\n        A3[View Complaint Status]\n        A4[Seek Review]\n        A5[Provide Feedback]\n        A6[Disposed Complaints]\n        A7[My Profile]\n    end\n    subgraph Main\n        B1[Stock Broker]\n        B2[Listed Company- Equity Issue (Dividend/Transfer/Transmission/Duplicate Shares/Bonus Shares etc.)]\n        B3[Mutual Fund]\n        B4[Registrar and Share Transfer Agent]\n        B5[Depository Participant]\n        B6[Investment Advisors]\n        B7[Research Analyst]\n        B8[Exchange]\n        B9[Depository]\n        B10[Debenture Trustee]\n        B11[Listed Company- IPO/Prelisting/Offer document (shares)]\n        B12[Listed Company-IPO/Prelisting /Offer Document (Debenture and Bonds)]\n        B13[Merchant Bankers]\n        B14[Bankers to the issue]\n        B15[Listed Company- Buy Back of Securities]\n    end\n    A1 --> B1\n    A2 --> B1\n    A3 --> B4\n    A4 --> B4\n    A5 --> B7\n    A6 --> B6\n    A7 --> B10\n    B1 --> B2\n    B4 --> B5\n    B7 --> B8\n    B10 --> B11\n    B13 --> B14\n    B15 --> B14\n```",
+        "footer": "**14**",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SBI\n\n## Step 8: Select complaint against (i.e. name of entity) and Nature of grievance\n\n**Navigation:** Stock Broker (selected) | Listed Company- Equity Issue (Dividend/Transfer/Transmission/Du Shares/Bonus Shares etc.) | Mutual Fund | Registrar and Share Transfer Agent\n\n- **Complaint Against***:\n  - **Select Entity:** [___]\n  - **Client ID:** [___]\n- [ ] Account opening / closing / suspension related\n- [ ] Technical glitches/outage/connectivity/system related problem\n- [ ] Dispute in Auction value / close out value\n- **Stock Exchange***:\n  - **Select:** [___]\n  - **DP ID:** [___]\n- [ ] Closing off / squaring up position without consent\n- [ ] Delay in receipt of securities\n- [ ] Excess brokerage",
+        "footer": "15",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "# **How to lodge a complaint on SCORES**\n\nlogo: SEBI\n\nStep 9: Your complaint will be submitted to the concerned entity and work flow as below will start from the day of lodging the complaint.\n\n## **SCORES Redressal Process Flow**\n\nflow_chart: SCORES Redressal Process Flow\n\n```mermaid\nflowchart LR\n    A[\"1\"] --> B[\"2\"]\n    B -- \"Auto Assign to Entity\" --> C[\"3\"]\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D[\"4\"]\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E[\"5\"]\n    E -. \"Opt For ODR\" .-> F[\"Online Dispute Resolution\"]\n    F -. \"Can Opt for online dispute resolution at any stage\" .-> F\n```\n\n**Investor**\n**Lodge Complaint**\n**Entity to submit Action Taken Report**\n**Designated Body To submit Action Taken Report**\n**SEBI**",
+        "footer": "16",
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "markdown": "# SCORES Help\n\nTutorial video available on step by step procedure on how to lodge the complaint on SCORES - <u>https://scores.sebi.gov.in/tutorial-video</u>\n\nFAQs pertaining to SCORES which includes timelines and which type of complaint can be handled on the following link <u>https://scores.sebi.gov.in/faqs</u>",
+        "footer": "**17**",
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "markdown": "# **Matters not treated as complaints on SCORES**\n\nlogo: SBI\n\n----\n\n* Complaint not pertaining to investment in securities market\n* Anonymous Complaints\n* Incomplete or un-specific complaints\n* Allegations without supporting documents\n* Suggestions or seeking guidance/explanation\n* Not satisfied with trading price of the shares of the companies\n* Non-listing of shares of private offer",
+        "footer": "18",
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "markdown": "# **Matters not treated as complaints on SCORES**\n\nlogo: SEBI\n\n- Disputes arising out of private agreement with companies/intermediaries\n- Matter involving fake/forged documents\n- Complaints on matters not in SEBI purview\n- Complaints about any unregistered/ un-regulated activity\n- Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on <u>https://mi.sebi.gov.in</u>.\n- Complaints against the companies which are unlisted/delisted, placed on the Dissemination Board of Stock Exchange.",
+        "footer": "**19**",
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "markdown": "# **Matters not treated as complaints on SCORES**\n\nlogo: SBI\n\nComplaints against a sick company where a moratorium order is passed in winding up / insolvency proceedings / companies under liquidation.\n\nComplaints against the companies where the name of company is struck off from Registrar of Companies (RoC) or a Vanishing Company as per list published by Ministry of Corporate Affairs (MCA).\n\nComplaints against companies, falling under the purview of other regulatory bodies viz. RBI, IRDAI, PFRDA, CCI, etc., or under the purview of other ministries viz., MCA, etc.\n\nComplaints relating to cases pending in a court or subject matter of quasi-judicial proceedings, disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions etc.",
+        "footer": "**20**",
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "markdown": "# SEBI Investor Awareness Test\n\nlogo: SEBI **भारतीय प्रतिभूति और विनिमय बोर्ड** **Securities and Exchange Board of India** | logo: NISM **National Institute of Securities Markets** A Capacity Building Initiative of SEBI\n\nTEST YOUR KNOWLEDGE WITH\n\n## **SEBI-Investor Awareness Test**\n\nThe registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead\n\nphoto: person giving a thumbs up with certificate and free exam badges\n\n## **Think you know the basics of securities market?**\n\n### **Benefits:**\n\nicon: mobile phone Test your knowledge of securities Markets and investment.\n\nicon: mobile phone Test yor knowledge about investment process and associated risks\n\nicon: mobile phone Test your attitude and behaviour towards Investment\n\nicon: phone **+91 8080806476**\n\nicon: email **certification@nism.ac.in**\n\n### **FREE ONLINE CERTIFICATION EXAM**\n\n- To test your Knowledge about securities market\n\nicon: ribbon **Free Study Material**\n\nicon: ribbon **No Exam Fee**\n\ncode: SCAN FOR REGISTRATION **SCAN FOR REGISTRATION**\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\ncode: SCAN TO VISIT SEBI Investor Website **SCAN TO VISIT**\n**SEBI Investor Website**\n<u>**https://Investor.Sebi.Gov.In**</u>",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 21",
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "markdown": "# SEBI Saa<sub>र</sub>thi App\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saa<sub>र</sub>thi App**\n\nlogo: SEBI Saa<sub>र</sub>thi Investor Education\n\ncode: SEBI Saa<sub>र</sub>thi app download\n\ncode: SEBI Saa<sub>र</sub>thi app download\n\nicon: user profile\n\nUser-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: video\n\nResources and Educational Videos designed to increase investor awareness.\n\nicon: speaker\n\nUnbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass\n\nReliable and essential insights into the securities market.\n\nicon: clock\n\nVital for young investors, who are at the beginning of their financial journey\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators,\n\nicon: health checkup\n\nDo your Financial Health Check-up,\n\n*Empower yourself in the world of investing*\n\nscreenshot: SEBI Saa<sub>र</sub>thi app screens showing Money Matters, SIP Calculator, and Investment Guide",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 22",
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "markdown": "# **New SEBI Investor Website**\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n<u>**https://investor.sebi.gov.in**</u>\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE\n\n*Empower yourself in the world of investing*\n\nicon: hand holding a coin with dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: books\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with dollar sign\n\nEvaluate your Financial Health with the easy check.\n\nicon: downward arrow\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**\n\nscreenshot: SEBI investor website on a computer monitor\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\ncode: SEBI investor website QR code\n\nphoto: laptop, tablet and smartphone showing the website on different devices",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **23**",
+        "success": true
+      },
+      {
+        "page_number": 24,
+        "markdown": "logo: SBI\n\n# **Thank You**",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 30.42,
+                "y": 24.84,
+                "w": 74.1,
+                "h": 55.62,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **भारतीय प्रतिभूति और विनिमय बोर्ड**",
+            "level": 1,
+            "value": "भारतीय प्रतिभूति और विनिमय बोर्ड"
+          },
+          {
+            "type": "heading",
+            "md": "# **Securities and Exchange Board of India**",
+            "bbox": [
+              {
+                "x": 28.86,
+                "y": 18.36,
+                "w": 510.74,
+                "h": 68.58,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Securities and Exchange Board of India"
+          },
+          {
+            "type": "text",
+            "md": "photo: SEBI office building with Indian flag",
+            "bbox": [
+              {
+                "x": 6.24,
+                "y": 111.78,
+                "w": 297.96,
+                "h": 345.06,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "image"
+              }
+            ],
+            "value": "photo: SEBI office building with Indian flag"
+          },
+          {
+            "type": "heading",
+            "md": "# **SCORES**",
+            "bbox": [
+              {
+                "x": 383.1,
+                "y": 178.74,
+                "w": 248.76,
+                "h": 46.14,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 11,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SCORES"
+          },
+          {
+            "type": "heading",
+            "md": "## **“SEBI Complaints Redressal System”**",
+            "bbox": [
+              {
+                "x": 327.16,
+                "y": 246.24,
+                "w": 367.04,
+                "h": 90.61,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 40,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "“SEBI Complaints Redressal System”"
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# Disclaimer",
+            "bbox": [
+              {
+                "x": 308.88,
+                "y": 18.36,
+                "w": 161.46,
+                "h": 26.77,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 11,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Disclaimer"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "❖ Information contained in this presentation is as on August 1, 2025.",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 114.67,
+                "w": 646.62,
+                "h": 20.01,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 68,
+                "label": "text"
+              }
+            ],
+            "value": "❖ Information contained in this presentation is as on August 1, 2025."
+          },
+          {
+            "type": "text",
+            "md": "❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 161.59,
+                "w": 663.05,
+                "h": 43.15,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 125,
+                "label": "text"
+              }
+            ],
+            "value": "❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market ."
+          },
+          {
+            "type": "text",
+            "md": "❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 231.93,
+                "w": 662.25,
+                "h": 43.41,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 127,
+                "label": "text"
+              }
+            ],
+            "value": "❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations."
+          },
+          {
+            "type": "text",
+            "md": "❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 302.21,
+                "w": 662.46,
+                "h": 62.57,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 140,
+                "label": "text"
+              }
+            ],
+            "value": "❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material."
+          },
+          {
+            "type": "text",
+            "md": "❖ Suggestions or feedbacks, if any, may please be sent by mail to <u><feedback@sebi.gov.in></u>.",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 395.95,
+                "w": 662.47,
+                "h": 44.15,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 95,
+                "label": "text"
+              }
+            ],
+            "value": "❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>feedback@sebi.gov.in</u>."
+          },
+          {
+            "type": "footer",
+            "md": "2",
+            "bbox": [
+              {
+                "x": 743.33,
+                "y": 504.65,
+                "w": 4.22,
+                "h": 6.4
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "2",
+                "bbox": [
+                  {
+                    "x": 743.33,
+                    "y": 504.65,
+                    "w": 4.22,
+                    "h": 6.4,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "2"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Flow of Presentation**",
+            "bbox": [
+              {
+                "x": 30.55,
+                "y": 30.24,
+                "w": 238.99,
+                "h": 18.43,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Flow of Presentation"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "list",
+            "md": "* ➤ Introduction to SCORES\n* ➤ Timeline to Lodge Complaint on SCORES\n* ➤ Salient Features of SCORES\n* ➤ Mandatory information for registering on SCORES\n* ➤ How to Lodge a Complaint on SCORES\n* ➤ Matters not treated as complaints on SCORES",
+            "bbox": [
+              {
+                "x": 27.82,
+                "y": 83.57,
+                "w": 553.05,
+                "h": 238.68,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "➤ Introduction to SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 83.57,
+                    "w": 279.35,
+                    "h": 18.12,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 23,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ Introduction to SCORES"
+              },
+              {
+                "type": "text",
+                "md": "➤ Timeline to Lodge Complaint on SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 126.79,
+                    "w": 465.59,
+                    "h": 22.95,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 38,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ Timeline to Lodge Complaint on SCORES"
+              },
+              {
+                "type": "text",
+                "md": "➤ Salient Features of SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 169.99,
+                    "w": 328.7,
+                    "h": 18.12,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 27,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ Salient Features of SCORES"
+              },
+              {
+                "type": "text",
+                "md": "➤ Mandatory information for registering on SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 213.17,
+                    "w": 553.05,
+                    "h": 23.89,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 48,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ Mandatory information for registering on SCORES"
+              },
+              {
+                "type": "text",
+                "md": "➤ How to Lodge a Complaint on SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 256.41,
+                    "w": 443.78,
+                    "h": 22.95,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 35,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ How to Lodge a Complaint on SCORES"
+              },
+              {
+                "type": "text",
+                "md": "➤ Matters not treated as complaints on SCORES",
+                "bbox": [
+                  {
+                    "x": 27.82,
+                    "y": 299.59,
+                    "w": 515.74,
+                    "h": 22.66,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 44,
+                    "label": "text"
+                  }
+                ],
+                "value": "➤ Matters not treated as complaints on SCORES"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "3",
+            "bbox": [
+              {
+                "x": 747.6,
+                "y": 503.75,
+                "w": 4.87,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "3",
+                "bbox": [
+                  {
+                    "x": 747.6,
+                    "y": 503.75,
+                    "w": 4.87,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "3"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Introduction to SCORES**",
+            "bbox": [
+              {
+                "x": 17.72,
+                "y": 25.92,
+                "w": 321.01,
+                "h": 21.98,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Introduction to SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 680.94,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "SCORES is an online platform wherein investors can lodge complaints pertaining to securities market.",
+            "bbox": [
+              {
+                "x": 20.28,
+                "y": 103.68,
+                "w": 747.03,
+                "h": 33.55,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 99,
+                "label": "text"
+              }
+            ],
+            "value": "SCORES is an online platform wherein investors can lodge complaints pertaining to securities market."
+          },
+          {
+            "type": "text",
+            "md": "This platform is designed for investors to file complaints against:",
+            "bbox": [
+              {
+                "x": 20.28,
+                "y": 198.72,
+                "w": 509.92,
+                "h": 18.9,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 66,
+                "label": "text"
+              }
+            ],
+            "value": "This platform is designed for investors to file complaints against:"
+          },
+          {
+            "type": "list",
+            "md": "* Listed companies.\n* SEBI-registered intermediaries\n* Market Infrastructure Institutions",
+            "bbox": [
+              {
+                "x": 37.83,
+                "y": 252.72,
+                "w": 301.97,
+                "h": 66.14,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Listed companies.",
+                "bbox": [
+                  {
+                    "x": 37.83,
+                    "y": 252.72,
+                    "w": 178.23,
+                    "h": 19.32,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 16,
+                    "label": "text"
+                  }
+                ],
+                "value": "Listed companies."
+              },
+              {
+                "type": "text",
+                "md": "SEBI-registered intermediaries",
+                "bbox": [
+                  {
+                    "x": 37.83,
+                    "y": 278.49,
+                    "w": 288.86,
+                    "h": 19.16,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 29,
+                    "label": "text"
+                  }
+                ],
+                "value": "SEBI-registered intermediaries"
+              },
+              {
+                "type": "text",
+                "md": "Market Infrastructure Institutions",
+                "bbox": [
+                  {
+                    "x": 37.83,
+                    "y": 302.94,
+                    "w": 301.97,
+                    "h": 15.92,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 33,
+                    "label": "text"
+                  }
+                ],
+                "value": "Market Infrastructure Institutions"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Website url: <u>https://scores.sebi.gov.in/</u>",
+            "bbox": [
+              {
+                "x": 22.2,
+                "y": 355.35,
+                "w": 293.98,
+                "h": 17.21,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "key-value-region"
+              }
+            ],
+            "value": "Website url: <u>https://scores.sebi.gov.in/</u>"
+          },
+          {
+            "type": "text",
+            "md": "SCORES Mobile App available on IOS and Android.",
+            "bbox": [
+              {
+                "x": 21.06,
+                "y": 439.56,
+                "w": 414.18,
+                "h": 18.9,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "text"
+              }
+            ],
+            "value": "SCORES Mobile App available on IOS and Android."
+          },
+          {
+            "type": "footer",
+            "md": "4",
+            "bbox": [
+              {
+                "x": 747.51,
+                "y": 504.8,
+                "w": 4.96,
+                "h": 7.0
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "4",
+                "bbox": [
+                  {
+                    "x": 747.51,
+                    "y": 504.8,
+                    "w": 4.96,
+                    "h": 7.0,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "4"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Timeline to lodge complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 21.06,
+                "y": 30.67,
+                "w": 460.82,
+                "h": 22.88,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Timeline to lodge complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "list",
+            "md": "* The complainant have to lodge the Complaint against the concerned entity on SCORES\n  * Within a period of one year from the date of occurrence of the cause of action.\n* If any complaint filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint.",
+            "bbox": [
+              {
+                "x": 28.22,
+                "y": 165.5,
+                "w": 713.75,
+                "h": 195.65,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "The complainant have to lodge the Complaint against the concerned entity on SCORES",
+                "bbox": [
+                  {
+                    "x": 28.22,
+                    "y": 165.5,
+                    "w": 631.32,
+                    "h": 51.6,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 81,
+                    "label": "text"
+                  }
+                ],
+                "value": "The complainant have to lodge the Complaint against the concerned entity on SCORES"
+              },
+              {
+                "type": "list",
+                "md": "* Within a period of one year from the date of occurrence of the cause of action.",
+                "bbox": [
+                  {
+                    "x": 63.48,
+                    "y": 222.48,
+                    "w": 678.49,
+                    "h": 47.48,
+                    "confidence": 1.0,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "Within a period of one year from the date of occurrence of the cause of action.",
+                    "bbox": [
+                      {
+                        "x": 63.48,
+                        "y": 222.48,
+                        "w": 678.49,
+                        "h": 47.48,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 78,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Within a period of one year from the date of occurrence of the cause of action."
+                  }
+                ],
+                "ordered": false
+              },
+              {
+                "type": "text",
+                "md": "If any complaint filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint.",
+                "bbox": [
+                  {
+                    "x": 28.23,
+                    "y": 309.51,
+                    "w": 684.08,
+                    "h": 51.64,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 109,
+                    "label": "text"
+                  }
+                ],
+                "value": "If any complaint filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "5",
+            "bbox": [
+              {
+                "x": 747.58,
+                "y": 503.9,
+                "w": 4.81,
+                "h": 7.05
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "5",
+                "bbox": [
+                  {
+                    "x": 747.58,
+                    "y": 503.9,
+                    "w": 4.81,
+                    "h": 7.05,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "5"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Salient Features of SCORES**",
+            "bbox": [
+              {
+                "x": 23.03,
+                "y": 26.46,
+                "w": 374.84,
+                "h": 21.95,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Salient Features of SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## **Uniform timelines for redressal of investor complaints**",
+            "bbox": [
+              {
+                "x": 28.61,
+                "y": 93.96,
+                "w": 255.06,
+                "h": 32.76,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 60,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Uniform timelines for redressal of investor complaints"
+          },
+          {
+            "type": "list",
+            "md": "* 21 Calendar days from date of receipt of complaint",
+            "bbox": [
+              {
+                "x": 311.22,
+                "y": 102.6,
+                "w": 372.84,
+                "h": 15.95,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "21 Calendar days from date of receipt of complaint",
+                "bbox": [
+                  {
+                    "x": 311.22,
+                    "y": 102.6,
+                    "w": 372.84,
+                    "h": 15.95,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 49,
+                    "label": "text"
+                  }
+                ],
+                "value": "21 Calendar days from date of receipt of complaint"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **Auto-routing**",
+            "bbox": [
+              {
+                "x": 105.3,
+                "y": 183.6,
+                "w": 97.46,
+                "h": 16.34,
+                "confidence": 0.759,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Auto-routing"
+          },
+          {
+            "type": "list",
+            "md": "* Auto routing of the complaints to the concerned regulated entity so as to eliminate time lapses, if any, in the flow of complaints.",
+            "bbox": [
+              {
+                "x": 312.97,
+                "y": 167.4,
+                "w": 444.4,
+                "h": 48.94,
+                "confidence": 0.947,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Auto routing of the complaints to the concerned regulated entity so as to eliminate time lapses, if any, in the flow of complaints.",
+                "bbox": [
+                  {
+                    "x": 312.97,
+                    "y": 167.4,
+                    "w": 444.4,
+                    "h": 48.94,
+                    "confidence": 0.947,
+                    "start_index": 0,
+                    "end_index": 130,
+                    "label": "text"
+                  }
+                ],
+                "value": "Auto routing of the complaints to the concerned regulated entity so as to eliminate time lapses, if any, in the flow of complaints."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **Monitoring of Complaint**",
+            "bbox": [
+              {
+                "x": 61.62,
+                "y": 264.6,
+                "w": 187.2,
+                "h": 16.67,
+                "confidence": 0.79,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Monitoring of Complaint"
+          },
+          {
+            "type": "list",
+            "md": "* Complaints are monitored by the ‘Designated Bodies, for timely redressal of the investors’ complaints.",
+            "bbox": [
+              {
+                "x": 312.97,
+                "y": 257.04,
+                "w": 444.67,
+                "h": 32.46,
+                "confidence": 0.947,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Complaints are monitored by the ‘Designated Bodies, for timely redressal of the investors’ complaints.",
+                "bbox": [
+                  {
+                    "x": 312.97,
+                    "y": 257.04,
+                    "w": 444.67,
+                    "h": 32.46,
+                    "confidence": 0.947,
+                    "start_index": 0,
+                    "end_index": 101,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaints are monitored by the ‘Designated Bodies, for timely redressal of the investors’ complaints."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **Two levels of review**",
+            "bbox": [
+              {
+                "x": 78.0,
+                "y": 346.68,
+                "w": 155.22,
+                "h": 12.69,
+                "confidence": 0.822,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Two levels of review"
+          },
+          {
+            "type": "list",
+            "md": "* First review by the ‘Designated Body’ if the investor is dissatisfied with the resolution provided by the concerned regulated entity.\n* Second review by SEBI if the investor is still dissatisfied after the first review.",
+            "bbox": [
+              {
+                "x": 311.22,
+                "y": 323.16,
+                "w": 441.6,
+                "h": 60.5,
+                "confidence": 0.947,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "First review by the ‘Designated Body’ if the investor is dissatisfied with the resolution provided by the concerned regulated entity.",
+                "bbox": [
+                  {
+                    "x": 311.22,
+                    "y": 323.16,
+                    "w": 441.6,
+                    "h": 30.54,
+                    "confidence": 0.947,
+                    "start_index": 0,
+                    "end_index": 132,
+                    "label": "text"
+                  }
+                ],
+                "value": "First review by the ‘Designated Body’ if the investor is dissatisfied with the resolution provided by the concerned regulated entity."
+              },
+              {
+                "type": "text",
+                "md": "Second review by SEBI if the investor is still dissatisfied after the first review.",
+                "bbox": [
+                  {
+                    "x": 311.22,
+                    "y": 355.86,
+                    "w": 437.41,
+                    "h": 27.8,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 82,
+                    "label": "text"
+                  }
+                ],
+                "value": "Second review by SEBI if the investor is still dissatisfied after the first review."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **Integration with KYC Registration Agency database**",
+            "bbox": [
+              {
+                "x": 29.08,
+                "y": 419.04,
+                "w": 253.22,
+                "h": 34.02,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 55,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Integration with KYC Registration Agency database"
+          },
+          {
+            "type": "list",
+            "md": "* Integration with database of KYC registration agency database, for easy registration of investor on the SCORES",
+            "bbox": [
+              {
+                "x": 311.22,
+                "y": 420.46,
+                "w": 427.86,
+                "h": 32.6,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Integration with database of KYC registration agency database, for easy registration of investor on the SCORES",
+                "bbox": [
+                  {
+                    "x": 311.22,
+                    "y": 420.46,
+                    "w": 427.86,
+                    "h": 32.6,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 109,
+                    "label": "text"
+                  }
+                ],
+                "value": "Integration with database of KYC registration agency database, for easy registration of investor on the SCORES"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "6",
+            "bbox": [
+              {
+                "x": 747.64,
+                "y": 503.75,
+                "w": 4.79,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "6",
+                "bbox": [
+                  {
+                    "x": 747.64,
+                    "y": 503.75,
+                    "w": 4.79,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "6"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **Mandatory information for registering on SCORES**",
+            "bbox": [
+              {
+                "x": 14.04,
+                "y": 32.94,
+                "w": 572.52,
+                "h": 24.3,
+                "confidence": 0.96,
+                "start_index": 0,
+                "end_index": 53,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Mandatory information for registering on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "For lodging a complaint on SCORES, the following Know Your Customer (KYC) information has to be mandatorily provided by complainants/complainants.",
+            "bbox": [
+              {
+                "x": 17.16,
+                "y": 84.78,
+                "w": 734.76,
+                "h": 41.58,
+                "confidence": 0.97,
+                "start_index": 0,
+                "end_index": 146,
+                "label": "text"
+              }
+            ],
+            "value": "For lodging a complaint on SCORES, the following Know Your Customer (KYC) information has to be mandatorily provided by complainants/complainants."
+          },
+          {
+            "type": "text",
+            "md": "flow_chart: Mandatory information for registering on SCORES",
+            "bbox": [],
+            "value": "flow_chart: Mandatory information for registering on SCORES"
+          },
+          {
+            "type": "code",
+            "md": "```mermaid\nflowchart TD\n    A[\"Name\"]\n    B[\"Address\"]\n    C[\"Mobile Number\"]\n    D[\"E-mail Address\"]\n    E[\"PAN\"]\n    F[\"Date of Birth\"]\n    G[\"Mandatory information for registering on SCORES\"]\n    A --> G\n    B --> G\n    C --> G\n    D --> G\n    E --> G\n    F --> G\n```",
+            "bbox": [
+              {
+                "x": 195.0,
+                "y": 136.08,
+                "w": 379.86,
+                "h": 339.12,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 269,
+                "label": "image"
+              }
+            ],
+            "value": "flowchart TD\n    A[\"Name\"]\n    B[\"Address\"]\n    C[\"Mobile Number\"]\n    D[\"E-mail Address\"]\n    E[\"PAN\"]\n    F[\"Date of Birth\"]\n    G[\"Mandatory information for registering on SCORES\"]\n    A --> G\n    B --> G\n    C --> G\n    D --> G\n    E --> G\n    F --> G",
+            "language": "mermaid"
+          },
+          {
+            "type": "footer",
+            "md": "7",
+            "bbox": [
+              {
+                "x": 747.26,
+                "y": 503.5,
+                "w": 6.0,
+                "h": 9.0
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "7",
+                "bbox": [
+                  {
+                    "x": 747.26,
+                    "y": 503.5,
+                    "w": 6.0,
+                    "h": 9.0,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "7"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 15.81,
+                "y": 24.84,
+                "w": 503.94,
+                "h": 27.94,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 1: Register on SCORES",
+            "bbox": [
+              {
+                "x": 32.5,
+                "y": 96.12,
+                "w": 311.06,
+                "h": 24.05,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 1: Register on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 109.98,
+                "y": 282.96,
+                "w": 160.68,
+                "h": 59.94,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "**भारतीय प्रतिभूति और विनिमय बोर्ड**\n**Securities and Exchange Board of India**",
+            "bbox": [
+              {
+                "x": 109.69,
+                "y": 333.51,
+                "w": 160.63,
+                "h": 7.8,
+                "confidence": 0.455,
+                "start_index": 0,
+                "end_index": 78,
+                "label": "text"
+              }
+            ],
+            "value": "भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI login form",
+            "bbox": [
+              {
+                "x": 147.42,
+                "y": 282.96,
+                "w": 83.46,
+                "h": 32.4,
+                "confidence": 0.3,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI login form"
+          },
+          {
+            "type": "text",
+            "md": "**Login**",
+            "bbox": [
+              {
+                "x": 364.41,
+                "y": 147.74,
+                "w": 77.03,
+                "h": 32.91,
+                "confidence": 0.628,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "Login"
+          },
+          {
+            "type": "text",
+            "md": "Please fill your detail to access your account.",
+            "bbox": [
+              {
+                "x": 368.16,
+                "y": 186.26,
+                "w": 264.42,
+                "h": 14.08,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "text"
+              }
+            ],
+            "value": "Please fill your detail to access your account."
+          },
+          {
+            "type": "list",
+            "md": "* [x] Investor\n* [ ] Entity\n* [ ] Designated Body",
+            "bbox": [
+              {
+                "x": 368.16,
+                "y": 214.92,
+                "w": 71.76,
+                "h": 13.5,
+                "confidence": 0.3,
+                "label": "list"
+              },
+              {
+                "x": 451.62,
+                "y": 215.46,
+                "w": 56.94,
+                "h": 13.5,
+                "confidence": 0.3,
+                "label": "list"
+              },
+              {
+                "x": 602.82,
+                "y": 215.02,
+                "w": 37.52,
+                "h": 14.38,
+                "confidence": 0.3,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Investor",
+                "bbox": [
+                  {
+                    "x": 368.16,
+                    "y": 214.92,
+                    "w": 71.76,
+                    "h": 13.5,
+                    "confidence": 0.3,
+                    "start_index": 0,
+                    "end_index": 7,
+                    "label": "checkbox-selected"
+                  }
+                ],
+                "value": "Investor"
+              },
+              {
+                "type": "text",
+                "md": "Entity",
+                "bbox": [
+                  {
+                    "x": 451.62,
+                    "y": 215.46,
+                    "w": 56.94,
+                    "h": 13.5,
+                    "confidence": 0.3,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Entity"
+              },
+              {
+                "type": "text",
+                "md": "Designated Body",
+                "bbox": [
+                  {
+                    "x": 602.82,
+                    "y": 215.02,
+                    "w": 37.52,
+                    "h": 14.38,
+                    "confidence": 0.537,
+                    "start_index": 0,
+                    "end_index": 14,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Designated Body"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**Login With::**",
+            "bbox": [
+              {
+                "x": 368.06,
+                "y": 248.67,
+                "w": 73.42,
+                "h": 13.77,
+                "confidence": 0.713,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "text"
+              }
+            ],
+            "value": "Login With::"
+          },
+          {
+            "type": "list",
+            "md": "* [x] User Id\n* [ ] Mobile Number\n* [ ] Email Id",
+            "bbox": [
+              {
+                "x": 389.51,
+                "y": 269.15,
+                "w": 44.36,
+                "h": 12.68,
+                "confidence": 0.713,
+                "label": "list"
+              },
+              {
+                "x": 465.81,
+                "y": 268.42,
+                "w": 93.6,
+                "h": 13.65,
+                "confidence": 0.713,
+                "label": "list"
+              },
+              {
+                "x": 566.72,
+                "y": 268.42,
+                "w": 69.96,
+                "h": 13.9,
+                "confidence": 0.713,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "User Id",
+                "bbox": [
+                  {
+                    "x": 389.51,
+                    "y": 269.15,
+                    "w": 44.36,
+                    "h": 12.68,
+                    "confidence": 0.713,
+                    "start_index": 0,
+                    "end_index": 6,
+                    "label": "checkbox-selected"
+                  }
+                ],
+                "value": "User Id"
+              },
+              {
+                "type": "text",
+                "md": "Mobile Number",
+                "bbox": [
+                  {
+                    "x": 465.81,
+                    "y": 268.42,
+                    "w": 93.6,
+                    "h": 13.65,
+                    "confidence": 0.713,
+                    "start_index": 0,
+                    "end_index": 12,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Mobile Number"
+              },
+              {
+                "type": "text",
+                "md": "Email Id",
+                "bbox": [
+                  {
+                    "x": 566.72,
+                    "y": 268.42,
+                    "w": 69.96,
+                    "h": 13.9,
+                    "confidence": 0.713,
+                    "start_index": 0,
+                    "end_index": 7,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Email Id"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "User Id",
+            "bbox": [
+              {
+                "x": 672.39,
+                "y": 343.99,
+                "w": 42.54,
+                "h": 13.9,
+                "confidence": 0.606,
+                "start_index": 0,
+                "end_index": 6,
+                "label": "text"
+              }
+            ],
+            "value": "User Id"
+          },
+          {
+            "type": "text",
+            "md": "Forgot User ID?",
+            "bbox": [
+              {
+                "x": 629.85,
+                "y": 343.99,
+                "w": 36.46,
+                "h": 13.9,
+                "confidence": 0.404,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "text"
+              }
+            ],
+            "value": "Forgot User ID?"
+          },
+          {
+            "type": "text",
+            "md": "Send OTP",
+            "bbox": [
+              {
+                "x": 514.56,
+                "y": 375.93,
+                "w": 58.26,
+                "h": 11.46,
+                "confidence": 0.713,
+                "start_index": 0,
+                "end_index": 7,
+                "label": "text"
+              }
+            ],
+            "value": "Send OTP"
+          },
+          {
+            "type": "text",
+            "md": "Don't have an account ?Register",
+            "bbox": [
+              {
+                "x": 437.78,
+                "y": 408.6,
+                "w": 212.31,
+                "h": 16.82,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "key-value-region"
+              }
+            ],
+            "value": "Don't have an account ?Register"
+          },
+          {
+            "type": "footer",
+            "md": "8",
+            "bbox": [
+              {
+                "x": 747.64,
+                "y": 503.75,
+                "w": 4.78,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "8",
+                "bbox": [
+                  {
+                    "x": 747.64,
+                    "y": 503.75,
+                    "w": 4.78,
+                    "h": 7.2,
+                    "confidence": 0.681,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "8"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 33.3,
+                "y": 33.48,
+                "w": 503.84,
+                "h": 28.08,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 2: Investors can fetch registration details from KYC Registration Agency",
+            "bbox": [
+              {
+                "x": 30.42,
+                "y": 96.12,
+                "w": 706.19,
+                "h": 52.85,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 79,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "Step 2: Investors can fetch registration details from KYC Registration Agency"
+          },
+          {
+            "type": "text",
+            "md": "icon: Sign in / Sign up",
+            "bbox": [
+              {
+                "x": 478.44,
+                "y": 139.08,
+                "w": 201.84,
+                "h": 45.72,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "image"
+              }
+            ],
+            "value": "icon: Sign in / Sign up"
+          },
+          {
+            "type": "heading",
+            "md": "### Fetch Registration Details",
+            "bbox": [
+              {
+                "x": 71.23,
+                "y": 220.45,
+                "w": 125.23,
+                "h": 14.53,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "Fetch Registration Details"
+          },
+          {
+            "type": "list",
+            "md": "* **PAN/PEKRN**\\*: [___]",
+            "bbox": [
+              {
+                "x": 80.91,
+                "y": 276.86,
+                "w": 63.51,
+                "h": 20.76,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**PAN/PEKRN**\\*: [___]",
+                "bbox": [
+                  {
+                    "x": 80.91,
+                    "y": 276.86,
+                    "w": 63.51,
+                    "h": 20.76,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "PAN/PEKRN*: [___]"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Enter your PAN number here",
+            "bbox": [
+              {
+                "x": 92.68,
+                "y": 310.42,
+                "w": 139.07,
+                "h": 15.23,
+                "confidence": 0.853,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "text"
+              }
+            ],
+            "value": "Enter your PAN number here"
+          },
+          {
+            "type": "list",
+            "md": "* **Date of Birth**\\*: [___]",
+            "bbox": [
+              {
+                "x": 278.8,
+                "y": 278.59,
+                "w": 69.19,
+                "h": 17.99,
+                "confidence": 0.644,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Date of Birth**\\*: [___]",
+                "bbox": [
+                  {
+                    "x": 278.8,
+                    "y": 278.59,
+                    "w": 69.19,
+                    "h": 17.99,
+                    "confidence": 0.644,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "Date of Birth*: [___]"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "dd/mm/yyyy",
+            "value": "dd/mm/yyyy"
+          },
+          {
+            "type": "text",
+            "md": "icon: calendar",
+            "bbox": [
+              {
+                "x": 57.72,
+                "y": 199.26,
+                "w": 625.56,
+                "h": 191.7,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 13,
+                "label": "image"
+              }
+            ],
+            "value": "icon: calendar"
+          },
+          {
+            "type": "text",
+            "md": "[Validate PAN]",
+            "bbox": [
+              {
+                "x": 496.05,
+                "y": 307.65,
+                "w": 66.42,
+                "h": 15.23,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 13,
+                "label": "text"
+              }
+            ],
+            "value": "[Validate PAN]"
+          },
+          {
+            "type": "footer",
+            "md": "9",
+            "bbox": [
+              {
+                "x": 747.68,
+                "y": 503.75,
+                "w": 4.71,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "9",
+                "bbox": [
+                  {
+                    "x": 747.68,
+                    "y": 503.75,
+                    "w": 4.71,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 0,
+                    "label": "footer"
+                  }
+                ],
+                "value": "9"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 33.02,
+                "y": 37.26,
+                "w": 431.36,
+                "h": 24.07,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 522.6,
+                "y": 148.5,
+                "w": 118.56,
+                "h": 31.32,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "Step 3: login to SCORES by clicking on sign in/sign up and enter following- User ID credentials shared through e-mail/SMS or Mobile Number or E-mail ID",
+            "bbox": [
+              {
+                "x": 29.64,
+                "y": 96.12,
+                "w": 708.26,
+                "h": 81.92,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 150,
+                "label": "text"
+              }
+            ],
+            "value": "Step 3: login to SCORES by clicking on sign in/sign up and enter following- User ID credentials shared through e-mail/SMS or Mobile Number or E-mail ID"
+          },
+          {
+            "type": "text",
+            "md": "logo: Sign in / Sign up",
+            "bbox": [
+              {
+                "x": 663.78,
+                "y": 199.26,
+                "w": 14.04,
+                "h": 10.8,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "image"
+              }
+            ],
+            "value": "logo: Sign in / Sign up"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India",
+            "bbox": [
+              {
+                "x": 475.32,
+                "y": 145.68,
+                "w": 201.72,
+                "h": 45.6,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 83,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India"
+          },
+          {
+            "type": "heading",
+            "md": "## Login",
+            "bbox": [
+              {
+                "x": 345.15,
+                "y": 192.11,
+                "w": 74.59,
+                "h": 32.42,
+                "confidence": 0.681,
+                "start_index": 0,
+                "end_index": 7,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Login"
+          },
+          {
+            "type": "text",
+            "md": "Please fill your detail to access your account.",
+            "bbox": [
+              {
+                "x": 349.05,
+                "y": 228.92,
+                "w": 253.89,
+                "h": 14.62,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "text"
+              }
+            ],
+            "value": "Please fill your detail to access your account."
+          },
+          {
+            "type": "list",
+            "md": "* [x] Investor\n* [ ] Entity\n* [ ] Designated Body",
+            "bbox": [
+              {
+                "x": 349.54,
+                "y": 256.47,
+                "w": 215.24,
+                "h": 64.83,
+                "confidence": 0.1,
+                "label": "list"
+              },
+              {
+                "x": 573.75,
+                "y": 256.47,
+                "w": 35.87,
+                "h": 14.14,
+                "confidence": 0.1,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Investor",
+                "bbox": [
+                  {
+                    "x": 349.54,
+                    "y": 256.47,
+                    "w": 215.24,
+                    "h": 14.14,
+                    "confidence": 0.1,
+                    "start_index": 0,
+                    "end_index": 7,
+                    "label": "text"
+                  }
+                ],
+                "value": "Investor"
+              },
+              {
+                "type": "text",
+                "md": "Entity",
+                "bbox": [
+                  {
+                    "x": 350.22,
+                    "y": 307.8,
+                    "w": 60.84,
+                    "h": 13.5,
+                    "confidence": 0.3,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "checkbox-selected"
+                  }
+                ],
+                "value": "Entity"
+              },
+              {
+                "type": "text",
+                "md": "Designated Body",
+                "bbox": [
+                  {
+                    "x": 573.75,
+                    "y": 256.47,
+                    "w": 35.87,
+                    "h": 14.14,
+                    "confidence": 0.484,
+                    "start_index": 0,
+                    "end_index": 14,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Designated Body"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Login With::",
+            "bbox": [
+              {
+                "x": 349.05,
+                "y": 288.89,
+                "w": 69.81,
+                "h": 13.41,
+                "confidence": 0.713,
+                "start_index": 0,
+                "end_index": 11,
+                "label": "text"
+              }
+            ],
+            "value": "Login With::"
+          },
+          {
+            "type": "list",
+            "md": "* [x] User Id\n* [ ] Mobile Number\n* [ ] Email Id\n* **User Id:** [___]",
+            "bbox": [
+              {
+                "x": 639.84,
+                "y": 379.83,
+                "w": 40.95,
+                "h": 13.9,
+                "confidence": 0.512,
+                "label": "list"
+              },
+              {
+                "x": 421.44,
+                "y": 306.93,
+                "w": 109.2,
+                "h": 13.65,
+                "confidence": 0.512,
+                "label": "list"
+              },
+              {
+                "x": 559.65,
+                "y": 307.91,
+                "w": 47.53,
+                "h": 12.68,
+                "confidence": 0.512,
+                "label": "list"
+              },
+              {
+                "x": 359.29,
+                "y": 347.16,
+                "w": 42.66,
+                "h": 12.92,
+                "confidence": 0.512,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "User Id",
+                "bbox": [
+                  {
+                    "x": 639.84,
+                    "y": 379.83,
+                    "w": 40.95,
+                    "h": 13.9,
+                    "confidence": 0.512,
+                    "start_index": 0,
+                    "end_index": 6,
+                    "label": "text"
+                  }
+                ],
+                "value": "User Id"
+              },
+              {
+                "type": "text",
+                "md": "Mobile Number",
+                "bbox": [
+                  {
+                    "x": 421.44,
+                    "y": 306.93,
+                    "w": 109.2,
+                    "h": 13.65,
+                    "confidence": 0.512,
+                    "start_index": 0,
+                    "end_index": 12,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Mobile Number"
+              },
+              {
+                "type": "text",
+                "md": "Email Id",
+                "bbox": [
+                  {
+                    "x": 559.65,
+                    "y": 307.91,
+                    "w": 47.53,
+                    "h": 12.68,
+                    "confidence": 0.713,
+                    "start_index": 0,
+                    "end_index": 7,
+                    "label": "checkbox-unselected"
+                  }
+                ],
+                "value": "Email Id"
+              },
+              {
+                "type": "text",
+                "md": "**User Id:** [___]",
+                "bbox": [
+                  {
+                    "x": 359.29,
+                    "y": 347.16,
+                    "w": 42.66,
+                    "h": 12.92,
+                    "confidence": 0.713,
+                    "start_index": 0,
+                    "end_index": 17,
+                    "label": "text"
+                  }
+                ],
+                "value": "User Id: [___]"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Forgot User ID?",
+            "bbox": [
+              {
+                "x": 598.89,
+                "y": 379.83,
+                "w": 35.1,
+                "h": 13.9,
+                "confidence": 0.51,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "text"
+              }
+            ],
+            "value": "Forgot User ID?"
+          },
+          {
+            "type": "text",
+            "md": "Send OTP",
+            "bbox": [
+              {
+                "x": 484.58,
+                "y": 406.65,
+                "w": 65.08,
+                "h": 18.53,
+                "confidence": 0.713,
+                "start_index": 0,
+                "end_index": 7,
+                "label": "text"
+              }
+            ],
+            "value": "Send OTP"
+          },
+          {
+            "type": "text",
+            "md": "Don't have an account ?Register",
+            "bbox": [
+              {
+                "x": 415.84,
+                "y": 441.75,
+                "w": 203.53,
+                "h": 16.82,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "text"
+              }
+            ],
+            "value": "Don't have an account ?Register"
+          },
+          {
+            "type": "footer",
+            "md": "10",
+            "bbox": [
+              {
+                "x": 745.51,
+                "y": 503.75,
+                "w": 9.68,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "10",
+                "bbox": [
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.68,
+                    "h": 7.2,
+                    "confidence": 0.681,
+                    "start_index": 0,
+                    "end_index": 1,
+                    "label": "footer"
+                  }
+                ],
+                "value": "10"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 20.54,
+                "y": 27.0,
+                "w": 431.36,
+                "h": 24.41,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 4: Enter OTP and Enter Password and Captcha",
+            "bbox": [
+              {
+                "x": 20.02,
+                "y": 88.02,
+                "w": 559.17,
+                "h": 23.58,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 4: Enter OTP and Enter Password and Captcha"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button",
+            "bbox": [
+              {
+                "x": 401.7,
+                "y": 146.88,
+                "w": 326.82,
+                "h": 311.04,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 126,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button",
+            "bbox": [
+              {
+                "x": 436.02,
+                "y": 282.96,
+                "w": 73.32,
+                "h": 45.9,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 126,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button",
+            "bbox": [
+              {
+                "x": 60.06,
+                "y": 146.88,
+                "w": 322.14,
+                "h": 311.04,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 126,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button"
+          },
+          {
+            "type": "footer",
+            "md": "**11**",
+            "bbox": [
+              {
+                "x": 745.7,
+                "y": 504.18,
+                "w": 8.92,
+                "h": 6.35
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**11**",
+                "bbox": [
+                  {
+                    "x": 745.7,
+                    "y": 504.18,
+                    "w": 8.92,
+                    "h": 6.35,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "11"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 26.33,
+                "y": 32.4,
+                "w": 431.4,
+                "h": 24.17,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 28.86,
+                "y": 149.04,
+                "w": 159.9,
+                "h": 314.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 5: Investor dashboard will be opened- Click on lodge a complaint",
+            "bbox": [
+              {
+                "x": 30.42,
+                "y": 96.12,
+                "w": 707.46,
+                "h": 52.54,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 71,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 5: Investor dashboard will be opened- Click on lodge a complaint"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SBI SCORES Investor Dashboard interface",
+            "bbox": [
+              {
+                "x": 205.92,
+                "y": 337.5,
+                "w": 541.32,
+                "h": 150.12,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SBI SCORES Investor Dashboard interface"
+          },
+          {
+            "type": "footer",
+            "md": "12",
+            "bbox": [
+              {
+                "x": 745.51,
+                "y": 503.75,
+                "w": 9.57,
+                "h": 7.02
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "12",
+                "bbox": [
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.57,
+                    "h": 7.02,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 1,
+                    "label": "footer"
+                  }
+                ],
+                "value": "12"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 25.82,
+                "y": 29.7,
+                "w": 431.36,
+                "h": 23.71,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 6: Provide Declaration",
+            "bbox": [
+              {
+                "x": 32.5,
+                "y": 96.66,
+                "w": 289.26,
+                "h": 23.19,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 6: Provide Declaration"
+          },
+          {
+            "type": "text",
+            "md": "**The following matters are not treated as complaints on SCORES**",
+            "bbox": [
+              {
+                "x": 70.75,
+                "y": 170.71,
+                "w": 531.22,
+                "h": 19.64,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 64,
+                "label": "text"
+              }
+            ],
+            "value": "The following matters are not treated as complaints on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "a. Suggestions",
+            "bbox": [
+              {
+                "x": 105.78,
+                "y": 202.73,
+                "w": 45.74,
+                "h": 10.19,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 13,
+                "label": "text"
+              }
+            ],
+            "value": "a. Suggestions"
+          },
+          {
+            "type": "text",
+            "md": "b. Seeking Information",
+            "bbox": [
+              {
+                "x": 92.58,
+                "y": 219.46,
+                "w": 89.51,
+                "h": 10.19,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 21,
+                "label": "text"
+              }
+            ],
+            "value": "b. Seeking Information"
+          },
+          {
+            "type": "text",
+            "md": "c. Sub-Judice matters",
+            "bbox": [
+              {
+                "x": 92.58,
+                "y": 235.47,
+                "w": 85.14,
+                "h": 10.19,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "text"
+              }
+            ],
+            "value": "c. Sub-Judice matters"
+          },
+          {
+            "type": "text",
+            "md": "d. Disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions [as per SEBI master circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145 dated July 31, 2023] etc.",
+            "bbox": [
+              {
+                "x": 102.76,
+                "y": 252.93,
+                "w": 540.68,
+                "h": 21.82,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 207,
+                "label": "text"
+              }
+            ],
+            "value": "d. Disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions [as per SEBI master circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145 dated July 31, 2023] etc."
+          },
+          {
+            "type": "text",
+            "md": "e. References which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such references may be lodged only in Market Intellegence (MI) Portal. For further information with regard to Market Intelligence portal please refer to FAQs.",
+            "bbox": [
+              {
+                "x": 101.31,
+                "y": 283.49,
+                "w": 564.69,
+                "h": 34.56,
+                "confidence": 0.986,
+                "start_index": 0,
+                "end_index": 319,
+                "label": "text"
+              }
+            ],
+            "value": "e. References which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such references may be lodged only in Market Intellegence (MI) Portal. For further information with regard to Market Intelligence portal please refer to FAQs."
+          },
+          {
+            "type": "text",
+            "md": "f. Complaints lodged will directly be forwarded to the concerned Entity. Therefore, do no provide any Market Intelligence input here. You can provide the same in Market Intelligence (MI) Portal.",
+            "bbox": [
+              {
+                "x": 102.77,
+                "y": 324.59,
+                "w": 556.69,
+                "h": 21.1,
+                "confidence": 0.988,
+                "start_index": 0,
+                "end_index": 193,
+                "label": "text"
+              }
+            ],
+            "value": "f. Complaints lodged will directly be forwarded to the concerned Entity. Therefore, do no provide any Market Intelligence input here. You can provide the same in Market Intelligence (MI) Portal."
+          },
+          {
+            "type": "text",
+            "md": "g. For resolving issues related to freezing of PAN from accessing securities market ,you may launch complaints on secure (secure.sebi.gov.in) portal.",
+            "bbox": [
+              {
+                "x": 94.03,
+                "y": 355.15,
+                "w": 550.75,
+                "h": 8.0,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 148,
+                "label": "text"
+              }
+            ],
+            "value": "g. For resolving issues related to freezing of PAN from accessing securities market ,you may launch complaints on secure (secure.sebi.gov.in) portal."
+          },
+          {
+            "type": "list",
+            "md": "* [ ] I declare that my complaint does not fall under any of the above.",
+            "bbox": [
+              {
+                "x": 89.67,
+                "y": 398.08,
+                "w": 239.31,
+                "h": 10.19,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "I declare that my complaint does not fall under any of the above.",
+                "bbox": [
+                  {
+                    "x": 89.67,
+                    "y": 398.08,
+                    "w": 239.31,
+                    "h": 10.19,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 64,
+                    "label": "text"
+                  }
+                ],
+                "value": "I declare that my complaint does not fall under any of the above."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "[OK]",
+            "bbox": [
+              {
+                "x": 365.46,
+                "y": 427.18,
+                "w": 18.19,
+                "h": 12.37,
+                "confidence": 0.781,
+                "start_index": 0,
+                "end_index": 3,
+                "label": "text"
+              }
+            ],
+            "value": "[OK]"
+          },
+          {
+            "type": "footer",
+            "md": "**13**",
+            "bbox": [
+              {
+                "x": 745.7,
+                "y": 504.11,
+                "w": 8.95,
+                "h": 6.52
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**13**",
+                "bbox": [
+                  {
+                    "x": 745.7,
+                    "y": 504.11,
+                    "w": 8.95,
+                    "h": 6.52,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "13"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 25.82,
+                "y": 29.7,
+                "w": 431.36,
+                "h": 23.71,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 7: Select Appropriate Category",
+            "bbox": [
+              {
+                "x": 32.5,
+                "y": 96.12,
+                "w": 381.43,
+                "h": 24.04,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 7: Select Appropriate Category"
+          },
+          {
+            "type": "text",
+            "md": "flow_chart",
+            "bbox": [
+              {
+                "x": 111.87,
+                "y": 175.04,
+                "w": 42.11,
+                "h": 10.19,
+                "confidence": 0.1,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "text"
+              }
+            ],
+            "value": "flow_chart"
+          },
+          {
+            "type": "code",
+            "md": "```mermaid\nflowchart LR\n    subgraph Sidebar\n        A1[Dashboard]\n        A2[Lodge a Complaint]\n        A3[View Complaint Status]\n        A4[Seek Review]\n        A5[Provide Feedback]\n        A6[Disposed Complaints]\n        A7[My Profile]\n    end\n    subgraph Main\n        B1[Stock Broker]\n        B2[Listed Company- Equity Issue (Dividend/Transfer/Transmission/Duplicate Shares/Bonus Shares etc.)]\n        B3[Mutual Fund]\n        B4[Registrar and Share Transfer Agent]\n        B5[Depository Participant]\n        B6[Investment Advisors]\n        B7[Research Analyst]\n        B8[Exchange]\n        B9[Depository]\n        B10[Debenture Trustee]\n        B11[Listed Company- IPO/Prelisting/Offer document (shares)]\n        B12[Listed Company-IPO/Prelisting /Offer Document (Debenture and Bonds)]\n        B13[Merchant Bankers]\n        B14[Bankers to the issue]\n        B15[Listed Company- Buy Back of Securities]\n    end\n    A1 --> B1\n    A2 --> B1\n    A3 --> B4\n    A4 --> B4\n    A5 --> B7\n    A6 --> B6\n    A7 --> B10\n    B1 --> B2\n    B4 --> B5\n    B7 --> B8\n    B10 --> B11\n    B13 --> B14\n    B15 --> B14\n```",
+            "bbox": [
+              {
+                "x": 111.87,
+                "y": 181.16,
+                "w": 594.3,
+                "h": 282.96,
+                "confidence": 0.745,
+                "start_index": 0,
+                "end_index": 1105,
+                "label": "code"
+              }
+            ],
+            "value": "flowchart LR\n    subgraph Sidebar\n        A1[Dashboard]\n        A2[Lodge a Complaint]\n        A3[View Complaint Status]\n        A4[Seek Review]\n        A5[Provide Feedback]\n        A6[Disposed Complaints]\n        A7[My Profile]\n    end\n    subgraph Main\n        B1[Stock Broker]\n        B2[Listed Company- Equity Issue (Dividend/Transfer/Transmission/Duplicate Shares/Bonus Shares etc.)]\n        B3[Mutual Fund]\n        B4[Registrar and Share Transfer Agent]\n        B5[Depository Participant]\n        B6[Investment Advisors]\n        B7[Research Analyst]\n        B8[Exchange]\n        B9[Depository]\n        B10[Debenture Trustee]\n        B11[Listed Company- IPO/Prelisting/Offer document (shares)]\n        B12[Listed Company-IPO/Prelisting /Offer Document (Debenture and Bonds)]\n        B13[Merchant Bankers]\n        B14[Bankers to the issue]\n        B15[Listed Company- Buy Back of Securities]\n    end\n    A1 --> B1\n    A2 --> B1\n    A3 --> B4\n    A4 --> B4\n    A5 --> B7\n    A6 --> B6\n    A7 --> B10\n    B1 --> B2\n    B4 --> B5\n    B7 --> B8\n    B10 --> B11\n    B13 --> B14\n    B15 --> B14",
+            "language": "mermaid"
+          },
+          {
+            "type": "footer",
+            "md": "**14**",
+            "bbox": [
+              {
+                "x": 745.7,
+                "y": 504.18,
+                "w": 9.17,
+                "h": 6.37
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**14**",
+                "bbox": [
+                  {
+                    "x": 745.7,
+                    "y": 504.18,
+                    "w": 9.17,
+                    "h": 6.37,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "14"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 33.02,
+                "y": 37.26,
+                "w": 431.36,
+                "h": 24.07,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "## Step 8: Select complaint against (i.e. name of entity) and Nature of grievance",
+            "bbox": [
+              {
+                "x": 30.42,
+                "y": 96.12,
+                "w": 680.22,
+                "h": 52.85,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 80,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Step 8: Select complaint against (i.e. name of entity) and Nature of grievance"
+          },
+          {
+            "type": "text",
+            "md": "**Navigation:** Stock Broker (selected) | Listed Company- Equity Issue (Dividend/Transfer/Transmission/Du Shares/Bonus Shares etc.) | Mutual Fund | Registrar and Share Transfer Agent",
+            "bbox": [
+              {
+                "x": 94.14,
+                "y": 161.61,
+                "w": 344.21,
+                "h": 28.52,
+                "confidence": 0.954,
+                "start_index": 0,
+                "end_index": 147,
+                "label": "text"
+              },
+              {
+                "x": 527.8,
+                "y": 165.5,
+                "w": 108.26,
+                "h": 20.75,
+                "confidence": 0.954,
+                "start_index": 148,
+                "end_index": 181,
+                "label": "text"
+              }
+            ],
+            "value": "Navigation: Stock Broker (selected) | Listed Company- Equity Issue (Dividend/Transfer/Transmission/Du Shares/Bonus Shares etc.) | Mutual Fund | Registrar and Share Transfer Agent"
+          },
+          {
+            "type": "list",
+            "md": "* **Complaint Against**\\*:\n  * **Select Entity:** [___]\n  * **Client ID:** [___]\n* [ ] Account opening / closing / suspension related\n* [ ] Technical glitches/outage/connectivity/system related problem\n* [ ] Dispute in Auction value / close out value\n* **Stock Exchange**\\*:\n  * **Select:** [___]\n  * **DP ID:** [___]\n* [ ] Closing off / squaring up position without consent\n* [ ] Delay in receipt of securities\n* [ ] Excess brokerage",
+            "bbox": [
+              {
+                "x": 118.78,
+                "y": 234.21,
+                "w": 227.52,
+                "h": 228.82,
+                "confidence": 0.759,
+                "label": "list"
+              },
+              {
+                "x": 385.84,
+                "y": 234.86,
+                "w": 243.09,
+                "h": 228.82,
+                "confidence": 0.759,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Complaint Against**\\*:",
+                "bbox": [
+                  {
+                    "x": 119.42,
+                    "y": 234.21,
+                    "w": 77.14,
+                    "h": 11.34,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 23,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaint Against*:"
+              },
+              {
+                "type": "list",
+                "md": "* **Select Entity:** [___]\n* **Client ID:** [___]",
+                "bbox": [
+                  {
+                    "x": 118.78,
+                    "y": 253.33,
+                    "w": 67.41,
+                    "h": 37.6,
+                    "confidence": 0.813,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "**Select Entity:** [___]",
+                    "bbox": [
+                      {
+                        "x": 125.91,
+                        "y": 253.33,
+                        "w": 60.28,
+                        "h": 11.67,
+                        "confidence": 0.813,
+                        "start_index": 0,
+                        "end_index": 23,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Select Entity: [___]"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**Client ID:** [___]",
+                    "bbox": [
+                      {
+                        "x": 118.78,
+                        "y": 279.26,
+                        "w": 43.43,
+                        "h": 11.67,
+                        "confidence": 0.813,
+                        "start_index": 0,
+                        "end_index": 19,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Client ID: [___]"
+                  }
+                ],
+                "ordered": false
+              },
+              {
+                "type": "text",
+                "md": "Account opening / closing / suspension related",
+                "bbox": [
+                  {
+                    "x": 129.15,
+                    "y": 331.12,
+                    "w": 217.15,
+                    "h": 12.32,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "text"
+                  }
+                ],
+                "value": "Account opening / closing / suspension related"
+              },
+              {
+                "type": "text",
+                "md": "Technical glitches/outage/connectivity/system related problem",
+                "bbox": [
+                  {
+                    "x": 128.5,
+                    "y": 391.4,
+                    "w": 217.8,
+                    "h": 24.31,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 60,
+                    "label": "text"
+                  }
+                ],
+                "value": "Technical glitches/outage/connectivity/system related problem"
+              },
+              {
+                "type": "text",
+                "md": "Dispute in Auction value / close out value",
+                "bbox": [
+                  {
+                    "x": 128.5,
+                    "y": 451.36,
+                    "w": 195.12,
+                    "h": 11.67,
+                    "confidence": 0.884,
+                    "start_index": 0,
+                    "end_index": 41,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dispute in Auction value / close out value"
+              },
+              {
+                "type": "text",
+                "md": "**Stock Exchange**\\*:",
+                "bbox": [
+                  {
+                    "x": 387.79,
+                    "y": 234.86,
+                    "w": 70.18,
+                    "h": 11.34,
+                    "confidence": 0.759,
+                    "start_index": 0,
+                    "end_index": 20,
+                    "label": "text"
+                  }
+                ],
+                "value": "Stock Exchange*:"
+              },
+              {
+                "type": "list",
+                "md": "* **Select:** [___]\n* **DP ID:** [___]",
+                "bbox": [
+                  {
+                    "x": 385.84,
+                    "y": 254.31,
+                    "w": 41.81,
+                    "h": 37.92,
+                    "confidence": 0.781,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "**Select:** [___]",
+                    "bbox": [
+                      {
+                        "x": 392.65,
+                        "y": 254.31,
+                        "w": 35.0,
+                        "h": 14.58,
+                        "confidence": 0.781,
+                        "start_index": 0,
+                        "end_index": 16,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Select: [___]"
+                  },
+                  {
+                    "type": "text",
+                    "md": "**DP ID:** [___]",
+                    "bbox": [
+                      {
+                        "x": 385.84,
+                        "y": 277.97,
+                        "w": 32.41,
+                        "h": 14.26,
+                        "confidence": 0.813,
+                        "start_index": 0,
+                        "end_index": 15,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "DP ID: [___]"
+                  }
+                ],
+                "ordered": false
+              },
+              {
+                "type": "text",
+                "md": "Closing off / squaring up position without consent",
+                "bbox": [
+                  {
+                    "x": 398.16,
+                    "y": 331.77,
+                    "w": 230.77,
+                    "h": 11.02,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 49,
+                    "label": "text"
+                  }
+                ],
+                "value": "Closing off / squaring up position without consent"
+              },
+              {
+                "type": "text",
+                "md": "Delay in receipt of securities",
+                "bbox": [
+                  {
+                    "x": 397.51,
+                    "y": 392.05,
+                    "w": 138.07,
+                    "h": 11.34,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 29,
+                    "label": "text"
+                  }
+                ],
+                "value": "Delay in receipt of securities"
+              },
+              {
+                "type": "text",
+                "md": "Excess brokerage",
+                "bbox": [
+                  {
+                    "x": 396.86,
+                    "y": 451.36,
+                    "w": 90.75,
+                    "h": 12.32,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  }
+                ],
+                "value": "Excess brokerage"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "15",
+            "bbox": [
+              {
+                "x": 744.48,
+                "y": 503.75,
+                "w": 9.64,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "15",
+                "bbox": [
+                  {
+                    "x": 744.48,
+                    "y": 503.75,
+                    "w": 9.64,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 1,
+                    "label": "footer"
+                  }
+                ],
+                "value": "15"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **How to lodge a complaint on SCORES**",
+            "bbox": [
+              {
+                "x": 21.84,
+                "y": 29.7,
+                "w": 433.68000000000006,
+                "h": 23.759999999999998,
+                "confidence": 0.93,
+                "start_index": 0,
+                "end_index": 40,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "How to lodge a complaint on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "Step 9: Your complaint will be submitted to the concerned entity and work flow as below will start from the day of lodging the complaint.",
+            "bbox": [
+              {
+                "x": 22.128,
+                "y": 88.972,
+                "w": 705.842,
+                "h": 80.79899999999999,
+                "confidence": 0.84,
+                "start_index": 0,
+                "end_index": 137,
+                "label": "text"
+              }
+            ],
+            "value": "Step 9: Your complaint will be submitted to the concerned entity and work flow as below will start from the day of lodging the complaint."
+          },
+          {
+            "type": "heading",
+            "md": "## **SCORES Redressal Process Flow**",
+            "bbox": [
+              {
+                "x": 198.9,
+                "y": 206.82,
+                "w": 371.28,
+                "h": 24.84,
+                "confidence": 0.51,
+                "start_index": 0,
+                "end_index": 36,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "SCORES Redressal Process Flow"
+          },
+          {
+            "type": "text",
+            "md": "flow_chart: SCORES Redressal Process Flow",
+            "bbox": [],
+            "value": "flow_chart: SCORES Redressal Process Flow"
+          },
+          {
+            "type": "code",
+            "md": "```mermaid\nflowchart LR\n    A[\"1\"] --> B[\"2\"]\n    B -- \"Auto Assign to Entity\" --> C[\"3\"]\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D[\"4\"]\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E[\"5\"]\n    E -. \"Opt For ODR\" .-> F[\"Online Dispute Resolution\"]\n    F -. \"Can Opt for online dispute resolution at any stage\" .-> F\n```",
+            "bbox": [
+              {
+                "x": 17.16,
+                "y": 171.18,
+                "w": 725.4,
+                "h": 310.5,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 377,
+                "label": "image"
+              }
+            ],
+            "value": "flowchart LR\n    A[\"1\"] --> B[\"2\"]\n    B -- \"Auto Assign to Entity\" --> C[\"3\"]\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D[\"4\"]\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E[\"5\"]\n    E -. \"Opt For ODR\" .-> F[\"Online Dispute Resolution\"]\n    F -. \"Can Opt for online dispute resolution at any stage\" .-> F",
+            "language": "mermaid"
+          },
+          {
+            "type": "text",
+            "md": "**Investor**\n**Lodge Complaint**\n**Entity to submit Action Taken Report**\n**Designated Body To submit Action Taken Report**\n**SEBI**",
+            "bbox": [
+              {
+                "x": 86.23417968749999,
+                "y": 413.9173963733783,
+                "w": 572.5187304687499,
+                "h": 19.18904571726239,
+                "start_index": 0,
+                "end_index": 132,
+                "label": "text"
+              }
+            ],
+            "value": "Investor\nLodge Complaint\nEntity to submit Action Taken Report\nDesignated Body To submit Action Taken Report\nSEBI"
+          },
+          {
+            "type": "footer",
+            "md": "16",
+            "bbox": [
+              {
+                "x": 364.41,
+                "y": 474.66,
+                "w": 0.97,
+                "h": 1.46
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "16",
+                "bbox": [
+                  {
+                    "x": 744.98,
+                    "y": 503.04,
+                    "w": 10.0,
+                    "h": 9.999999999999943,
+                    "confidence": 0.86,
+                    "start_index": 0,
+                    "end_index": 2,
+                    "label": "footer"
+                  }
+                ],
+                "value": "16"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SCORES Help",
+            "bbox": [
+              {
+                "x": 41.16,
+                "y": 21.6,
+                "w": 285.04,
+                "h": 42.46,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SCORES Help"
+          },
+          {
+            "type": "text",
+            "md": "Tutorial video available on step by step procedure on how to lodge the complaint on SCORES - <u>https://scores.sebi.gov.in/tutorial-video</u>",
+            "bbox": [
+              {
+                "x": 38.22,
+                "y": 162.54,
+                "w": 701.48,
+                "h": 74.96,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 140,
+                "label": "text"
+              }
+            ],
+            "value": "Tutorial video available on step by step procedure on how to lodge the complaint on SCORES - <u>https://scores.sebi.gov.in/tutorial-video</u>"
+          },
+          {
+            "type": "text",
+            "md": "FAQs pertaining to SCORES which includes timelines and which type of complaint can be handled on the following link <u>https://scores.sebi.gov.in/faqs</u>",
+            "bbox": [
+              {
+                "x": 38.22,
+                "y": 280.26,
+                "w": 701.7,
+                "h": 74.88,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 153,
+                "label": "text"
+              }
+            ],
+            "value": "FAQs pertaining to SCORES which includes timelines and which type of complaint can be handled on the following link <u>https://scores.sebi.gov.in/faqs</u>"
+          },
+          {
+            "type": "footer",
+            "md": "**17**",
+            "bbox": [
+              {
+                "x": 745.7,
+                "y": 504.18,
+                "w": 8.97,
+                "h": 6.37
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**17**",
+                "bbox": [
+                  {
+                    "x": 745.7,
+                    "y": 504.18,
+                    "w": 8.97,
+                    "h": 6.37,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "17"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Matters not treated as complaints on SCORES**",
+            "bbox": [
+              {
+                "x": 5.48,
+                "y": 25.38,
+                "w": 612.2,
+                "h": 28.08,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 48,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Matters not treated as complaints on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "list",
+            "md": "* Complaint not pertaining to investment in securities market\n* Anonymous Complaints\n* Incomplete or un-specific complaints\n* Allegations without supporting documents\n* Suggestions or seeking guidance/explanation\n* Not satisfied with trading price of the shares of the companies\n* Non-listing of shares of private offer",
+            "bbox": [
+              {
+                "x": 29.49,
+                "y": 99.95,
+                "w": 690.07,
+                "h": 389.09,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Complaint not pertaining to investment in securities market",
+                "bbox": [
+                  {
+                    "x": 29.49,
+                    "y": 99.95,
+                    "w": 627.06,
+                    "h": 53.63,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 58,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaint not pertaining to investment in securities market"
+              },
+              {
+                "type": "text",
+                "md": "Anonymous Complaints",
+                "bbox": [
+                  {
+                    "x": 63.13,
+                    "y": 155.78,
+                    "w": 288.96,
+                    "h": 53.63,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 19,
+                    "label": "text"
+                  }
+                ],
+                "value": "Anonymous Complaints"
+              },
+              {
+                "type": "text",
+                "md": "Incomplete or un-specific complaints",
+                "bbox": [
+                  {
+                    "x": 81.66,
+                    "y": 211.61,
+                    "w": 412.35,
+                    "h": 53.63,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 35,
+                    "label": "text"
+                  }
+                ],
+                "value": "Incomplete or un-specific complaints"
+              },
+              {
+                "type": "text",
+                "md": "Allegations without supporting documents",
+                "bbox": [
+                  {
+                    "x": 87.51,
+                    "y": 267.68,
+                    "w": 462.02,
+                    "h": 53.63,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Allegations without supporting documents"
+              },
+              {
+                "type": "text",
+                "md": "Suggestions or seeking guidance/explanation",
+                "bbox": [
+                  {
+                    "x": 81.66,
+                    "y": 323.51,
+                    "w": 499.39,
+                    "h": 53.63,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 42,
+                    "label": "text"
+                  }
+                ],
+                "value": "Suggestions or seeking guidance/explanation"
+              },
+              {
+                "type": "text",
+                "md": "Not satisfied with trading price of the shares of the companies",
+                "bbox": [
+                  {
+                    "x": 63.13,
+                    "y": 379.34,
+                    "w": 656.43,
+                    "h": 53.63,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 62,
+                    "label": "text"
+                  }
+                ],
+                "value": "Not satisfied with trading price of the shares of the companies"
+              },
+              {
+                "type": "text",
+                "md": "Non-listing of shares of private offer",
+                "bbox": [
+                  {
+                    "x": 29.49,
+                    "y": 435.41,
+                    "w": 403.66,
+                    "h": 53.63,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 37,
+                    "label": "text"
+                  }
+                ],
+                "value": "Non-listing of shares of private offer"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "18",
+            "bbox": [
+              {
+                "x": 744.48,
+                "y": 503.75,
+                "w": 9.67,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "18",
+                "bbox": [
+                  {
+                    "x": 744.48,
+                    "y": 503.75,
+                    "w": 9.67,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 1,
+                    "label": "footer"
+                  }
+                ],
+                "value": "18"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Matters not treated as complaints on SCORES**",
+            "bbox": [
+              {
+                "x": 22.06,
+                "y": 7.07,
+                "w": 750.39,
+                "h": 54.61,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 48,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Matters not treated as complaints on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "list",
+            "md": "* Disputes arising out of private agreement with companies/intermediaries\n* Matter involving fake/forged documents\n* Complaints on matters not in SEBI purview\n* Complaints about any unregistered/ un-regulated activity\n* Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on <u>https://mi.sebi.gov.in</u>.\n* Complaints against the companies which are unlisted/delisted, placed on the Dissemination Board of Stock Exchange.",
+            "bbox": [
+              {
+                "x": 96.99,
+                "y": 115.56,
+                "w": 610.98,
+                "h": 355.19,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Disputes arising out of private agreement with companies/intermediaries",
+                "bbox": [
+                  {
+                    "x": 97.58,
+                    "y": 115.56,
+                    "w": 509.11,
+                    "h": 16.62,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 70,
+                    "label": "text"
+                  }
+                ],
+                "value": "Disputes arising out of private agreement with companies/intermediaries"
+              },
+              {
+                "type": "text",
+                "md": "Matter involving fake/forged documents",
+                "bbox": [
+                  {
+                    "x": 133.7,
+                    "y": 183.0,
+                    "w": 277.25,
+                    "h": 15.72,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 37,
+                    "label": "text"
+                  }
+                ],
+                "value": "Matter involving fake/forged documents"
+              },
+              {
+                "type": "text",
+                "md": "Complaints on matters not in SEBI purview",
+                "bbox": [
+                  {
+                    "x": 148.2,
+                    "y": 248.4,
+                    "w": 304.73,
+                    "h": 15.7,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 40,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaints on matters not in SEBI purview"
+              },
+              {
+                "type": "text",
+                "md": "Complaints about any unregistered/ un-regulated activity",
+                "bbox": [
+                  {
+                    "x": 148.2,
+                    "y": 314.28,
+                    "w": 401.11,
+                    "h": 16.74,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 55,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaints about any unregistered/ un-regulated activity"
+              },
+              {
+                "type": "text",
+                "md": "Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on <u>https://mi.sebi.gov.in</u>.",
+                "bbox": [
+                  {
+                    "x": 131.82,
+                    "y": 363.96,
+                    "w": 576.15,
+                    "h": 49.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 221,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on <u>https://mi.sebi.gov.in</u>."
+              },
+              {
+                "type": "text",
+                "md": "Complaints against the companies which are unlisted/delisted, placed on the Dissemination Board of Stock Exchange.",
+                "bbox": [
+                  {
+                    "x": 96.99,
+                    "y": 437.94,
+                    "w": 539.96,
+                    "h": 32.81,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 113,
+                    "label": "text"
+                  }
+                ],
+                "value": "Complaints against the companies which are unlisted/delisted, placed on the Dissemination Board of Stock Exchange."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "**19**",
+            "bbox": [
+              {
+                "x": 745.51,
+                "y": 503.75,
+                "w": 9.64,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**19**",
+                "bbox": [
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.64,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "19"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Matters not treated as complaints on SCORES**",
+            "bbox": [
+              {
+                "x": 22.06,
+                "y": 7.07,
+                "w": 750.14,
+                "h": 54.61,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 48,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Matters not treated as complaints on SCORES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "text",
+            "md": "Complaints against a sick company where a moratorium order is passed in winding up / insolvency proceedings / companies under liquidation.",
+            "bbox": [
+              {
+                "x": 126.36,
+                "y": 111.78,
+                "w": 560.77,
+                "h": 34.83,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 137,
+                "label": "text"
+              }
+            ],
+            "value": "Complaints against a sick company where a moratorium order is passed in winding up / insolvency proceedings / companies under liquidation."
+          },
+          {
+            "type": "text",
+            "md": "Complaints against the companies where the name of company is struck off from Registrar of Companies (RoC) or a Vanishing Company as per list published by Ministry of Corporate Affairs (MCA).",
+            "bbox": [
+              {
+                "x": 163.02,
+                "y": 212.22,
+                "w": 570.35,
+                "h": 52.92,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 190,
+                "label": "text"
+              }
+            ],
+            "value": "Complaints against the companies where the name of company is struck off from Registrar of Companies (RoC) or a Vanishing Company as per list published by Ministry of Corporate Affairs (MCA)."
+          },
+          {
+            "type": "text",
+            "md": "Complaints against companies, falling under the purview of other regulatory bodies viz. RBI, IRDAI, PFRDA, CCI, etc., or under the purview of other ministries viz., MCA, etc.",
+            "bbox": [
+              {
+                "x": 165.05,
+                "y": 309.96,
+                "w": 567.06,
+                "h": 50.87,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 173,
+                "label": "text"
+              }
+            ],
+            "value": "Complaints against companies, falling under the purview of other regulatory bodies viz. RBI, IRDAI, PFRDA, CCI, etc., or under the purview of other ministries viz., MCA, etc."
+          },
+          {
+            "type": "text",
+            "md": "Complaints relating to cases pending in a court or subject matter of quasi-judicial proceedings, disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions etc.",
+            "bbox": [
+              {
+                "x": 126.36,
+                "y": 408.18,
+                "w": 607.24,
+                "h": 51.9,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 212,
+                "label": "text"
+              }
+            ],
+            "value": "Complaints relating to cases pending in a court or subject matter of quasi-judicial proceedings, disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions etc."
+          },
+          {
+            "type": "footer",
+            "md": "**20**",
+            "bbox": [
+              {
+                "x": 744.76,
+                "y": 503.75,
+                "w": 10.43,
+                "h": 7.2
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**20**",
+                "bbox": [
+                  {
+                    "x": 744.76,
+                    "y": 503.75,
+                    "w": 10.43,
+                    "h": 7.2,
+                    "confidence": 0.781,
+                    "start_index": 0,
+                    "end_index": 5,
+                    "label": "footer"
+                  }
+                ],
+                "value": "20"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SEBI Investor Awareness Test",
+            "bbox": [
+              {
+                "x": 60.16,
+                "y": 30.15,
+                "w": 438.78,
+                "h": 24.18,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SEBI Investor Awareness Test"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI **भारतीय प्रतिभूति और विनिमय बोर्ड** **Securities and Exchange Board of India** | logo: NISM **National Institute of Securities Markets** A Capacity Building Initiative of SEBI",
+            "bbox": [
+              {
+                "x": 117.78,
+                "y": 93.96,
+                "w": 65.52,
+                "h": 30.24,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 186,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India | logo: NISM National Institute of Securities Markets A Capacity Building Initiative of SEBI"
+          },
+          {
+            "type": "text",
+            "md": "TEST YOUR KNOWLEDGE WITH",
+            "bbox": [
+              {
+                "x": 36.56,
+                "y": 139.94,
+                "w": 199.88,
+                "h": 13.96,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 23,
+                "label": "text"
+              }
+            ],
+            "value": "TEST YOUR KNOWLEDGE WITH"
+          },
+          {
+            "type": "heading",
+            "md": "## **SEBI-Investor Awareness Test**",
+            "bbox": [
+              {
+                "x": 35.1,
+                "y": 167.73,
+                "w": 231.81,
+                "h": 61.19,
+                "confidence": 0.787,
+                "start_index": 0,
+                "end_index": 34,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "SEBI-Investor Awareness Test"
+          },
+          {
+            "type": "text",
+            "md": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead",
+            "bbox": [
+              {
+                "x": 35.83,
+                "y": 240.62,
+                "w": 314.68,
+                "h": 25.6,
+                "confidence": 0.947,
+                "start_index": 0,
+                "end_index": 135,
+                "label": "text"
+              }
+            ],
+            "value": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead"
+          },
+          {
+            "type": "text",
+            "md": "photo: person giving a thumbs up with certificate and free exam badges",
+            "bbox": [
+              {
+                "x": 352.56,
+                "y": 127.98,
+                "w": 386.1,
+                "h": 156.6,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 69,
+                "label": "image"
+              }
+            ],
+            "value": "photo: person giving a thumbs up with certificate and free exam badges"
+          },
+          {
+            "type": "heading",
+            "md": "## **Think you know the basics of securities market?**",
+            "bbox": [
+              {
+                "x": 127.54,
+                "y": 287.04,
+                "w": 475.4,
+                "h": 22.92,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 53,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Think you know the basics of securities market?"
+          },
+          {
+            "type": "heading",
+            "md": "### **Benefits:**",
+            "bbox": [
+              {
+                "x": 35.59,
+                "y": 315.71,
+                "w": 67.37,
+                "h": 16.33,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "Benefits:"
+          },
+          {
+            "type": "text",
+            "md": "icon: mobile phone Test your knowledge of securities Markets and investment.",
+            "bbox": [
+              {
+                "x": 62.89,
+                "y": 338.38,
+                "w": 259.6,
+                "h": 31.45,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 75,
+                "label": "text"
+              }
+            ],
+            "value": "icon: mobile phone Test your knowledge of securities Markets and investment."
+          },
+          {
+            "type": "text",
+            "md": "icon: mobile phone Test yor knowledge about investment process and associated risks",
+            "bbox": [
+              {
+                "x": 64.35,
+                "y": 383.49,
+                "w": 284.21,
+                "h": 30.72,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 82,
+                "label": "text"
+              }
+            ],
+            "value": "icon: mobile phone Test yor knowledge about investment process and associated risks"
+          },
+          {
+            "type": "text",
+            "md": "icon: mobile phone Test your attitude and behaviour towards Investment",
+            "bbox": [
+              {
+                "x": 41.68,
+                "y": 429.81,
+                "w": 321.02,
+                "h": 20.72,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 69,
+                "label": "text"
+              }
+            ],
+            "value": "icon: mobile phone Test your attitude and behaviour towards Investment"
+          },
+          {
+            "type": "text",
+            "md": "icon: phone **+91 8080806476**",
+            "bbox": [
+              {
+                "x": 35.1,
+                "y": 425.52,
+                "w": 137.23,
+                "h": 54.26,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "image"
+              }
+            ],
+            "value": "icon: phone +91 8080806476"
+          },
+          {
+            "type": "text",
+            "md": "icon: email **<certification@nism.ac.in>**",
+            "bbox": [
+              {
+                "x": 202.56,
+                "y": 460.04,
+                "w": 146.98,
+                "h": 26.57,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "text"
+              }
+            ],
+            "value": "icon: email certification@nism.ac.in"
+          },
+          {
+            "type": "heading",
+            "md": "### **FREE ONLINE CERTIFICATION EXAM**",
+            "bbox": [
+              {
+                "x": 404.38,
+                "y": 318.39,
+                "w": 253.16,
+                "h": 14.38,
+                "confidence": 0.822,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "FREE ONLINE CERTIFICATION EXAM"
+          },
+          {
+            "type": "list",
+            "md": "* To test your Knowledge about securities market",
+            "bbox": [
+              {
+                "x": 410.28,
+                "y": 341.31,
+                "w": 290.26,
+                "h": 15.85,
+                "confidence": 0.969,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "To test your Knowledge about securities market",
+                "bbox": [
+                  {
+                    "x": 410.28,
+                    "y": 341.31,
+                    "w": 290.26,
+                    "h": 15.85,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "text"
+                  }
+                ],
+                "value": "To test your Knowledge about securities market"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "icon: ribbon **Free Study Material**",
+            "bbox": [
+              {
+                "x": 424.61,
+                "y": 368.82,
+                "w": 205.63,
+                "h": 48.06,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 35,
+                "label": "image"
+              }
+            ],
+            "value": "icon: ribbon Free Study Material"
+          },
+          {
+            "type": "text",
+            "md": "icon: ribbon **No Exam Fee**",
+            "bbox": [
+              {
+                "x": 404.04,
+                "y": 368.82,
+                "w": 89.8,
+                "h": 58.3,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "image"
+              }
+            ],
+            "value": "icon: ribbon No Exam Fee"
+          },
+          {
+            "type": "text",
+            "md": "code: SCAN FOR REGISTRATION **SCAN FOR REGISTRATION**",
+            "bbox": [
+              {
+                "x": 637.26,
+                "y": 382.75,
+                "w": 70.98,
+                "h": 21.71,
+                "confidence": 0.825,
+                "start_index": 0,
+                "end_index": 52,
+                "label": "text"
+              }
+            ],
+            "value": "code: SCAN FOR REGISTRATION SCAN FOR REGISTRATION"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 577.2,
+                "y": 428.22,
+                "w": 52.26,
+                "h": 44.28,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "code: SCAN TO VISIT SEBI Investor Website **SCAN TO VISIT**\n**SEBI Investor Website** <u>**https://Investor.Sebi.Gov.In**</u>",
+            "bbox": [
+              {
+                "x": 634.92,
+                "y": 436.86,
+                "w": 97.79,
+                "h": 29.16,
+                "confidence": 0.981,
+                "start_index": 0,
+                "end_index": 124,
+                "label": "text"
+              }
+            ],
+            "value": "code: SCAN TO VISIT SEBI Investor Website SCAN TO VISIT\nSEBI Investor Website\n<u>https://Investor.Sebi.Gov.In</u>"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 21",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 713.73,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 21",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 744.76,
+                    "y": 503.75,
+                    "w": 8.84,
+                    "h": 7.02,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 45,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 21"
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "md": "",
+            "bbox": [
+              {
+                "x": 403.26,
+                "y": 442.26,
+                "w": 165.36,
+                "h": 29.16,
+                "confidence": 0.92,
+                "label": "image"
+              }
+            ],
+            "caption": "",
+            "url": ""
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SEBI Saa<sub>र</sub>thi App",
+            "level": 1,
+            "value": "SEBI Saa<sub>र</sub>thi App"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 56.94,
+                "y": 90.72,
+                "w": 60.84,
+                "h": 30.78,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "UNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saa<sub>र</sub>thi App**",
+            "bbox": [
+              {
+                "x": 54.11,
+                "y": 133.84,
+                "w": 342.71,
+                "h": 16.82,
+                "confidence": 0.765,
+                "start_index": 0,
+                "end_index": 69,
+                "label": "text"
+              }
+            ],
+            "value": "UNLOCK THE WEALTH OF KNOWLEDGE WITH Saa<sub>र</sub>thi App"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI Saa<sub>र</sub>thi Investor Education",
+            "bbox": [
+              {
+                "x": 56.16,
+                "y": 90.72,
+                "w": 202.02,
+                "h": 30.78,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 47,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI Saa<sub>र</sub>thi Investor Education"
+          },
+          {
+            "type": "text",
+            "md": "code: SEBI Saa<sub>र</sub>thi app download",
+            "bbox": [
+              {
+                "x": 60.16,
+                "y": 28.92,
+                "w": 247.26,
+                "h": 32.34,
+                "confidence": 0.869,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "code: SEBI Saa<sub>र</sub>thi app download"
+          },
+          {
+            "type": "text",
+            "md": "code: SEBI Saa<sub>र</sub>thi app download",
+            "value": "code: SEBI Saa<sub>र</sub>thi app download"
+          },
+          {
+            "type": "text",
+            "md": "icon: user profile",
+            "bbox": [
+              {
+                "x": 538.2,
+                "y": 89.64,
+                "w": 84.24,
+                "h": 108.54,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "image"
+              }
+            ],
+            "value": "icon: user profile"
+          },
+          {
+            "type": "text",
+            "md": "User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 167.73,
+                "w": 290.89,
+                "h": 30.45,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 96,
+                "label": "text"
+              }
+            ],
+            "value": "User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts."
+          },
+          {
+            "type": "text",
+            "md": "icon: video",
+            "bbox": [
+              {
+                "x": 53.82,
+                "y": 168.48,
+                "w": 26.52,
+                "h": 27.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "image"
+              }
+            ],
+            "value": "icon: video"
+          },
+          {
+            "type": "text",
+            "md": "Resources and Educational Videos designed to increase investor awareness.",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 206.25,
+                "w": 243.37,
+                "h": 28.28,
+                "confidence": 0.893,
+                "start_index": 0,
+                "end_index": 72,
+                "label": "text"
+              }
+            ],
+            "value": "Resources and Educational Videos designed to increase investor awareness."
+          },
+          {
+            "type": "text",
+            "md": "icon: speaker",
+            "bbox": [
+              {
+                "x": 54.6,
+                "y": 206.28,
+                "w": 25.74,
+                "h": 26.46,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "image"
+              }
+            ],
+            "value": "icon: speaker"
+          },
+          {
+            "type": "text",
+            "md": "Unbiased, Objective and Trusted Source of Investment Awareness",
+            "bbox": [
+              {
+                "x": 56.94,
+                "y": 244.62,
+                "w": 316.73,
+                "h": 27.45,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 61,
+                "label": "text"
+              }
+            ],
+            "value": "Unbiased, Objective and Trusted Source of Investment Awareness"
+          },
+          {
+            "type": "text",
+            "md": "icon: magnifying glass",
+            "bbox": [
+              {
+                "x": 371.28,
+                "y": 260.82,
+                "w": 120.12,
+                "h": 213.3,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 21,
+                "label": "image"
+              }
+            ],
+            "value": "icon: magnifying glass"
+          },
+          {
+            "type": "text",
+            "md": "Reliable and essential insights into the securities market.",
+            "bbox": [
+              {
+                "x": 58.5,
+                "y": 283.04,
+                "w": 282.36,
+                "h": 27.79,
+                "confidence": 0.893,
+                "start_index": 0,
+                "end_index": 58,
+                "label": "text"
+              }
+            ],
+            "value": "Reliable and essential insights into the securities market."
+          },
+          {
+            "type": "text",
+            "md": "icon: clock",
+            "bbox": [
+              {
+                "x": 54.6,
+                "y": 320.22,
+                "w": 26.52,
+                "h": 27.54,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "image"
+              }
+            ],
+            "value": "icon: clock"
+          },
+          {
+            "type": "text",
+            "md": "Vital for young investors, who are at the beginning of their financial journey",
+            "bbox": [
+              {
+                "x": 87.99,
+                "y": 320.1,
+                "w": 208.89,
+                "h": 30.36,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 77,
+                "label": "text"
+              }
+            ],
+            "value": "Vital for young investors, who are at the beginning of their financial journey"
+          },
+          {
+            "type": "text",
+            "md": "icon: calculator",
+            "bbox": [
+              {
+                "x": 54.6,
+                "y": 359.1,
+                "w": 26.52,
+                "h": 25.92,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "image"
+              }
+            ],
+            "value": "icon: calculator"
+          },
+          {
+            "type": "text",
+            "md": "Access a range of Financial Tools and Calculators,",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 368.28,
+                "w": 256.62,
+                "h": 13.5,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "Access a range of Financial Tools and Calculators,"
+          },
+          {
+            "type": "text",
+            "md": "icon: health checkup",
+            "bbox": [
+              {
+                "x": 55.38,
+                "y": 395.28,
+                "w": 25.74,
+                "h": 24.3,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "image"
+              }
+            ],
+            "value": "icon: health checkup"
+          },
+          {
+            "type": "text",
+            "md": "Do your Financial Health Check-up,",
+            "bbox": [
+              {
+                "x": 88.24,
+                "y": 401.04,
+                "w": 183.2,
+                "h": 14.22,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "text"
+              }
+            ],
+            "value": "Do your Financial Health Check-up,"
+          },
+          {
+            "type": "text",
+            "md": "*Empower yourself in the world of investing*",
+            "bbox": [
+              {
+                "x": 52.89,
+                "y": 429.81,
+                "w": 241.8,
+                "h": 29.01,
+                "confidence": 0.865,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "text"
+              }
+            ],
+            "value": "Empower yourself in the world of investing"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI Saa<sub>र</sub>thi app screens showing Money Matters, SIP Calculator, and Investment Guide",
+            "bbox": [
+              {
+                "x": 372.06,
+                "y": 221.4,
+                "w": 362.7,
+                "h": 253.8,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 106,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI Saa<sub>र</sub>thi app screens showing Money Matters, SIP Calculator, and Investment Guide"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 22",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.21,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 22",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 744.76,
+                    "y": 503.75,
+                    "w": 10.32,
+                    "h": 7.02,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 45,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 22"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **New SEBI Investor Website**",
+            "bbox": [
+              {
+                "x": 56.94,
+                "y": 27.0,
+                "w": 392.02,
+                "h": 27.65,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "New SEBI Investor Website"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 41.34,
+                "y": 99.9,
+                "w": 92.04,
+                "h": 41.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "<u>**https://investor.sebi.gov.in**</u>",
+            "bbox": [
+              {
+                "x": 459.47,
+                "y": 111.9,
+                "w": 282.02,
+                "h": 25.35,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "text"
+              }
+            ],
+            "value": "<u>https://investor.sebi.gov.in</u>"
+          },
+          {
+            "type": "text",
+            "md": "UNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE",
+            "bbox": [
+              {
+                "x": 367.58,
+                "y": 156.27,
+                "w": 350.76,
+                "h": 43.63,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 66,
+                "label": "text"
+              }
+            ],
+            "value": "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE"
+          },
+          {
+            "type": "text",
+            "md": "*Empower yourself in the world of investing*",
+            "bbox": [
+              {
+                "x": 401.46,
+                "y": 204.54,
+                "w": 284.21,
+                "h": 30.36,
+                "confidence": 0.769,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "text"
+              }
+            ],
+            "value": "Empower yourself in the world of investing"
+          },
+          {
+            "type": "text",
+            "md": "icon: hand holding a coin with dollar sign",
+            "bbox": [
+              {
+                "x": 40.56,
+                "y": 100.44,
+                "w": 311.22,
+                "h": 41.04,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "image"
+              }
+            ],
+            "value": "icon: hand holding a coin with dollar sign"
+          },
+          {
+            "type": "text",
+            "md": "Dive into Money Matters to grasp Personal Finance concepts.",
+            "bbox": [
+              {
+                "x": 100.91,
+                "y": 165.05,
+                "w": 224.25,
+                "h": 37.45,
+                "confidence": 0.893,
+                "start_index": 0,
+                "end_index": 58,
+                "label": "text"
+              }
+            ],
+            "value": "Dive into Money Matters to grasp Personal Finance concepts."
+          },
+          {
+            "type": "text",
+            "md": "icon: books",
+            "bbox": [
+              {
+                "x": 42.12,
+                "y": 159.84,
+                "w": 49.14,
+                "h": 38.34,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "image"
+              }
+            ],
+            "value": "icon: books"
+          },
+          {
+            "type": "text",
+            "md": "Educational Resources, related to investments , including securities market",
+            "bbox": [
+              {
+                "x": 100.67,
+                "y": 231.36,
+                "w": 225.47,
+                "h": 55.83,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 74,
+                "label": "text"
+              }
+            ],
+            "value": "Educational Resources, related to investments , including securities market"
+          },
+          {
+            "type": "text",
+            "md": "icon: calculator",
+            "bbox": [
+              {
+                "x": 328.38,
+                "y": 241.92,
+                "w": 294.06,
+                "h": 243.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "image"
+              }
+            ],
+            "value": "icon: calculator"
+          },
+          {
+            "type": "text",
+            "md": "Access a range of Financial Tools and Calculators.",
+            "bbox": [
+              {
+                "x": 99.69,
+                "y": 316.69,
+                "w": 252.77,
+                "h": 37.06,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "Access a range of Financial Tools and Calculators."
+          },
+          {
+            "type": "text",
+            "md": "icon: heart with dollar sign",
+            "bbox": [
+              {
+                "x": 42.12,
+                "y": 159.84,
+                "w": 50.7,
+                "h": 275.4,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "image"
+              }
+            ],
+            "value": "icon: heart with dollar sign"
+          },
+          {
+            "type": "text",
+            "md": "Evaluate your Financial Health with the easy check.",
+            "bbox": [
+              {
+                "x": 100.91,
+                "y": 383.24,
+                "w": 236.19,
+                "h": 37.42,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "text"
+              }
+            ],
+            "value": "Evaluate your Financial Health with the easy check."
+          },
+          {
+            "type": "text",
+            "md": "icon: downward arrow",
+            "bbox": [
+              {
+                "x": 329.16,
+                "y": 385.56,
+                "w": 131.82,
+                "h": 95.04,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "image"
+              }
+            ],
+            "value": "icon: downward arrow"
+          },
+          {
+            "type": "text",
+            "md": "**Join on a journey of informed decision-making and confident participation in the securities market.**",
+            "bbox": [
+              {
+                "x": 49.14,
+                "y": 441.26,
+                "w": 266.27,
+                "h": 27.46,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 102,
+                "label": "text"
+              }
+            ],
+            "value": "Join on a journey of informed decision-making and confident participation in the securities market."
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI investor website on a computer monitor",
+            "bbox": [
+              {
+                "x": 43.68,
+                "y": 358.56,
+                "w": 49.14,
+                "h": 76.14,
+                "confidence": 0.3,
+                "start_index": 0,
+                "end_index": 54,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI investor website on a computer monitor"
+          },
+          {
+            "type": "text",
+            "md": "**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**",
+            "bbox": [
+              {
+                "x": 646.42,
+                "y": 280.26,
+                "w": 70.4,
+                "h": 27.54,
+                "confidence": 0.947,
+                "start_index": 0,
+                "end_index": 55,
+                "label": "text"
+              }
+            ],
+            "value": "TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE"
+          },
+          {
+            "type": "text",
+            "md": "code: SEBI investor website QR code",
+            "value": "code: SEBI investor website QR code"
+          },
+          {
+            "type": "text",
+            "md": "photo: laptop, tablet and smartphone showing the website on different devices",
+            "bbox": [
+              {
+                "x": 641.16,
+                "y": 310.5,
+                "w": 83.46,
+                "h": 71.28,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 76,
+                "label": "image"
+              }
+            ],
+            "value": "photo: laptop, tablet and smartphone showing the website on different devices"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **23**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.36,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **23**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 744.76,
+                    "y": 503.75,
+                    "w": 10.47,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 23"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 24,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 680.16,
+                "y": 10.8,
+                "w": 88.92,
+                "h": 49.14,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **Thank You**",
+            "bbox": [
+              {
+                "x": 247.26,
+                "y": 218.16,
+                "w": 240.61,
+                "h": 46.56,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "Thank You"
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 0.307,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 0.881,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 0.753,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 0.784,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 0.775,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 0.854,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 0.657,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 0.479,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 0.87,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 0.631,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 0.347,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 0.917,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 0.989,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 0.374,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 0.955,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 0.821,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 17,
+        "confidence": 0.962,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 18,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 19,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 20,
+        "confidence": 0.787,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 21,
+        "confidence": 0.667,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 22,
+        "confidence": 0.741,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 23,
+        "confidence": 0.78,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 24,
+        "confidence": 0.336,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-12-07T20:42:29.698691Z",
+      "throttled_at": null,
+      "running_at": "2026-12-07T20:42:29.959763Z",
+      "completed_at": "2026-12-07T20:42:33.675812Z",
+      "failed_at": null,
+      "cancelled_at": null
+    }
+  },
+  "raw_parameters": null,
+  "debug": null
+}

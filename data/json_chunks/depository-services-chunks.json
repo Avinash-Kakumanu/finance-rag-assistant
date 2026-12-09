@@ -1,0 +1,5399 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "depository-services",
+    "source_pdf": "depository-services.pdf",
+    "source_job_id": "pjb-0x8ixg8c8jf0vm6zp1iclhbu3840",
+    "source_page_count": 40,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 120,
+  "chunks": [
+    {
+      "chunk_id": "depository-services:00001",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "photo: SEBI headquarters building with Indian flag flying in front",
+      "token_count_estimate": 17,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00002",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "**(Available to Demat account holder)**",
+      "token_count_estimate": 11,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [
+        "Depository Services"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Depository Services",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.906
+    },
+    {
+      "chunk_id": "depository-services:00003",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Information contained in this presentation is as on January 15, 2024.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to **** .",
+      "token_count_estimate": 140,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00004",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00005",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Dematerialisation of Securities\n- Transposition of Securities\n- Rematerialisation of Securities\n- Transmission of Securities",
+      "token_count_estimate": 32,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00006",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00007",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n➤ Conversion of **physical securities** into **electronic form**.\n\n➤ Some examples of securities that can be Dematerialised :",
+      "token_count_estimate": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What is Dematerialisation?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Dematerialisation?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00008",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Equity Shares     | Preference Shares     | Debentures           | Bonds |\n| ----------------- | --------------------- | -------------------- | ----- |\n| Mutual Fund Units | Government Securities | Sovereign Gold Bonds |       |",
+      "token_count_estimate": 92,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What is Dematerialisation?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Dematerialisation?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, text, paragraph_title] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "Equity Shares",
+          "Preference Shares",
+          "Debentures",
+          "Bonds"
+        ],
+        [
+          "Mutual Fund Units",
+          "Government Securities",
+          "Sovereign Gold Bonds",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00009",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n➤ Investor should have a Demat account with any Depository Participant (DP)\n\n➤ Securities should be available for Dematerialisation (active ISIN):",
+      "token_count_estimate": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Dematerialisation : Prerequisites"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Prerequisites",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00010",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Company Details whose securities are available for Demat is available on websites of Depositories\n  - **CDSL** : https://www.cdslindia.com/Investors/InvestorCorner.aspx\n  - **NSDL** : https://nsdl.co.in/master_search.php\n- Details of Registrar and Transfer Agent (RTA) of company available on **“Investor Relations”** section of the Company website",
+      "token_count_estimate": 88,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Dematerialisation : Prerequisites"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Prerequisites",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00011",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nHome : Company Search : Detailed Search",
+      "token_count_estimate": 13,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Dematerialisation : Check Company Status (Sample)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Check Company Status (Sample)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00012",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "**ISIN** [____________________]\n\n**Company Name** (You may enter a part of a string) [____________________]\n\n[Search]\n\nChecking company status on NSDL website\n\nChecking company status on CDSL website\n\nISIN Search",
+      "token_count_estimate": 53,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Dematerialisation : Check Company Status (Sample)",
+        "Master Search"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Check Company Status (Sample)",
+          "original_level": 1
+        },
+        {
+          "heading": "Master Search",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "depository-services:00013",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- ISIN Name\n- ISIN Code",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Dematerialisation : Check Company Status (Sample)",
+        "Master Search"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Check Company Status (Sample)",
+          "original_level": 1
+        },
+        {
+          "heading": "Master Search",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 10,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00014",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Search on Criteria: [Enter ISIN Name]\n\nStatus: [Active]\n\nSecurity Type: [Equity]\n\n[Submit]",
+      "token_count_estimate": 23,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Dematerialisation : Check Company Status (Sample)",
+        "Master Search"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Check Company Status (Sample)",
+          "original_level": 1
+        },
+        {
+          "heading": "Master Search",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "depository-services:00015",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Dematerialisation : Process"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Process",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00016",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"Obtain Demat Request Form (DRF) from DP\"] --> B[\"Fill DRF properly and sign\"]\n    B --> C[\"Submit DRF and physical certificates to DP\"]\n```",
+      "token_count_estimate": 52,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Dematerialisation : Process",
+        "➤ Broad Process :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Process",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Broad Process :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "depository-services:00017",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- DRF should be signed by all holders (in case of multiple holders)\n- Pattern of holdings in the certificates should match with Demat account",
+      "token_count_estimate": 36,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Dematerialisation : Process",
+        "➤ Care to be taken :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Process",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Care to be taken :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00018",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Each **ISIN** (meaning of ISIN in later slide)\n- Free and locked in securities\n- Securities locked-in for different reasons and different lock-in release dates",
+      "token_count_estimate": 41,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Dematerialisation : Process",
+        "➤ Care to be taken :",
+        "➤ Separate DRF should be submitted for -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Process",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Care to be taken :",
+          "original_level": 2
+        },
+        {
+          "heading": "➤ Separate DRF should be submitted for -",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00019",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Dematerialisation : Process",
+        "➤ Care to be taken :",
+        "➤ Separate DRF should be submitted for -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Process",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Care to be taken :",
+          "original_level": 2
+        },
+        {
+          "heading": "➤ Separate DRF should be submitted for -",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00020",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Unique Identification Number for Each Security\n- Contains 12 Characters\n- Allotted by NSDL in India for all securities except Government securities\n- Same ISIN used by both depositories",
+      "token_count_estimate": 47,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Dematerialisation : Meaning of ISIN",
+        "International Securities Identification Number (ISIN)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Meaning of ISIN",
+          "original_level": 1
+        },
+        {
+          "heading": "International Securities Identification Number (ISIN)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00021",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ Example of ISIN - **IN** **E** **005A** **08** **02** **0**\n\nCheck Digit",
+      "token_count_estimate": 37,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Dematerialisation : Meaning of ISIN",
+        "International Securities Identification Number (ISIN)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Meaning of ISIN",
+          "original_level": 1
+        },
+        {
+          "heading": "International Securities Identification Number (ISIN)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.659
+    },
+    {
+      "chunk_id": "depository-services:00022",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **IN** → ‘IN’ stands for India\n- **E** → ‘E’ stands for Company.\n  - ‘F’ stands for Mutual Funds\n- **005A** → ‘005A’ for Company Identity\n- **08** → ‘08’ for Security Code\n- **02** → Serial No./ Type of Instrument.\n- **0** → Check Digit",
+      "token_count_estimate": 85,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Dematerialisation : Meaning of ISIN",
+        "International Securities Identification Number (ISIN)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Meaning of ISIN",
+          "original_level": 1
+        },
+        {
+          "heading": "International Securities Identification Number (ISIN)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00023",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n**DEBENTURE CUM SHARE CERTIFICATE (SERIES - H) CONVERTIBLE PART (PART - A)**\n\nUpto the close of business on August 25, 1993, this document shall operate as a Debenture Certificate in respect of the Convertible Part A of Rs. 55/- per Debenture comprised in the issue of 3,64,60,000 - 12.5% Secured Redeemable Partly Convertible Debentures of Rs. 150/- each aggregating Rs. 46.90 crores made inter alia, in terms of the Letter of Offer dated November 30, 1991 and in terms of the Debenture Trust Deed dated 20th February, 1993 (\"the Trust Deed\") made between the Company and The Industrial Credit and Investment Corporation of India Limited, (\"the Trustees\") consisting of Two Parts namely Convertible Part A of Rs. 55/- per Debenture and a Non Convertible Part B of Rs. 95/- per Debenture and shall, with effect from August 26, 1993 operate as a Share Certificate in respect of the Equity Shares consequent upon conversion of the Convertible Part A of Rs. 55/- per Debenture into One Equity Share of Rs. 10/- each at a premium of Rs. 45/- per Share.",
+      "token_count_estimate": 265,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Dematerialisation : Sample Physical Security"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Physical Security",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00024",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| (Authorised Signatory) | Amount Paid-up per Debenture (PART - A)           | (Authorised Signatory) | Amount Paid-up per Debenture on Second call on | Rs. 15.00 |\n| ---------------------- | ------------------------------------------------- | ---------------------- | ---------------------------------------------- | --------- |\n|                        | Amount Paid-up per Debenture on First call on Rs. |                        |                                                |           |",
+      "token_count_estimate": 212,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Dematerialisation : Sample Physical Security",
+        "DEBENTURE CERTIFICATE (upto 25th August, 1993)",
+        "CONVERTIBLE PART A OF RS. 55/- OF 12.5% SECURED REDEEMABLE PARTLY CONVERTIBLE DEBENTURES EACH OF RS. 150/-"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Physical Security",
+          "original_level": 1
+        },
+        {
+          "heading": "DEBENTURE CERTIFICATE (upto 25th August, 1993)",
+          "original_level": 2
+        },
+        {
+          "heading": "CONVERTIBLE PART A OF RS. 55/- OF 12.5% SECURED REDEEMABLE PARTLY CONVERTIBLE DEBENTURES EACH OF RS. 150/-",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 6,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Amount Paid-up per Debenture (PART - A)' expects numeric, got 'Amount Paid-up per Debenture on First call on Rs.' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, paragraph_title] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "(Authorised Signatory)",
+          "Amount Paid-up per Debenture (PART - A)",
+          "(Authorised Signatory)",
+          "Amount Paid-up per Debenture on Second call on",
+          "Rs. 15.00"
+        ],
+        [
+          "",
+          "Amount Paid-up per Debenture on First call on Rs.",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "depository-services:00025",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "**SHARE CERTIFICATE (with effect from 26th August 1993)**\n\n**EQUITY SHARE EACH OF Rs. 10.00**\n\n**AMOUNT PAID UP PER SHARE Rs. 5.00**\n\n**FOLIO NO.:** 28043244 **CERT NO:** 12530601\n\n**AMOUNT PAID UP PER EQUITY SHARE ON FIRST CALL ON 8-12-1993 Rs. 5.00**\n\n**(FULLY PAID-UP)**\n\n**Name(s) of Holder(s)**\n\n**No. of Debenture(s) held (Upto 25th August, 1993)** ONE ONLY (\\*\\*\\*\\*\\*\\***1)**\n\n**Distinctive No.(s) of Debenture(s)** ~~093247413~~ TO 093247413\n\n**No. of Equity Share(s) held (From 26th August, 1993)** ONE ONLY (\\*\\*\\*\\*\\*\\***1)**\n\n**Distinctive No.(s) of Equity Share(s)** ~~256344273~~ TO 256344273\n\n**This Certificate is issued in lieu of Letter of Allotment No. 1850564** which ceases to be valid/effective upon issue of this Debenture Certificate.\n\nStamp of Company\n\nStamp of DP with DP ID and Client ID details\n\nStamp of Company\n\nStamp of DP with DP ID and Client ID details",
+      "token_count_estimate": 288,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Dematerialisation : Sample Physical Security",
+        "DEBENTURE CERTIFICATE (upto 25th August, 1993)",
+        "CONVERTIBLE PART A OF RS. 55/- OF 12.5% SECURED REDEEMABLE PARTLY CONVERTIBLE DEBENTURES EACH OF RS. 150/-"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Physical Security",
+          "original_level": 1
+        },
+        {
+          "heading": "DEBENTURE CERTIFICATE (upto 25th August, 1993)",
+          "original_level": 2
+        },
+        {
+          "heading": "CONVERTIBLE PART A OF RS. 55/- OF 12.5% SECURED REDEEMABLE PARTLY CONVERTIBLE DEBENTURES EACH OF RS. 150/-",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 21,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 22,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.644
+    },
+    {
+      "chunk_id": "depository-services:00026",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00027",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*Please fill all the details in Block Letters in English (FILL UP ISIN WISE. SEPARATE DRF FOR FREE SECURITIES AND LOCKED-IN SECURITIES)*",
+      "token_count_estimate": 34,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00028",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Account No.:** [___]\n- **Date:** [___]\n- **DRN (to be filled by DP):** [___]\n- **Application Slip/Ref. No. /DRF No.:** [___]",
+      "token_count_estimate": 59,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00029",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*I/We request you to dematerialise the enclosed certificates registered in my/our name into my / our demat account.*",
+      "token_count_estimate": 29,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00030",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Details of Securities:**\n  - Free Securities\n  - Locked-in-Securities\n- **Name of the Company:** [___]\n- **ISIN:** [___]\n- **Type of Security:**\n  - Equity\n  - Debentures\n  - Bonds\n  - Units\n  - Other (Specify)",
+      "token_count_estimate": 63,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00031",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Folio No. | Certificate No. | Certificate No. | Distinctive No. | Distinctive No. | Quantity             |\n| --------- | --------------- | --------------- | --------------- | --------------- | -------------------- |\n| \\[\\_\\_\\_] | From            | To              | From            | To              | \\[\\_\\_\\_]            |\n| \\[\\_\\_\\_] | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]            |\n| \\[\\_\\_\\_] | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]            |\n| \\[\\_\\_\\_] | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]            |\n| \\[\\_\\_\\_] | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | \\[\\_\\_\\_]       | **Total**: \\[\\_\\_\\_] |",
+      "token_count_estimate": 398,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 3 'Quantity' expects numeric, got 'From' in row 1"
+        }
+      ],
+      "table_rows": [
+        [
+          "Folio No.",
+          "Certificate No.",
+          "Certificate No.",
+          "Distinctive No.",
+          "Distinctive No.",
+          "Quantity"
+        ],
+        [
+          "[___]",
+          "From",
+          "To",
+          "From",
+          "To",
+          "[___]"
+        ],
+        [
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]"
+        ],
+        [
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]"
+        ],
+        [
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]"
+        ],
+        [
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "[___]",
+          "Total: [___]"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00032",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Put Folio Number\n\nRefer Physical Certificate for Certificate Nos and Distinctive Nos.\n\nPut Numjber of Securities and Total",
+      "token_count_estimate": 31,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)",
+        "DEMATERIALISATION REQUEST FORM (CDSL)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        },
+        {
+          "heading": "DEMATERIALISATION REQUEST FORM (CDSL)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.844
+    },
+    {
+      "chunk_id": "depository-services:00033",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00034",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Number of Certificates (In words) |              |   | Face Value of Securities Rs. |\n| --------------------------------- | ------------ | - | ---------------------------- |\n| Quantity to be Dematerialised     | (In Figures) |   |                              |\n|                                   | (In words)   |   |                              |",
+      "token_count_estimate": 119,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Number of Certificates (In words)' expects numeric, got 'Quantity to be Dematerialised' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Number of Certificates (In words)",
+          "",
+          "",
+          "Face Value of Securities Rs."
+        ],
+        [
+          "Quantity to be Dematerialised",
+          "(In Figures)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(In words)",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00035",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "(If the space above is found to be insufficient, an annexure containing the certificate details duly signed in the same format may be attached.)\n\nIn case of Locked-in Securities fill up a separate DRF for Locked - in Securities having different release dates.",
+      "token_count_estimate": 65,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00036",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Lock-in Reason       |   |\n| -------------------- | - |\n| Lock-in Release Date |   |",
+      "token_count_estimate": 39,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 5,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Lock-in Reason",
+          ""
+        ],
+        [
+          "Lock-in Release Date",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00037",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "The Original Certificates / documents are hereby surrendered by me / us for dematerialisation and the same are free from any lien or charge or encumbrance and represent the bona fide securities of the Issuer Company to the best of my / our knowledge and belief.",
+      "token_count_estimate": 66,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00038",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Names                         | First / Sole Holder | Second Holder | Third Holder |\n| ----------------------------- | ------------------- | ------------- | ------------ |\n| Signature with DP             |                     |               |              |\n| Signature with RTA/Issuer/Co. |                     |               |              |",
+      "token_count_estimate": 113,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Names",
+          "First / Sole Holder",
+          "Second Holder",
+          "Third Holder"
+        ],
+        [
+          "Signature with DP",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Signature with RTA/Issuer/Co.",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00039",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*Signatures provided in boxes for “Signature with DP” and “Signature with RTA / Issuer / Company” **should exactly match** with signatures provided to DP and RTA / Issuer / Company earlier.*",
+      "token_count_estimate": 48,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Equity shares)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Equity shares)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00040",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00041",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Unique ID of DP in the system of the depository\n\nDP ID: [redacted] Client ID: [redacted] → Unique ID of investor in the system of the depository\n\nTo,\n\nName & Address of investor\n\nCONSOLIDATED A/C STMT(CAS) FACILITY BY\n\nCDSL WEF FEB15-SINGLE STMT OF INVESTMENT\n\nIN MUTUAL FUND & SECURITIES ACROSS DP\n\n**Account Status :** Active\n**Frozen Status :** Not Frozen\n**BSDA Flag :** No\n**Nomination Status :** Not Registered\n**Mobile No :** [redacted]\n**SMS Alert Flag :** Yes\n\n**BO Status :** INDIVIDUAL\n**BO Sub Status :** Individual- Resident Negative Nomination\n**RGESS Flag :** No\n**Email Id :** [redacted] → Regd Email ID of investor **Regd Mobile No. of investor**\n\nSTATEMENT OF ACCOUNT FOR THE PERIOD FROM: [redacted] TO: [redacted]\n\nISIN : [redacted] Security Type : EQ\n[redacted] LIMITED-EQUITY SHARES",
+      "token_count_estimate": 205,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares",
+        "TRANSACTION STATEMENT"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares",
+          "original_level": 1
+        },
+        {
+          "heading": "TRANSACTION STATEMENT",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.475
+    },
+    {
+      "chunk_id": "depository-services:00042",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Date       | Transaction Particulars                     | Settlement ID | Counter Settlement ID | Credit   | Debit | Current Balance |\n| ---------- | ------------------------------------------- | ------------- | --------------------- | -------- | ----- | --------------- |\n| 27-08-2010 | Opening Balance                             |               |                       |          |       | 0.000           |\n| 26-03-2012 | Demat 06042951 Close - Cr Confirmed Balance |               |                       | 9500.000 |       | 9500.000        |\n| 02-05-2012 | Demat 06066367 Close - Cr Confirmed Balance |               |                       | 4600.000 |       | 14100.000       |\n| 02-05-2012 | Demat 06066364 Close - Cr Confirmed Balance |               |                       | 7700.000 |       | 21800.000       |",
+      "token_count_estimate": 239,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares",
+        "TRANSACTION STATEMENT"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Transaction Statement showing Credit of Dematerialised Shares",
+          "original_level": 1
+        },
+        {
+          "heading": "TRANSACTION STATEMENT",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 14,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Date",
+          "Transaction Particulars",
+          "Settlement ID",
+          "Counter Settlement ID",
+          "Credit",
+          "Debit",
+          "Current Balance"
+        ],
+        [
+          "27-08-2010",
+          "Opening Balance",
+          "",
+          "",
+          "",
+          "",
+          "0.000"
+        ],
+        [
+          "26-03-2012",
+          "Demat 06042951 Close - Cr Confirmed Balance",
+          "",
+          "",
+          "9500.000",
+          "",
+          "9500.000"
+        ],
+        [
+          "02-05-2012",
+          "Demat 06066367 Close - Cr Confirmed Balance",
+          "",
+          "",
+          "4600.000",
+          "",
+          "14100.000"
+        ],
+        [
+          "02-05-2012",
+          "Demat 06066364 Close - Cr Confirmed Balance",
+          "",
+          "",
+          "7700.000",
+          "",
+          "21800.000"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00043",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n➤ Following Mutual Funds have the option to convert/ subscribe to Demat Form:",
+      "token_count_estimate": 23,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Dematerialisation : Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00044",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- All existing mutual fund units issued by all the mutual fund companies.\n- All New Fund Offers (NFOs).\n- All existing mutual fund investments through SIP mode",
+      "token_count_estimate": 40,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Dematerialisation : Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00045",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ ISIN of your mutual fund units –",
+      "token_count_estimate": 9,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Dematerialisation : Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "depository-services:00046",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Can be seen in the Statement of Account / Consolidated Account Statement (CAS)\n- Can be searched at website of CDSL/NSDL.",
+      "token_count_estimate": 31,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Dematerialisation : Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00047",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ Investor needs to submit a ‘**Conversion Request Form**’ along with **Self** **Attested Statement of Account** received from Mutual Fund to the Depository Participant (DP).",
+      "token_count_estimate": 44,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Dematerialisation : Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00048",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nMF-DRF FORM - For conversion of existing Mutual Fund Units represented by Statement of Account into electronic (Destatementized Form)\n\n(To be filled up by the DP)\n\n(To be filled by the BO. Please fill all the details in **BLOCK LETTERS** in English. Fill up a separate DRF for different combination of Names and for different RTAs).\nI/We request you to convert (Destatementize) the enclosed Mutual Fund Statement of Account [SoA] registered in my/our name into my/our demat account:",
+      "token_count_estimate": 124,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00049",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| DP ID                 |   | CLIENT ID |   |\n| --------------------- | - | --------- | - |\n| Name of First Holder  |   |           |   |\n| Name of Second Holder |   |           |   |\n| Name of Third Holder  |   |           |   |",
+      "token_count_estimate": 73,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 5,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "DP ID",
+          "",
+          "CLIENT ID",
+          ""
+        ],
+        [
+          "Name of First Holder",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Name of Second Holder",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Name of Third Holder",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00050",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Total Number of pages contained in the Statement of Account: ______",
+      "token_count_estimate": 18,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00051",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Folio No. | ISIN | Mutual Fund Name & Units Description | Quantity<br/>In Figures (or) All | Quantity<br/>In Words (or) All | Lock-in Details<br/>Reason | Lock-in Details<br/>Expiry Date | Destatementization Request No./ RRN (To be filled in by DP) |\n| --------- | ---- | ------------------------------------ | -------------------------------- | ------------------------------ | -------------------------- | ------------------------------- | ----------------------------------------------------------- |",
+      "token_count_estimate": 310,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 3 'Quantity' expects numeric, got 'Expiry Date' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Folio No.",
+          "ISIN",
+          "Mutual Fund Name & Units Description",
+          "Quantity<br/>In Figures (or) All",
+          "Quantity<br/>In Words (or) All",
+          "Lock-in Details<br/>Reason",
+          "Lock-in Details<br/>Expiry Date",
+          "Destatementization Request No./ RRN (To be filled in by DP)"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00052",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "• Attach an annexure (duly signed by account holder(s)) in the above format if the space is not sufficient.\n• If all holdings in the Statement of Account are to be destatementized, then \"ALL\" should be mentioned in the Quantity column.",
+      "token_count_estimate": 59,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00053",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00054",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief. | Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief. | Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief. | Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief. |\n| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n|                                                                                                                                                                                                                                                                                                                                                                                                                                                     | FIRST/ SOLE HOLDER                                                                                                                                                                                                                                                                                                                                                                                                                                  | SECOND HOLDER                                                                                                                                                                                                                                                                                                                                                                                                                                       | THIRD HOLDER                                                                                                                                                                                                                                                                                                                                                                                                                                        |\n| NAME                                                                                                                                                                                                                                                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |\n| SIGNATURE WITH DP                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |\n| SIGNATURE WITH RTA                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |",
+      "token_count_estimate": 2631,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        "table_or_row_group_exceeds_max_tokens"
+      ],
+      "table_rows": [
+        [
+          "Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief.",
+          "Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief.",
+          "Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief.",
+          "Declaration by BO(s): I/We hereby declare that the abovementioned MF units are registered in my/our name(s) and are not already destatementized and no certificates issued against these MF units. I/We also hereby declare that the units requested by me/us for conversion into destatementized form are free from any lien or charge or encumbe rance and represent the bonafide units of the Issuer to the best of my/our knowledge and belief."
+        ],
+        [
+          "",
+          "FIRST/ SOLE HOLDER",
+          "SECOND HOLDER",
+          "THIRD HOLDER"
+        ],
+        [
+          "NAME",
+          "",
+          "",
+          ""
+        ],
+        [
+          "SIGNATURE WITH DP",
+          "",
+          "",
+          ""
+        ],
+        [
+          "SIGNATURE WITH RTA",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00055",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*Signatures provided in boxes for “Signature with DP” and “Signature with RTA” **should exactly match** with signatures provided to DP and RTA earlier.*\n\nlogo: SEBI",
+      "token_count_estimate": 41,
+      "page_start": 16,
+      "page_end": 17,
+      "section_path": [
+        "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Sample Demat Request Form (Mutual Fund Units)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00056",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Incorrect Holder(s) name\n- Certificate details mismatch\n- Demat request initiated under wrong ISIN\n- Transmission Form / Death Certificate not submitted\n- DRF not signed / stamped by DP\n- Signature mismatch\n- Verification of Share Certificate(s) not received from RTA within prescribed timelines\n- Mismatch between actual quantity of shares and quantity of shares mentioned in DRF\n- Shares under “stop transfer” / court injunction\n- Certificates submittedAllotment / Call Payment receipt not attached\n- are “reported as stole”\n- Duplicate certificates already issued\n- Old defunct certificates surrendered for Demat\n- Forfeited securities surrendered for Demat\n- Forged endorsement on certificate",
+      "token_count_estimate": 175,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Dematerialisation : Rejection of Demat Request Form (DRF)",
+        "Some common reasons for rejection of DRF :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : Rejection of Demat Request Form (DRF)",
+          "original_level": 1
+        },
+        {
+          "heading": "Some common reasons for rejection of DRF :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00057",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Dematerialisation : What to do if Demat Request is rejected ?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : What to do if Demat Request is rejected ?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00058",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"DP informs investor about rejection of Demat request.\"] --> B[\"Investor can see transaction status in statement of transactions.\"]\n    B --> C[\"Issuer / RTA sends an Objection Memo containing reasons of rejection of request\"]\n    C --> D[\"Investor needs to rectify the errors / remove deficiency in the documentation\"]\n    D --> E[\"Finally, Submit the request for Demat once again through DP.\"]\n```",
+      "token_count_estimate": 108,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Dematerialisation : What to do if Demat Request is rejected ?",
+        "Steps to be taken after rejection of DRF :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : What to do if Demat Request is rejected ?",
+          "original_level": 1
+        },
+        {
+          "heading": "Steps to be taken after rejection of DRF :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "depository-services:00059",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Dematerialisation : What to do if Demat Request is rejected ?",
+        "Steps to be taken after rejection of DRF :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Dematerialisation : What to do if Demat Request is rejected ?",
+          "original_level": 1
+        },
+        {
+          "heading": "Steps to be taken after rejection of DRF :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00060",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Transposition Form"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition Form",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00061",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- For rectification of order of names of Joint Demat Account holders.\n- When order of names of joint shareholders on the physical share certificate is not same as the order of names on Joint-Demat account.\n- Transposition form will have to be signed in the same order as on the Joint Demat account.",
+      "token_count_estimate": 75,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Transposition Form",
+        "➤ When Transposition Form needs to be submitted?:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition Form",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ When Transposition Form needs to be submitted?:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00062",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00063",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "(To Be Attached With DRF)",
+      "token_count_estimate": 7,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.906
+    },
+    {
+      "chunk_id": "depository-services:00064",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| TRPF No. |   | Date |   |\n| -------- | - | ---- | - |",
+      "token_count_estimate": 28,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "TRPF No.",
+          "",
+          "Date",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00065",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Please transpose the names of the holders of securities as identified in the accompanying demat request form and thereafter credit the same in the demat account as detailed below:",
+      "token_count_estimate": 45,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00066",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| DRF No              |   | Date |   |\n| ------------------- | - | ---- | - |\n| Name of the Company |   |      |   |\n| ISIN                | I | N    |   |",
+      "token_count_estimate": 55,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 6,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Date' expects datetime, got 'N' in row 2"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "DRF No",
+          "",
+          "Date",
+          ""
+        ],
+        [
+          "Name of the Company",
+          "",
+          "",
+          ""
+        ],
+        [
+          "ISIN",
+          "I",
+          "N",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00067",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| DP ID                                                     |   | Client ID |   |\n| --------------------------------------------------------- | - | --------- | - |\n| Name of the Holders ( As it appears in the Demat Account) |   |           |   |\n| First/Sole Holder Name                                    |   |           |   |\n| Second Holder Name                                        |   |           |   |\n| Third Holder Name                                         |   |           |   |",
+      "token_count_estimate": 126,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "DP ID",
+          "",
+          "Client ID",
+          ""
+        ],
+        [
+          "Name of the Holders ( As it appears in the Demat Account)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "First/Sole Holder Name",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Second Holder Name",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Third Holder Name",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00068",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    A[\"Ref to Demat Request Form\"] --> D[\"DP ID\"]\n    B[\"Names of investors and order of names must be exactly matching with that in Demat Account\"] --> H[\"Name of the Holders ( As it appears in the Demat Account)\"]\n    C[\"Client ID of Joint Demat Account\"] --> I[\"Client ID\"]\n```",
+      "token_count_estimate": 92,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 8,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "depository-services:00069",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+        "APPLICATION FORM FOR TRANSPOSITION (TRPF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application Form for Transposition (TRPF) (1/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "APPLICATION FORM FOR TRANSPOSITION (TRPF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00070",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Name of the holders (As it appears on the certificate)**:\n  - **Folio No:-**: [___]",
+      "token_count_estimate": 31,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00071",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Transposition : Sample Application Form for Transposition (TRPF) (2/3)",
+      "token_count_estimate": 18,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.88
+    },
+    {
+      "chunk_id": "depository-services:00072",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Sr.No. | Name(s) of the Holder(s) |\n| ------ | ------------------------ |\n| 1      | \\[\\_\\_\\_]                |\n| 2      | \\[\\_\\_\\_]                |\n| 3      | \\[\\_\\_\\_]                |",
+      "token_count_estimate": 89,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Sr.No.",
+          "Name(s) of the Holder(s)"
+        ],
+        [
+          "1",
+          "[___]"
+        ],
+        [
+          "2",
+          "[___]"
+        ],
+        [
+          "3",
+          "[___]"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00073",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Folio No:-**: [___]",
+      "token_count_estimate": 13,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00074",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Sr.No. | Name(s) of the Holder(s) |\n| ------ | ------------------------ |\n| 1      | \\[\\_\\_\\_]                |\n| 2      | \\[\\_\\_\\_]                |\n| 3      | \\[\\_\\_\\_]                |",
+      "token_count_estimate": 89,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Sr.No.",
+          "Name(s) of the Holder(s)"
+        ],
+        [
+          "1",
+          "[___]"
+        ],
+        [
+          "2",
+          "[___]"
+        ],
+        [
+          "3",
+          "[___]"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "depository-services:00075",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Folio No:-**: [___]",
+      "token_count_estimate": 13,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 8,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00076",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Sr.No. | Name(s) of the Holder(s) |\n| ------ | ------------------------ |\n| 1      | \\[\\_\\_\\_]                |\n| 2      | \\[\\_\\_\\_]                |\n| 3      | \\[\\_\\_\\_]                |",
+      "token_count_estimate": 89,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Form for Transposition (TRPF) (2/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Form for Transposition (TRPF) (2/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 9,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Sr.No.",
+          "Name(s) of the Holder(s)"
+        ],
+        [
+          "1",
+          "[___]"
+        ],
+        [
+          "2",
+          "[___]"
+        ],
+        [
+          "3",
+          "[___]"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "depository-services:00077",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Transposition : Sample Application",
+        "Form for Transposition (TRPF) (3/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application",
+          "original_level": 1
+        },
+        {
+          "heading": "Form for Transposition (TRPF) (3/3)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00078",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "|                                                                        | First/Sole Holder | Second Holder | Third Holder |\n| ---------------------------------------------------------------------- | ----------------- | ------------- | ------------ |\n| Name (As per demat a/c)                                                |                   |               |              |\n| Signature with DP                                                      |                   |               |              |\n| Signature with RTA                                                     |                   |               |              |\n| We state that the above details are true to the best of our knowledge: |                   |               |              |",
+      "token_count_estimate": 189,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Transposition : Sample Application",
+        "Form for Transposition (TRPF) (3/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application",
+          "original_level": 1
+        },
+        {
+          "heading": "Form for Transposition (TRPF) (3/3)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "",
+          "First/Sole Holder",
+          "Second Holder",
+          "Third Holder"
+        ],
+        [
+          "Name (As per demat a/c)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Signature with DP",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Signature with RTA",
+          "",
+          "",
+          ""
+        ],
+        [
+          "We state that the above details are true to the best of our knowledge:",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00079",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*Signatures provided in boxes for “Signature with DP” and “Signature with RTA” should exactly match with signatures provided to DP and RTA earlier.*\n\nlogo: SEBI",
+      "token_count_estimate": 40,
+      "page_start": 23,
+      "page_end": 24,
+      "section_path": [
+        "Transposition : Sample Application",
+        "Form for Transposition (TRPF) (3/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transposition : Sample Application",
+          "original_level": 1
+        },
+        {
+          "heading": "Form for Transposition (TRPF) (3/3)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00080",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Rematerialisation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00081",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Conversion of securities held in Demat form to physical form",
+      "token_count_estimate": 16,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Rematerialisation",
+        "What is Rematerialisation?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation",
+          "original_level": 1
+        },
+        {
+          "heading": "What is Rematerialisation?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00082",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Sufficient Balance of Securities in Demat Account.",
+      "token_count_estimate": 13,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Rematerialisation",
+        "Pre-requisite of Rematerialisation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation",
+          "original_level": 1
+        },
+        {
+          "heading": "Pre-requisite of Rematerialisation",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00083",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Submit Remat Request Form (RRF) to DP\n- RRF should be signed by all holders (for multiple holders)\n- Separate RRF should be submitted for -\n  - ✓ Each ISIN\n  - ✓ Free and locked in securities\n  - ✓ Securities locked-in for different reasons and different release dates",
+      "token_count_estimate": 68,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Rematerialisation",
+        "Process"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation",
+          "original_level": 1
+        },
+        {
+          "heading": "Process",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00084",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nTo be filled by the DP",
+      "token_count_estimate": 9,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00085",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- : [___]\n- **RRN:** [___]\n- **Date of Receipt:**\n  - **D:** [___]\n  - **D:** [___]\n  - **M:** [___]\n  - **M:** [___]\n  - **Y:** [___]\n  - **Y:** [___]\n  - **Y:** [___]\n- **CPO SR. NO.:** [___]\n- **INDOC NUMBER:** [___]\n- **SEQUENCE NUMBER:** [___]\n- **Date:**\n  - **D:** [___]\n  - **D:** [___]\n  - **M:** [___]\n  - **M:** [___]\n  - **Y:** [___]\n  - **Y:** [___]\n  - **Y:** [___]",
+      "token_count_estimate": 207,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form",
+        "Rematerialisation Request Form (RRF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form",
+          "original_level": 1
+        },
+        {
+          "heading": "Rematerialisation Request Form (RRF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00086",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "I/We hereby declare that the below mentioned account may be debited to the extent of my/our rematerialisation request and equivalent certificates be issued for the same. I/We hereby declare that the below mentioned person(s) are the beneficial owners of the securities mentioned.",
+      "token_count_estimate": 70,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form",
+        "Rematerialisation Request Form (RRF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form",
+          "original_level": 1
+        },
+        {
+          "heading": "Rematerialisation Request Form (RRF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.992
+    },
+    {
+      "chunk_id": "depository-services:00087",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **TO BE FILLED UP BY HOLDER(S):**\n  - **Client ID:** [___]\n  - **Account Holder Name:**\n    - **First/Sole Holder:** [___]\n    - **Second Holder:** [___]\n    - **Third Holder:** [___]\n  - **No. of Securities to be Rematerialised:**\n    - : [___]\n    - : [___]\n  - **Lot Type Requested:**\n    - **Market lot / Jumbo:** [___]\n    - **Name of the Security:** [___]\n    - **Face Value: ₹:** [___]\n  - **Name of Issuing Company:** [___]\n  - **ISIN:** [___]",
+      "token_count_estimate": 164,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form",
+        "Rematerialisation Request Form (RRF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form",
+          "original_level": 1
+        },
+        {
+          "heading": "Rematerialisation Request Form (RRF)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00088",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form (Lock-in)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form (Lock-in)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00089",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **The Rematerialisation request is for locked shares:**\n  - (x) Yes\n  - ( ) No\n- **Lock in Release:**\n  - **Date:** [___]\n- **Quantity:** [___]\n- **Lock in Reason:** [___]\n- **Address : (to be filled in only if change in address is to be recorded):** [___]\n- **Address : (to be filled in only if change in address is to be recorded):** [___]\n- **Address : (to be filled in only if change in address is to be recorded):** [___]\n- **Pin:** [___]",
+      "token_count_estimate": 151,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "Rematerialisation : Sample Remat Request Form (Lock-in)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Sample Remat Request Form (Lock-in)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00090",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nIncomplete or incorrect RRF\n\nRRF details mismatch with electronic request\n\nNon receipt of RRF by Issuer / RTA\n\n➤ **Investor may make corrections and Re-Submit the RRF**\n\nlogo: SEBI",
+      "token_count_estimate": 48,
+      "page_start": 28,
+      "page_end": 29,
+      "section_path": [
+        "Rematerialisation : Rejection of Remat Request Form (RRF)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Rematerialisation : Rejection of Remat Request Form (RRF)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00091",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is Transmission?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Transmission?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00092",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Securities owned by a person who has died are “transmitted” to his legal heirs.",
+      "token_count_estimate": 21,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is Transmission?",
+        "➤ Meaning :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Transmission?",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Meaning :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00093",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ Legal heirs need to submit necessary documents:",
+      "token_count_estimate": 13,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is Transmission?",
+        "➤ Meaning :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Transmission?",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Meaning :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "depository-services:00094",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Notarized death certificate\n- Notarized Succession certificate\n- Notarized copy of the Probate or Letter of Administration, etc.",
+      "token_count_estimate": 33,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is Transmission?",
+        "➤ Meaning :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Transmission?",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Meaning :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00095",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ Transfer brought about - **By operation of law.**\n\n➤ Investor to get two options regarding nomination\n\n❖ To provide nomination in the prescribed form up to three person along with their percentage\n\n❖ Opting out of nomination through prescribed declaration form\n\n❖ Last date for submission of ‘choice of nomination’ for Demat Accounts and Mutual Fund Folios is June 30, 2024.",
+      "token_count_estimate": 94,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "What is Transmission?",
+        "➤ Meaning :"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Transmission?",
+          "original_level": 1
+        },
+        {
+          "heading": "➤ Meaning :",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "depository-services:00096",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Transmission Procedure"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission Procedure",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00097",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "Surviving joint holder/s, nominee or legal heirs of deceased account holder to approach the Depository Participant (DP)\n\nicon: downward arrow\n\nFor shares held in physical form - Approach each Company and their respective RTAs.",
+      "token_count_estimate": 57,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "Transmission Procedure",
+        "Steps for Transmission"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission Procedure",
+          "original_level": 1
+        },
+        {
+          "heading": "Steps for Transmission",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00098",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Individual accounts) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Individual accounts) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00099",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Account Holder                          | Documents Required                                                                                                                                                                                                                                    |\n| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Surviving Holder (s) in a Joint Account | - Copy of Death Certificate duly attested by a Notary Public or by a Gazetted Officer.                                                                                                                                                                |\n| Nominee of Deceased                     | - Copy of Death Certificate duly attested by a Notary Public or by a Gazetted Officer. - If Demat Account of claimant is not with DP of the deceased, copy of “Client Master Report” (CMR) of nominee’s account. (Nominee can obtain CMR from his DP) |",
+      "token_count_estimate": 385,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Individual accounts) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Individual accounts) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Account Holder",
+          "Documents Required"
+        ],
+        [
+          "Surviving Holder (s) in a Joint Account",
+          "- Copy of Death Certificate duly attested by a Notary Public or by a Gazetted Officer."
+        ],
+        [
+          "Nominee of Deceased",
+          "- Copy of Death Certificate duly attested by a Notary Public or by a Gazetted Officer. - If Demat Account of claimant is not with DP of the deceased, copy of “Client Master Report” (CMR) of nominee’s account. (Nominee can obtain CMR from his DP)"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00100",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Individual accounts) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Individual accounts) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00101",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Account Holder                                                               | Account Holder                                                                        | Documents Required                                                                                                                                                                                                                                                                                         |\n| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Legal Heir (s)/ legal representativ e(s) \\[where deceased was a Sole Holder] | Value of Holding < Rs.15 lakh as on the date of application(If shares are in Demat)   | - Succession certificate - Letter of Administration / Probate of the Will (as applicable) - In absence of above documents: • No objection certificate(s) with indemnity/ copy of Family Settlement Deed \\[as an alternate to No objection certificate(s)] • Attested copy of Death Certificate • Affidavit |\n|                                                                              | Value of Holding > Rs.15 lakh as on the date of application(If shares are in Demat)\\* | - Attested copy of Death Certificate - Succession certificate - Letter of Administration / Probate of the Will (as applicable)                                                                                                                                                                             |",
+      "token_count_estimate": 627,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Individual accounts) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Individual accounts) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        "table_or_row_group_exceeds_max_tokens"
+      ],
+      "table_rows": [
+        [
+          "Account Holder",
+          "Account Holder",
+          "Documents Required"
+        ],
+        [
+          "Legal Heir (s)/ legal representativ e(s) [where deceased was a Sole Holder]",
+          "Value of Holding < Rs.15 lakh as on the date of application(If shares are in Demat)",
+          "- Succession certificate - Letter of Administration / Probate of the Will (as applicable) - In absence of above documents: • No objection certificate(s) with indemnity/ copy of Family Settlement Deed [as an alternate to No objection certificate(s)] • Attested copy of Death Certificate • Affidavit"
+        ],
+        [
+          "",
+          "Value of Holding > Rs.15 lakh as on the date of application(If shares are in Demat)*",
+          "- Attested copy of Death Certificate - Succession certificate - Letter of Administration / Probate of the Will (as applicable)"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00102",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "➤ In both the above mentioned situations, if Demat Account of claimant is not with DP of deceased, then a copy of Client Master Report of nominee’s account to be submitted.\n\n➤ Rs. 5 Lakhs if shares are in physical format",
+      "token_count_estimate": 55,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Individual accounts) (1/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Individual accounts) (1/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00103",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Joint accounts) (3/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Joint accounts) (3/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00104",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Death of a joint holder:\n  - Surviving holders to open a new account with the Depository **in the same sequence of surviving holders**.\n  - If surviving holders already have a Demat account but in different sequence, then **Transposition process along with Transmission process** must be followed.",
+      "token_count_estimate": 75,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Joint accounts) (3/3)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Joint accounts) (3/3)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00105",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Duly filled Transmission Request Form (and Transposition Form, if applicable)\n- Attested copy of Death Certificate",
+      "token_count_estimate": 29,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Transmission : Documents to be submitted (for Joint accounts) (3/3)",
+        "Documents to be submitted:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Documents to be submitted (for Joint accounts) (3/3)",
+          "original_level": 1
+        },
+        {
+          "heading": "Documents to be submitted:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00106",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Transmission : Sample Transmission Request Form (1/2)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Sample Transmission Request Form (1/2)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00107",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "(Please fill all the details in **Block Letters** in English)\n\n**Date:** [D | D | M | M | Y | Y | Y | Y]\n\nDear Sir / Madam,\n\n(1) I / We, the undersigned, being the\n\nExecutor(s) of the Will [icon: red dashed oval] Legal heir(s) [icon: red dashed oval] Joint holder(s) [icon: red dashed oval] Nominee [icon: red dashed oval]\n\nAdministrator(s) of the Estate [icon: red dashed oval] Sucessor(s) to the Estate [icon: red dashed oval]\n\nof Mr./Mrs./Ms  [red dashed line]  Mr./Mrs./Ms  [red dashed line]  and Mr./Mrs./Ms  [red dashed line] , the deceased, of which \\*nomination / probate / letter administration / succession certificate was duly granted to me/us on the [red dashed line] day of [red dashed line] of 20__ hereby request you to register me/us as the beneficial owner(s) in respect of the securities standing in the name of the said deceased under Client ID [red dashed line] DP ID [red dashed line]\n\n(2) I/We give hereunder the details of my/our account with a Participant to which the security balances are requested to be transmitted.\n\nAttach an annexure duly signed by account holders(s) if the space above is insufficient.",
+      "token_count_estimate": 298,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Transmission : Sample Transmission Request Form (1/2)",
+        "Transmission Request Form"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Transmission : Sample Transmission Request Form (1/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "Transmission Request Form",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.7
+    },
+    {
+      "chunk_id": "depository-services:00108",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00109",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Name(s) of the surviving holder(s) | First/Sole Holder | Second Holder | Third Holder |\n| ---------------------------------- | ----------------- | ------------- | ------------ |",
+      "token_count_estimate": 105,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)",
+        "(Successors / Heirs / Nominees)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "(Successors / Heirs / Nominees)",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Name(s) of the surviving holder(s)",
+          "First/Sole Holder",
+          "Second Holder",
+          "Third Holder"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00110",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "(Applicable only for legal heir(s)/legal representative(s) where deceased was a sole holder and no nomination in the account - Value of holding not exceeding Rs. 5 Lakh on the date of application)\n\nWe declare that the below mentioned person(s) are the only legal heir(s) of the deceased and there are not other legal heir(s). Of these, as specified below, some/all of them are claimants and some of them have given a No Objection Certificate in favour of other legal heir(s). Details are given below:",
+      "token_count_estimate": 125,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)",
+        "Declaration:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "Declaration:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00111",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Sr.No. | Name of the legal heir(s) | Specify whether a claimant or given a No Objection certificate |\n| ------ | ------------------------- | -------------------------------------------------------------- |",
+      "token_count_estimate": 123,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)",
+        "Declaration:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "Declaration:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 8,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Sr.No.",
+          "Name of the legal heir(s)",
+          "Specify whether a claimant or given a No Objection certificate"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00112",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "table",
+      "content": "| Sr.No. | Name of claimant | Signature of claimant |\n| ------ | ---------------- | --------------------- |",
+      "token_count_estimate": 61,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)",
+        "Signatures:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "Signatures:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 10,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Sr.No.",
+          "Name of claimant",
+          "Signature of claimant"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "depository-services:00113",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "\\*\\*Notes:\\**1. This request form should be signed by the surviving joint holder(s)/ legal heir(s) / legal representative(s) / nominee as the case may be. 2.* Strike off whichever is not applicable.",
+      "token_count_estimate": 55,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "Request Form (2/2)",
+        "Signatures:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Request Form (2/2)",
+          "original_level": 1
+        },
+        {
+          "heading": "Signatures:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "depository-services:00114",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "One Time Password (OTP) for off-market transfer and E-voting facility"
+      ],
+      "section_path_details": [
+        {
+          "heading": "One Time Password (OTP) for off-market transfer and E-voting facility",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00115",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- **Off-Market Transfer:** Trades which are not settled through the Clearing Corporation/Clearing House of an exchange are classified as “Off Market Trades”.\n- To prevent fraudulent off-market transfer in demat account of client,\n  - One level client authentication introduced\n  - Client consent required through One Time Password (OTP)\n  - For Off-market transfer of shares in Demat account\n- **E-Voting Facility:** Enabled e-voting by way of single login\n  - Through client demat account\n  - Through website of depository and depository participants\n  - Confirmatory SMS to the shareholders by depository",
+      "token_count_estimate": 152,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "One Time Password (OTP) for off-market transfer and E-voting facility"
+      ],
+      "section_path_details": [
+        {
+          "heading": "One Time Password (OTP) for off-market transfer and E-voting facility",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00116",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n**https://investor.sebi.gov.in**\n\nicon: hand holding a coin with dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: books and graduation cap\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with dollar sign\n\nEvaluate your Financial Health with the easy check.\n\nicon: downward arrow\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**",
+      "token_count_estimate": 148,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "New SEBI Investor Website"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00117",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "*Empower yourself in the world of investing*\n\nscreenshot: SEBI investor website on a computer monitor\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\ncode: SEBI investor website QR code\n\nscreenshot: Laptop, smartphone and tablet showing the SEBI investor website",
+      "token_count_estimate": 69,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "New SEBI Investor Website",
+        "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        },
+        {
+          "heading": "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00118",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nphoto: SEBI glass building facade with flag",
+      "token_count_estimate": 14,
+      "page_start": 39,
+      "page_end": 39,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "depository-services:00119",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "list",
+      "content": "- Please visit :\n  - **[www.sebi.gov.in/](http://www.sebi.gov.in/)**\n  - **https://investor.sebi.gov.in/**\n  - **SaaR̩thi App** logo: App Store logo: Google Play\n- Redressal of Grievances : **[www.scores.gov.in/](http://www.scores.gov.in/)**\n- Toll-free Helpline Numbers :",
+      "token_count_estimate": 107,
+      "page_start": 39,
+      "page_end": 39,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "depository-services:00120",
+      "document_id": "depository-services",
+      "source_pdf": "depository-services.pdf",
+      "chunk_type": "prose",
+      "content": "icon: telephone **1800 266 7575**\n\n***Helplines are available in 8 Languages***: **English, Hindi, Bengali, Gujarati,** **Marathi, Kannada, Telugu and Tamil**\n\nicon: telephone **1800 22 7575** [***9:00 am - 06:00 pm*** on all days except declared holidays]\n\nlogo: SEBI",
+      "token_count_estimate": 82,
+      "page_start": 39,
+      "page_end": 40,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 5,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, text, paragraph_title] but no table/form"
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "item_index": 6,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Amount Paid-up per Debenture (PART - A)' expects numeric, got 'Amount Paid-up per Debenture on First call on Rs.' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, paragraph_title] but no table/form"
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "item_index": 24,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 11,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 3 'Quantity' expects numeric, got 'From' in row 1"
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Number of Certificates (In words)' expects numeric, got 'Quantity to be Dematerialised' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "item_index": 5,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "item_index": 5,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 3 'Quantity' expects numeric, got 'Expiry Date' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 6,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Date' expects datetime, got 'N' in row 2"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 22,
+      "item_index": 5,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 22,
+      "item_index": 7,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 22,
+      "item_index": 9,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [footer, image, paragraph_title, chart] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 26,
+      "item_index": 8,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 35,
+      "item_index": 13,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 36,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 36,
+      "item_index": 8,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 36,
+      "item_index": 10,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    }
+  ]
+}

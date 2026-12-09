@@ -1,0 +1,11 @@
+.venv/
+.env
+src/.env.llamaparse
+.git/
+data/chroma/
+__pycache__/
+.pytest_cache/
+.coverage
+coverage.xml
+.DS_Store
+*.log

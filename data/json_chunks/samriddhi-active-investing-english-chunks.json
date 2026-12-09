@@ -1,0 +1,4295 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "samriddhi-active-investing-english",
+    "source_pdf": "samriddhi-active-investing-english.pdf",
+    "source_job_id": "pjb-wtj6bnruxkxsolb3xcd2rz6b9unf",
+    "source_page_count": 44,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 92,
+  "chunks": [
+    {
+      "chunk_id": "samriddhi-active-investing-english:00001",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00002",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of financial concepts including a smartphone showing a rising chart, a large money bag with the Rupee symbol, a safe, coins, and people working with financial tools\n\nlogo: NSE IPFT wordmark",
+      "token_count_estimate": 52,
+      "page_start": 1,
+      "page_end": 2,
+      "section_path": [
+        "LEVEL 3",
+        "an investor’s perspective"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LEVEL 3",
+          "original_level": 1
+        },
+        {
+          "heading": "an investor’s perspective",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00003",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- **Primary Market** (where new securities are issued, e.g., through IPO, FPO, Rights Issue, Private Placements)\n- **Secondary Market** (where existing securities are traded on Stock Exchanges or Over-the-Counter Markets)\n- **Market Participants** include Investors, Issuers, and Market Intermediaries.\n- **Market Infrastructure Institutions (MIIs)** support the functioning of the market and include Stock Exchanges, Clearing Corporations, and Depositories.\n- **Regulatory Bodies** such as SEBI, RBI, and the Ministry of Finance provide oversight and regulation.",
+      "token_count_estimate": 141,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Structure of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Structure of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00004",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "table",
+      "content": "| Component                          | Bar color | Bar height |\n| ---------------------------------- | --------- | ---------- |\n| PRIMARY MARKET                     | Red       | Shortest   |\n| SECONDARY MARKET                   | Yellow    | Shortest   |\n| MARKET PARTICIPANTS                | Orange    | Shortest   |\n| MARKET INFRASTRUCTURE INSTITUTIONS | Red       | Shortest   |\n| REGULATORY BODIES                  | Yellow    | Longest    |",
+      "token_count_estimate": 112,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Structure of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Structure of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Bar height' expects numeric, got 'Shortest' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, chart] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "Component",
+          "Bar color",
+          "Bar height"
+        ],
+        [
+          "PRIMARY MARKET",
+          "Red",
+          "Shortest"
+        ],
+        [
+          "SECONDARY MARKET",
+          "Yellow",
+          "Shortest"
+        ],
+        [
+          "MARKET PARTICIPANTS",
+          "Orange",
+          "Shortest"
+        ],
+        [
+          "MARKET INFRASTRUCTURE INSTITUTIONS",
+          "Red",
+          "Shortest"
+        ],
+        [
+          "REGULATORY BODIES",
+          "Yellow",
+          "Longest"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00005",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT wordmark",
+      "token_count_estimate": 6,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Structure of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Structure of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00006",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The key products available in the capital market are:",
+      "token_count_estimate": 14,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Product Landscape of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Product Landscape of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.97
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00007",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Equity Shares\n- Debt Securities\n- Mutual Funds\n- Alternative Investment Funds (AIFs)\n- Real Estate Investment Trusts (REITs) & Infrastructure Investment Trusts (InvITs)\n- Exchange Traded Funds (ETFs)\n- Derivatives",
+      "token_count_estimate": 54,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Product Landscape of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Product Landscape of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00008",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "image: product landscape diagram\n\n**THE KEY PRODUCTS AVAILABLE IN THE CAPITAL MARKET**\n\nlogo: NSE IPFT",
+      "token_count_estimate": 26,
+      "page_start": 3,
+      "page_end": 4,
+      "section_path": [
+        "Product Landscape of Indian Capital Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Product Landscape of Indian Capital Markets",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00009",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Primary Market** is where companies and institutions raise capital by issuing new securities.",
+      "token_count_estimate": 24,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Primary Market Structure & Issuance Types"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market Structure & Issuance Types",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00010",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Issuers of Securities – Corporate & Government\n- Types of Issuances – Public Issue, IPO and FPO, Rights\n- Regulatory & Compliance Process\n- Investor Participation & Allotment Process Transition to the Secondary Market",
+      "token_count_estimate": 55,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Primary Market Structure & Issuance Types"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market Structure & Issuance Types",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00011",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of two business men flanking a blue shield with a green lock, beside a money bag with rupee symbol and gold coins\n\nlogo: NSE IPFT",
+      "token_count_estimate": 37,
+      "page_start": 4,
+      "page_end": 5,
+      "section_path": [
+        "Primary Market Structure & Issuance Types"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Primary Market Structure & Issuance Types",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00012",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: Trading and settlement process between Broker 1, Broker 2, and Exchange",
+      "token_count_estimate": 21,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Secondary Market Trading and Settlement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Secondary Market Trading and Settlement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.746
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00013",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    subgraph Broker1 [\"Broker 1\"]\n        A1[\"Step 1.a Buy Order 10 shares of ABC Ltd\"]\n        A2[\"Order Confirmation\"]\n        A3[\"Step 2.b\"]\n        A4[\"Funds PayIn\"]\n        A5[\"Step 4 Securities PayOut\"]\n    end\n    subgraph Broker2 [\"Broker 2\"]\n        B1[\"Step 1.a Sell Order 10 shares of ABC Ltd\"]\n        B2[\"Order Confirmation\"]\n        B3[\"Step 2.b\"]\n        B4[\"Securities PayIn\"]\n        B5[\"Step 4 Funds PayOut\"]\n    end\n    subgraph Exchange [\"Exchange\"]\n        C1[\"Order Matching and Execution\"]\n        C2[\"Buy Orders\"]\n        C3[\"Sell Orders\"]\n        C4[\"Step 2\"]\n        C5[\"Clearing\"]\n        C6[\"Netting of Trades\"]\n        C7[\"Finalization of Obligations\"]\n        C8[\"Step 3\"]\n    end\n    A1 --> Broker1\n    Broker1 -.-> A2\n    A2 --> Broker1\n    A3 --> Broker1\n    A4 --> Broker1\n    A5 --> Broker1\n    Broker2 --> B1\n    B1 --> Broker2\n    Broker2 -.-> B2\n    B2 --> Broker2\n    B3 --> Broker2\n    B4 --> Broker2\n    B5 --> Broker2\n    Broker1 -- \"Step 1.b Buy Order\" --> C1\n    C1 -.-> Broker1\n    Broker1 -- \"Order Confirmation\" --> C1\n    C1 -- \"Step 2.a\" --> Broker1\n    Broker2 -- \"Step 1.b Sell Order\" --> C1\n    C1 -- \"Step 2.a\" --> Broker2\n    Broker2 -- \"Step 3.a\" --> C5\n    C5 --> Broker2\n    Broker2 -- \"Obligations\" --> C5\n    C1 --> C5\n    C5 --> C6\n    C6 --> C7\n    C7 --> C8\n```",
+      "token_count_estimate": 378,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Secondary Market Trading and Settlement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Secondary Market Trading and Settlement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00014",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "*The secondary market is where securities are traded among investors after being issued in the primary market. It ensures liquidity and price discovery of securities.*\n\nlogo: NSE IPFT wordmark",
+      "token_count_estimate": 48,
+      "page_start": 5,
+      "page_end": 6,
+      "section_path": [
+        "Secondary Market Trading and Settlement"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Secondary Market Trading and Settlement",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00015",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "**The Consolidated Account Statement (CAS)** is a combined statement sent by depositories to investors, providing a **comprehensive view of all their investments** in mutual funds and securities held in demat accounts. – (sample CAS format)\n\nSINGLE STATEMENT FOR MULTIPLE INVESTMENTS\n\nTRANSACTION-BASED AND PERIODIC REPORTING\n\nINTEGRATION WITH NATIONAL PENSION SYSTEM (NPS)\n\nELECTRONIC CAS (ECAS) BENEFITS\n\n01\n\n02\n\n03\n\n04\n\nlogo: NSE IPFT",
+      "token_count_estimate": 110,
+      "page_start": 6,
+      "page_end": 7,
+      "section_path": [
+        "Other Must Knows - Consolidated Account Statement (CAS)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must Knows - Consolidated Account Statement (CAS)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00016",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Fraudulent activities in the securities markets pose risks to investors and market integrity. SEBI regulates and monitors these activities to protect investors.\n\nlogo: SCAM warning sign",
+      "token_count_estimate": 47,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Other Must Knows - Consolidated Account Statement (CAS)",
+        "In Securities Markets, Impersonation, and Unauthorised Market Practices"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must Knows - Consolidated Account Statement (CAS)",
+          "original_level": 1
+        },
+        {
+          "heading": "In Securities Markets, Impersonation, and Unauthorised Market Practices",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00017",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- **Pump and Dump Schemes:**\nFraudsters artificially inflate stock prices by spreading false information and then sell their shares at a profit.\n- **Insider Trading:**\nIllegal trading based on non-public, price-sensitive information.\n- **Front Running:**\nBrokers or insiders trade securities ahead of large client orders to benefit from price changes.\n- **Ponzi & Pyramid Schemes:**\nFraudulent investment scams that promise high returns but use funds from new investors to pay earlier ones.\n- **Churning:**\nExcessive trading by brokers to generate high commissions without benefiting the investor.",
+      "token_count_estimate": 150,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Other Must Knows - Consolidated Account Statement (CAS)",
+        "Types of Frauds in Securities Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must Knows - Consolidated Account Statement (CAS)",
+          "original_level": 1
+        },
+        {
+          "heading": "Types of Frauds in Securities Markets",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00018",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Other Must Knows - Consolidated Account Statement (CAS)",
+        "Types of Frauds in Securities Markets"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must Knows - Consolidated Account Statement (CAS)",
+          "original_level": 1
+        },
+        {
+          "heading": "Types of Frauds in Securities Markets",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00019",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Due diligence refers to the process of thoroughly assessing and verifying financial, legal, and operational aspects of a company, investment, or securities transaction before making an investment decision. It ensures that investors and market participants have complete, transparent, and accurate information.\n\nicon: people standing behind a blue shield with rupee coins\n\n**Protection Against** Financial Misconduct\n\nicon: people looking at financial charts and graphs\n\n**Improving Investment** Decision-Making\n\nicon: people standing on a laptop showing a risk gauge\n\n**Risk Identification** & Mitigation\n\nicon: clipboard with checklist, briefcase, and shield\n\n**Ensuring Regulatory** Compliance\n\nicon: magnifying glass over a financial chart on a clipboard\n\n**Financial Transparency** & Accuracy\n\nlogo: NSE IPFT",
+      "token_count_estimate": 203,
+      "page_start": 8,
+      "page_end": 9,
+      "section_path": [
+        "What is Due Diligence & Importance of Due Diligence?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Due Diligence & Importance of Due Diligence?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00020",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: person examining financial documents with a magnifying glass\n\n**FINANCIAL DUE**\n**DILIGENCE**\n\nicon: team reviewing financial statements and charts\n\n**OPERATIONAL**\n**DUE DILIGENCE**\n\nicon: team analyzing market and industry data\n\n**MARKET AND**\n**INDUSTRY DUE**\n**DILIGENCE**\n\nicon: person working on financial data with charts and graphs\n\n**FINANCIAL DUE**\n**DILIGENCE**\n\nicon: team presenting financial data and market trends\n\n**OPERATIONAL**\n**DUE DILIGENCE**\n\nicon: team presenting market and industry analysis\n\n**MARKET AND**\n**INDUSTRY DUE**\n**DILIGENCE**\n\nlogo: NSE IPFT",
+      "token_count_estimate": 146,
+      "page_start": 9,
+      "page_end": 10,
+      "section_path": [
+        "What is Due Diligence & Importance of Due Diligence?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is Due Diligence & Importance of Due Diligence?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.444
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00021",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Corporate actions are events initiated by a company that impact its shareholders and securities. These actions can be voluntary (where investors choose to participate) or mandatory (where all shareholders are affected).",
+      "token_count_estimate": 55,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Corporate Actions for Better Due Diligence",
+        "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Corporate Actions for Better Due Diligence",
+          "original_level": 1
+        },
+        {
+          "heading": "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00022",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- **Dividends** (Cash or Stock Dividends i.e. Bonus)\n- **Stock Splits and Reverse Splits**\n- **Rights Issue:** Existing shareholders are given the right to purchase additional shares at a discounted price.\n- **Buyback of Shares**\n- **Mergers & Acquisitions (M&A)**",
+      "token_count_estimate": 71,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Corporate Actions for Better Due Diligence",
+        "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Corporate Actions for Better Due Diligence",
+          "original_level": 1
+        },
+        {
+          "heading": "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00023",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of business professionals around a large screen showing financial charts, with rupee coins and speech bubbles\n\nlogo: NSE IPFT",
+      "token_count_estimate": 36,
+      "page_start": 10,
+      "page_end": 11,
+      "section_path": [
+        "Corporate Actions for Better Due Diligence",
+        "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Corporate Actions for Better Due Diligence",
+          "original_level": 1
+        },
+        {
+          "heading": "CORPORATE ACTIONS FOR BETTER DUE DILIGENCE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00024",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "**01**\n\n**BROKER REGISTRATION & COMPLIANCE**\n\n**02**\n\n**TRANSPARENCY IN TRADING & CHARGES**\n\n**03**\n\n**SECURITY OF FUNDS & SHARES**\n\n**04**\n\n**GRIEVANCE REDRESSAL MECHANISM**\n\n**05**\n\n**TRADE EXECUTION & STATEMENTS**\n\n**06**",
+      "token_count_estimate": 71,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Know Your Broker",
+        "ACCOUNT OPENING & KYC PROCESS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Know Your Broker",
+          "original_level": 1
+        },
+        {
+          "heading": "ACCOUNT OPENING & KYC PROCESS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00025",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=30\n\nlogo: NSE IPFT",
+      "token_count_estimate": 31,
+      "page_start": 11,
+      "page_end": 12,
+      "section_path": [
+        "Know Your Broker",
+        "Registered Brokers"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Know Your Broker",
+          "original_level": 1
+        },
+        {
+          "heading": "Registered Brokers",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00026",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The **Basic Services Demat Account (BSDA)** is a special type of Demat account introduced in **August 2012** to promote financial inclusion and reduce maintenance costs for small investors. BSDA offers a **cost-effective solution** for retail investors to hold securities while enjoying the benefits of a Demat account.",
+      "token_count_estimate": 80,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Other Must-Knows-BSDA"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must-Knows-BSDA",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00027",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Only one Demat account across all depositories (NSDL/CDSL).\n- Total value of holdings should not exceed ₹10 lakh for both debt and non-debt securities at any time.\n- Investor must provide a mobile number and opt for SMS alerts.",
+      "token_count_estimate": 58,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Other Must-Knows-BSDA",
+        "Eligibility Criteria"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must-Knows-BSDA",
+          "original_level": 1
+        },
+        {
+          "heading": "Eligibility Criteria",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00028",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: checklist with green check mark\n\nlogo: NSE IPFT",
+      "token_count_estimate": 14,
+      "page_start": 12,
+      "page_end": 13,
+      "section_path": [
+        "Other Must-Knows-BSDA",
+        "Eligibility Criteria"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Other Must-Knows-BSDA",
+          "original_level": 1
+        },
+        {
+          "heading": "Eligibility Criteria",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00029",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Trading in unregulated platforms and products;\n\nTrading in unregulated platforms and products poses significant risks as these platforms operate outside the regulatory framework set by SEBI and other regulatory authorities.\n\n01 — Absence of Regulatory Oversight\n02 — Fraud and Manipulation Risks\n03 — Legal Consequences\n\nicon: Illustration of a person holding a smartphone beside a large shield with a padlock, with charts, stars, and an envelope in the background\n\nlogo: NSE IPFT",
+      "token_count_estimate": 120,
+      "page_start": 13,
+      "page_end": 14,
+      "section_path": [
+        "Investor Protection and Grievance"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investor Protection and Grievance",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00030",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Online Dispute Resolution Can opt for online dispute resolution at any stage\n\nflow_chart: Complaint process flowchart",
+      "token_count_estimate": 30,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.93
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00031",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"INVESTOR 01\"]\n    B[\"LODGE COMPLAINT 02\"]\n    C[\"SUBMIT ACTION TAKEN REPORT 03\"]\n    D[\"SUBMIT ACTION TAKEN REPORT 04\"]\n    E[\"SEBI 05\"]\n    A --> B\n    B --> C\n    C --> D\n    D --> E\n```",
+      "token_count_estimate": 71,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00032",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for SEBI Scores\n\n**SEBI Scores –** https://scores.sebi.gov.in/\n\nlogo: NSE IPFT",
+      "token_count_estimate": 30,
+      "page_start": 14,
+      "page_end": 15,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00033",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The **SMART ODR Portal – Securities Market Approach for Resolution Through ODR Portal**, has been established by the 7 Market Infrastructure Institutions together with ODR Institutions to help investors access efficient dispute resolution fully online.\n\nFollow the steps below to resolve a dispute:\n\n**01 — Register on SMART ODR Portal**\nClick on Create Account to register on the platform.\n\n**02 — File a New Dispute**\nClick on File a New Dispute to begin.\n\n**03 — Select Intermediary**\nSelect the Intermediary against whom you wish to file a dispute.\n\n**04 — Select Category**\nSelect the relevant Categories for your dispute.\n\n**05 — Enter Dispute Details**\nFill details of the dispute and attach relevant files or documents.\n\n**06 — Track Resolution Progress**\nOnce your dispute is filed, track progress easily under the Dispute Timeline.\n\ncode: SEBI ODR login QR code\n\n**SEBI ODR -**\nhttps://smartodr.in/login\n\nlogo: NSE IPFT",
+      "token_count_estimate": 233,
+      "page_start": 15,
+      "page_end": 16,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00034",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SEBI Investor Website is aimed to help an individual to take control of money so that it can lead to better outcome in his/her investment journey.\n\nHi, I am SEVA\n\ncode: SEBI Investor website QR code\n\n**SEBI Investor website -** https://investor.sebi.gov.in/\n\nlogo: NSE IPFT",
+      "token_count_estimate": 69,
+      "page_start": 16,
+      "page_end": 17,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00035",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The SEBI Investor Certification Examination is a free online initiative launched by the Securities and Exchange Board of India (SEBI) and aims to enhance financial literacy and empower individuals to make informed investment decisions in the Indian securities markets.\n\ncode: Investor Certification website QR code\n\n**Investor Certification website -**\nhttps://sice.nism.ac.in/loginQuiz\n\nscreenshot: SEBI - Investor Certification Examination login page with Register button, Login form, Captcha, and Forgot Password link\n\nlogo: NSE IPFT",
+      "token_count_estimate": 134,
+      "page_start": 17,
+      "page_end": 18,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00036",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SEBI's Dharohar is a digital knowledge repository launched on January 26, 2025, to commemorate over 150 years of India's securities market history and serves as an immersive platform, offering insights into the evolution of the Indian securities market\n\nlogo: dharohar Milestones in the Indian Securities Market\n\nlogo: SEBI\n\n**About** | **Interactive Timeline** | **Collections** | **3D Galleries** | 🔍 | 👤 | 🕒\n\nscreenshot: Dharohar website interface showing the REGULATIONS section with a timeline of regulatory milestones\n\n**EXPLORE TIMELINE** icon: arrow\n\nScroll Down for Main Content\n\ncode: QR code linking to the Dharohar website\n\n**Dharohar website -** https://mism.org/\n\nlogo: NSE IPFT",
+      "token_count_estimate": 173,
+      "page_start": 18,
+      "page_end": 19,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00037",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Saarthi 2.0 is an enhanced mobile application launched by the Securities and Exchange Board of India (SEBI) in June 2024, aiming to empower investors with comprehensive tools and resources for effective personal finance management.\n\nLotties Investment / Annuity to Draw Your Money Securities Market Investment - Lot Loans Nomination Money Matters - Let's Understand Financial Goal and Budgeting Setting Financial Goals Your Financial Health\n\ncode: QR code linking to the Google Play store\n\n**Saarthi 2.0 -**\nhttps://play.google.com/store/apps/details?id=com.sebi.invapp&hl=en_IN\n\n**Google Play store link -** https://play.google.com/store/apps/details?id=com.sebi.invapp&pcampaignid=web_share\n**Apple iOS link -** https://apps.apple.com/in/app/saa%E2%82%B9thi/id1589426387\n\nlogo: NSE IPFT",
+      "token_count_estimate": 197,
+      "page_start": 19,
+      "page_end": 20,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00038",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "01 **To receive contract notes and transaction details within 24 hours.**\n\n02 **To get transparent disclosure of brokerage, charges, and taxes.**\n\n03 **To access timely updates on fund and securities balances.**\n\n04 **To verify trades on exchange platforms for accuracy.**",
+      "token_count_estimate": 68,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+        "RIGHTS OF INVESTORS WHEN DEALING WITH BROKERS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        },
+        {
+          "heading": "RIGHTS OF INVESTORS WHEN DEALING WITH BROKERS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00039",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "01 **Receive a statement of holdings and transactions periodically.**\n\n02 **Avail nomination facility for seamless asset transfer.**\n\n03 **Get real-time alerts via SMS & email for any activity in the Demat account.**\n\nlogo: NSE IPFT",
+      "token_count_estimate": 58,
+      "page_start": 20,
+      "page_end": 21,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+        "RIGHTS OF INVESTORS WHEN DEALING WITH DEPOSITORY INSTITUTIONS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        },
+        {
+          "heading": "RIGHTS OF INVESTORS WHEN DEALING WITH DEPOSITORY INSTITUTIONS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00040",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The Margin Pledge mechanism allows investors to use their securities as collateral to meet margin requirements for trading without transferring ownership. This system was introduced by SEBI to enhance transparency and security in margin funding.\n\nflow_chart: Pledging Process diagram",
+      "token_count_estimate": 71,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.706
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00041",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Pledging Process\"]\n    B[\"Re-Pledging\"]\n    C[\"Regulatory Oversight\"]\n    D[\"Investor Benefits\"]\n    E[\"Unpledging and Invocation\"]\n```",
+      "token_count_estimate": 46,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00042",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00043",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Money laundering and terror financing are **serious financial crimes** that threaten the integrity of the securities market. SEBI and other regulators enforce strict measures to prevent these illegal activities.\n\nicon: laptop with security shield and lock icons\n\nicon: money laundering illustration with person using a washing machine and cart\n\nicon: person using a smartphone with transaction details\n\nicon: numbered badge 01",
+      "token_count_estimate": 107,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00044",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SEBI mandates strict KYC norms for all investors to verify identities.\n\nicon: numbered badge 02",
+      "token_count_estimate": 24,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+        "Know Your Customer (KYC):"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        },
+        {
+          "heading": "Know Your Customer (KYC):",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00045",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SEBI-registered entities must report suspicious transactions to the Financial Intelligence Unit (FIU-IND).\n\nicon: numbered badge 03",
+      "token_count_estimate": 33,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+        "Anti-Money Laundering (AML) Compliance:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        },
+        {
+          "heading": "Anti-Money Laundering (AML) Compliance:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00046",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Brokers and financial institutions must track unusual trading patterns and large cash transactions.\n\nlogo: NSE IPFT\n\nAs part of its efforts to promote safe digital banking, the RBI has produced advertisements to educate the public. One such advertisement emphasizes the importance of secure digital banking practices.\n\ncode: QR code with yellow border\n\nlogo: NSE IPFT\n\nFalling for “double returns” can double your loss. Follow only SEBI-registered advisors and pay via SEBI-verified UPI ID.\n\n**CLICK TO PLAY**\n\nlogo: NSE\n\n**Beware of \"Double Return\" Scams!**\n\n\\#SEBIvsSCAM\n\nlogo: NSE IPFT\n\nFake apps may look real, but the risk is real too. Check SEBI’s verified app list and download only those.\n\n**CLICK TO PLAY**\n\nlogo: NSE\n\n**Beware of fake trading apps!**\n\n\\#SEBIvsSCAM\n\nlogo: NSE IPFT\n\nEvery smiling face isn’t real. Beware of deepfake videos — get investment information only from SEBI-authorized sources.\n\nCLICK TO PLAY\n\nlogo: NSE",
+      "token_count_estimate": 235,
+      "page_start": 22,
+      "page_end": 26,
+      "section_path": [
+        "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+        "Transaction Monitoring:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Filing a Complaint in SCORES (SEBI Complaint Redressal System)",
+          "original_level": 1
+        },
+        {
+          "heading": "Transaction Monitoring:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00047",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "\\#SEBIvsSCAM\n\nlogo: NSE IPFT",
+      "token_count_estimate": 7,
+      "page_start": 26,
+      "page_end": 27,
+      "section_path": [
+        "Beware of Deepfakes!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Beware of Deepfakes!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00048",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Here’s how you can safeguard your investments by recognizing these everyday tactics.\n- \\*Issued in the interest of investor safety by National Stock Exchange of India Ltd.",
+      "token_count_estimate": 44,
+      "page_start": 27,
+      "page_end": 27,
+      "section_path": [
+        "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00049",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: illustration of a hacker in a hoodie using a laptop with various cybersecurity icons such as a fingerprint, lock, and keyboard\n\nlogo: NSE IPFT",
+      "token_count_estimate": 37,
+      "page_start": 27,
+      "page_end": 28,
+      "section_path": [
+        "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00050",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: laptop showing a candlestick chart with BUY and SELL indicators and dollar symbols\n\nScammers provide fraudulent trading platforms falsely claiming or suggesting affiliation with its registered Foreign Portfolio Investors (FPIs). These platforms are misleading individuals by claiming to offer them trading opportunities through FF Foreign Institutional Investor (FII) sub-accounts or institutional accounts with special privileges.",
+      "token_count_estimate": 110,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "1 FOREIGN PORTFOLIO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "1 FOREIGN PORTFOLIO",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00051",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: smartphone being hacked by two figures with a warning sign and lock icon\n\nScammers create unregulated trading apps that appear legitimate to lure investors into disclosing their account information. The apps' ‘apk’ files are sent to investors to download using various social media and are not listed on official stores. NEVER DOWNLOAD UNKNOWN FILES even if sent by friends or contacts listed on your phone or computer.",
+      "token_count_estimate": 107,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "2 FAKE TRADING APPS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "2 FAKE TRADING APPS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00052",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: person in a chat with question mark and warning icons\n\n“FOLLOW MY CHANNEL” and “JOIN MY CHAT GROUP” are amongst the biggest red flags to spot! SEBI registered stockbrokers NEVER OFFER TIPS and advice on chat groups. Do not trust any testimonials or credit receipts from other investors claiming to have received expert advice and returns from these chats as they are fabrications designed to lure you.\n\nlogo: NSE IPFT",
+      "token_count_estimate": 106,
+      "page_start": 28,
+      "page_end": 29,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "3 UNREGISTERED INVESTMENT ADVICE VIA SOCIAL/MESSAGING PLATFORMS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "3 UNREGISTERED INVESTMENT ADVICE VIA SOCIAL/MESSAGING PLATFORMS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00053",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: 4",
+      "token_count_estimate": 3,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00054",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The faces of celebrities, public figures, professors, chief analysts, people of repute, the Govt. official emblem, and other well-established organizations are often illegally used to convince investors of their endorsements. NEVER SUBSCRIBE TO UNVERIFIED CLAIMS AND PROFILES. In a world of rapidly developing AI, ACCEPT NOTHING AT FACE VALUE.\n\nSubscribe\n\nicon: 5",
+      "token_count_estimate": 91,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "DEEPFAKE VIDEOS OF INFLUENCERS/PUBLIC FIGURES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "DEEPFAKE VIDEOS OF INFLUENCERS/PUBLIC FIGURES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.381
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00055",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Opinion trading scams in the securities market mislead users into betting on financial outcomes under the guise of legitimate trading, without involving actual securities. These platforms mimic stock market behavior but operate outside SEBI’s regulation, exposing users to high risk and no legal protection.\n\nicon: OPINION TRADING infographic with expert commentary, news, market sentiment gauge, buy and sell buttons\n\nicon: 6",
+      "token_count_estimate": 107,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "OPINION TRADING"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "OPINION TRADING",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00056",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Registered stockbrokers NEVER ASK FOR YOUR LOGIN ID & PASSWORD. Providing your account credentials to anyone gives them direct access to your funds. This ultimately leads to your account being flushed and deleted without any chance of recovery. CHANGE YOUR PASSWORDS REGULARLY and NEVER SHARE YOUR CREDENTIALS WITH ANYONE.\n\nicon: credit card being swiped by a burglar on a smartphone login screen with padlock and password fields\n\nlogo: NSE IPFT",
+      "token_count_estimate": 112,
+      "page_start": 29,
+      "page_end": 30,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "GOOD DIGITAL PRACTICES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "GOOD DIGITAL PRACTICES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00057",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Don’t fall for stock tips or investment advice provided under the guise of providing free / paid trading courses. \"You’ll definitely make money”—nobody can promise that. Scammers also use fake success stories and flashy ads to trick people into paying. If someone guarantees profits, it’s a big warning sign—stay away! Fake agents may also present themselves as SEBI-registered intermediaries who are making large returns through stock trading. If they offer to trade on your behalf with advertisements that say – ‘ASSURED’‘GUARANTEED’ ‘5X’ ‘10X’and sometimes even ‘100X RETURNS!’ - it’s a SCAM!",
+      "token_count_estimate": 149,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "7 PAID TRADING COURSE WITH GUARANTEED RETURNS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "7 PAID TRADING COURSE WITH GUARANTEED RETURNS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00058",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Don't fall for the hype. It is a fraudulent market practices that may leave investors with significant loss. Scammers buy stocks in large quantity and then artificially inflate its price using fake news and hype. Scammers then sell these stocks which crashes the prices.",
+      "token_count_estimate": 68,
+      "page_start": 30,
+      "page_end": 30,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "8 PUMP & DUMP SCAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "8 PUMP & DUMP SCAM",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00059",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Dabba Trading is an illegal trading in which prices of securities on recognized stock exchanges are used as benchmarks and the investor’s trades do not get executed on the stock exchange system but in the dabba operator’s books only. Trading outside the Stock Exchange through unregistered entities is prohibited by law. No compensation or support is available for such dealings. Always trade with SEBI registered intermediaries.\n\nlogo: NSE IPFT",
+      "token_count_estimate": 112,
+      "page_start": 30,
+      "page_end": 31,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "9 DABBA TRADING"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "9 DABBA TRADING",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00060",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Do not get lured with guaranteed / fixed returns in the securities market. Guaranteed returns are illegal in the securities market. Do not accept any offer at face value.\n- Avoid unsolicited messages from unknown sources. Verify any news from official websites like SEBI, NSE, company website.\n- Do not download unregulated trading apps or join chat groups offering advice.\n- Deal only with SEBI registered intermediaries. Verify the details of the intermediary on: https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes\n- Download trading apps only of SEBI registered Trading Members from App Store or Google. Verify the details of the apps on: https://investor.sebi.gov.in/Investor-support.html\n- Transfer funds only to registered client bank accounts of the stockbroker. Verify the bank accounts on: https://enit.nseindia.com/MemDirWeb/form/tradingMemberLocator_beta.jsp\n- Starting October 1st, 2025, SEBI has introduced Structured UPI mechanism with features like thumbs-up inside a green triangle & SEBI check before making payment to any SEBI registered intermediary. This feature facilitates you to make payments only to SEBI registered intermediaries.(abc.brk\\@validbank)\n- Report any fraudulent activity to [www.cybercrime.gov.in](http://www.cybercrime.gov.in) or call 1930. For investor support call 1800 266 0050.",
+      "token_count_estimate": 336,
+      "page_start": 31,
+      "page_end": 31,
+      "section_path": [
+        "HOW CAN YOU PROTECT YOURSELF?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HOW CAN YOU PROTECT YOURSELF?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 31,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00061",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT\n\nOne wrong UPI payment can wipe out your savings. SEBI has introduced validated UPI handles & SEBI check functionality for brokers, mutual funds & other intermediaries.\n\n**CLICK TO PLAY**\n\nphoto: SEBI vs SCAM awareness video frame with a smartphone in the foreground, SEBI | NSE logo, #SEBIvsSCAM, and moneycontrol logo\n\nlogo: NSE IPFT",
+      "token_count_estimate": 88,
+      "page_start": 32,
+      "page_end": 33,
+      "section_path": [
+        "HOW CAN YOU PROTECT YOURSELF?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HOW CAN YOU PROTECT YOURSELF?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00062",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "icon: person fishing on a smartphone screen",
+      "token_count_estimate": 11,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00063",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Targeted attacks on C-suite executives and senior leadership to gain access to sensitive information\n\nicon: hand holding a smartphone with a yellow envelope",
+      "token_count_estimate": 39,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Whaling"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Whaling",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00064",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SMS and voice call scams exploiting trust to extract sensitive information or credentials\n\nicon: computer monitor",
+      "token_count_estimate": 29,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Smishing & Vishing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Smishing & Vishing",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00065",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Malicious software that encrypts critical data, demanding payment for restoration of access\n\nicon: person in a hoodie using a laptop",
+      "token_count_estimate": 33,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Ransomware"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Ransomware",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00066",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Cyber criminals / Hackers access employees financial accounts through weak passwords, social engineering, or system vulnerabilities.\n\nicon: person with a computer showing a checkmark",
+      "token_count_estimate": 46,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Account Takeover (ATO)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Account Takeover (ATO)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00067",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Attackers manipulate individuals into divulging confidential information or performing actions that compromise security, such as transferring funds or providing sensitive data.\n\nicon: person with a laptop and a phishing email",
+      "token_count_estimate": 57,
+      "page_start": 33,
+      "page_end": 33,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Social Engineering"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Social Engineering",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 17,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00068",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Deceptive emails designed to steal credentials, deploy malware, or trick employees into fraudulent transfers\n\nlogo: NSE IPFT",
+      "token_count_estimate": 31,
+      "page_start": 33,
+      "page_end": 34,
+      "section_path": [
+        "EMERGING THREATS IN CAPITAL MARKETS",
+        "Phishing Attacks"
+      ],
+      "section_path_details": [
+        {
+          "heading": "EMERGING THREATS IN CAPITAL MARKETS",
+          "original_level": 1
+        },
+        {
+          "heading": "Phishing Attacks",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 33,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00069",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "**Trading in financial contracts like derivatives requires expertise**\n\nicon: person standing next to a computer monitor showing a financial chart and a piggy bank\n\n**Understand the risks and only then trade in derivatives**\n\nicon: person walking past a bar chart with warning signs\n\n**Similarly, trade in options only if you have relevant trading experience and high-risk tolerance**\n\nicon: person pushing a large red block\n\n**Different investment avenues carry varying levels of risk and expertise. Choose your strategy after careful deliberation**\n\nicon: person sitting at a desk with charts and a laptop\n\nicon: person on a laptop with a headset\n\n**In case of any issues / concerns, contact your Stockbroker. If you are not satisfied or do not receive any response, contact the Exchange on  or 1800 266 0050**\n\nlogo: NSE IPFT",
+      "token_count_estimate": 207,
+      "page_start": 34,
+      "page_end": 35,
+      "section_path": [
+        "Due Diligence while Trading in F&O"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Due Diligence while Trading in F&O",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00070",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- SEBI mandates intermediaries to follow Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) guidelines.\n- Investor Responsibilities & Protections\n- Investors must undergo Client Due Diligence (CDD) including identity verification, beneficial ownership disclosure, update personal and financial information regularly with intermediaries.\n- Avoid anonymous or fictitious accounts. High-risk clients (e.g., PEPs, NGOs, foreign investors) require enhanced scrutiny/due diligence.\n- Investors should be aware of the risks and cooperate with intermediaries during onboarding and transactions.\n- Investors must provide accurate and complete KYC documents.\n- Transactions are monitored for suspicious activity; STRs (Suspicious Transaction Reports) may be filed without investor notification.\n- SEBI ensures confidentiality and protection of investor data under AML/CFT framework.",
+      "token_count_estimate": 223,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "AML & CFT GUIDELINES IN SECURITIES MARKET"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AML & CFT GUIDELINES IN SECURITIES MARKET",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00071",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "image: AML & CFT in the Securities Market — Investor’s Perspective\n\nlogo: NSE IPFT",
+      "token_count_estimate": 21,
+      "page_start": 35,
+      "page_end": 36,
+      "section_path": [
+        "AML & CFT GUIDELINES IN SECURITIES MARKET"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AML & CFT GUIDELINES IN SECURITIES MARKET",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00072",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Investors now have easier access to various fixed-income instruments through the online bond platforms.\n- Investors must understand the underlying features, risks, and costs associated with such investments.\n- YTM is not a guaranteed return—it can fluctuate based on factors such as changes in market interest rates, liquidity conditions, time to maturity, and the creditworthiness of the issuer.\n- Coupon rate refers to the fixed annual interest paid by the issuer which provides regular income. Payments are not risk-free and dependent on the financial health and credit reliability of the issuer. Bond prices and yields have an inverse relationship\n- Before investing through any online bond platform, investors must take into account several important factors such as checking the bond’s credit rating, the issuer’s track record in timely repayments, the liquidity of the instrument, settlement timelines, and the tax implications of the investment.\n- Investors are urged to exercise caution and avoid transacting on unregistered online bond platforms. Investors should verify the registration status of the OBPPs prior to transacting, and deal only with SEBI-registered entities, in order to safeguard their interests.\n- SEBI website: https://www.sebi.gov.in/online-bond-platform-providers.html",
+      "token_count_estimate": 326,
+      "page_start": 36,
+      "page_end": 36,
+      "section_path": [
+        "ONLINE BOND PLATFORMS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ONLINE BOND PLATFORMS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00073",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "ONLINE BOND PLATFORMS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ONLINE BOND PLATFORMS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00074",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "With an aim to enhance access and facilitate resolution of investor complaints, Common Investor Service Centres have been operationalised across the country. To find a CISC near you, click here:\n\nhttps://www.nseindia.com/contact/investor-services-centre\n\nlogo: NSE",
+      "token_count_estimate": 66,
+      "page_start": 37,
+      "page_end": 37,
+      "section_path": [
+        "COMMON INVESTOR SERVICE CENTRES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON INVESTOR SERVICE CENTRES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00075",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "A mission to empower every Indian in their investment journey\n\n**37 Common Investor Service Centers Pan India**\n\nmap: Map of India with 37 location pins marking Common Investor Service Centre sites across the country\n\nlogo: NSE IPFT\n\nlogo: SEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nlogo: NISM\n\nNational Institute of Securities Markets\n\nA Capacity Building Initiative of SEBI",
+      "token_count_estimate": 103,
+      "page_start": 37,
+      "page_end": 38,
+      "section_path": [
+        "COMMON INVESTOR SERVICE CENTRES",
+        "Common Investor Service Centres"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON INVESTOR SERVICE CENTRES",
+          "original_level": 1
+        },
+        {
+          "heading": "Common Investor Service Centres",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 37,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00076",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "Available in Hindi and English languages\n\nphoto: hands using a laptop with certificate and award graphics\n\n**FREE**\n**(Study Material and No Exam Fee)**",
+      "token_count_estimate": 38,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "SEBI- Investor Awareness Test"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00077",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- **To create Investor awareness and education in securities markets**\n- **To scale up securities market related knowledge among the investing public**\n- **To develop right attitude/behavior when investing in the market**",
+      "token_count_estimate": 56,
+      "page_start": 38,
+      "page_end": 38,
+      "section_path": [
+        "SEBI- Investor Awareness Test",
+        "Exam Objectives:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Exam Objectives:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 12,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00078",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SCAN FOR REGISTRATION\n\nlogo: NSE IPFT",
+      "token_count_estimate": 10,
+      "page_start": 38,
+      "page_end": 39,
+      "section_path": [
+        "SEBI- Investor Awareness Test",
+        "Exam Objectives:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Exam Objectives:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00079",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "SEBI | Investor Awareness - Login and Registration\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saa₹thi App**\n\nicon: user profile User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: books with dollar sign Resources and Educational Videos designed to increase investor awareness.\n\nicon: megaphone Unbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass Reliable and essential insights into the securities market.\n\nicon: clock Vital for young investors, who are at the beginning of their financial journey\n\nicon: calculator Access a range of Financial Tools and Calculators,\n\nicon: medical cross Do your Financial Health Check-up,\n\n*Empower yourself in the world of investing*\n\nlogo: SEBI Saa₹thi Investor Education\n\ncode: SEBI app download\n\ncode: SEBI app download\n\nscreenshot: smartphone showing Money Matters: Let's Understand\n\nscreenshot: smartphone showing Welcome to Saarthi A guide for financial well-being\n\nscreenshot: smartphone showing SIP Calculator\n\nimage: PARTNER WITH SEBI Become a SMART (Securities Market Trainer) conduct investor education programmes Securities Market Trainer\n\nlogo: SEBI\n\nlogo: NSE IPFT",
+      "token_count_estimate": 315,
+      "page_start": 39,
+      "page_end": 40,
+      "section_path": [
+        "Saa₹thi App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Saa₹thi App",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00080",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: SCORES Redressal Process Flow diagram",
+      "token_count_estimate": 13,
+      "page_start": 40,
+      "page_end": 40,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00081",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"1\"]\n    B[\"2\"]\n    C[\"3\"]\n    D[\"4\"]\n    E[\"5\"]\n    F[\"Investor\"]\n    G[\"Lodge Complaint\"]\n    H[\"Entity to submit Action Taken Report Within 21 calendar Days\"]\n    I[\"Designated Body To submit Action Taken Report Within 10 calendar Days\"]\n    J[\"SEBI\"]\n    K[\"Online Dispute Resolution\"]\n    A --> B\n    B -- \"Auto Assign to Entity\" --> C\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E\n    E -.-> K\n    K -.-> E\n    A -.-> K\n    K -.-> A\n```",
+      "token_count_estimate": 177,
+      "page_start": 40,
+      "page_end": 40,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00082",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00083",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "The SMART ODR Portal – Securities Market Approach for Resolution Through ODR Portal, has been established by the 7 Market Infrastructure Institutions together with ODR Institutions to help investors access efficient dispute resolution fully online.\n\nFollow the steps below to resolve a dispute.",
+      "token_count_estimate": 74,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00084",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "list",
+      "content": "- Register on SMART ODR Portal: Click on Create Account to register on the platform.\n- FILE A NEW DISPUTE: Click on File a New Dispute to begin.\n- Select Intermediary: Select the Intermediary against whom you wish to file a dispute.\n- Select Category: Select the relevant Categories for your dispute.\n- Enter Dispute Details: Fill details of the dispute and attach relevant files or documents.\n- Track Resolution Progress: Once your dispute is filed, track progress easily under the Dispute Timeline.",
+      "token_count_estimate": 125,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00085",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE IPFT",
+      "token_count_estimate": 4,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00086",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Investor Awareness Series",
+      "token_count_estimate": 11,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "INVESTOR AWARENESS SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "INVESTOR AWARENESS SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00087",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Investing Demystified Series",
+      "token_count_estimate": 12,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "INVESTING DEMYSTIFIED SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "INVESTING DEMYSTIFIED SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00088",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Parsi Café Series",
+      "token_count_estimate": 9,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "PARSI CAFÉ SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "PARSI CAFÉ SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00089",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Father & Son Series",
+      "token_count_estimate": 10,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "FATHER & SON SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "FATHER & SON SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00090",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Podcast – Shashakt Niveshak",
+      "token_count_estimate": 12,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "PODCAST – SHASHAKT NIVESHAK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "PODCAST – SHASHAKT NIVESHAK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00091",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Money Minded Malini\n\nlogo: NSE IPFT\n\nicon: Facebook logo **NSE India**\n\nicon: Instagram logo **@nseindia**\n\nicon: YouTube logo **NSE India**\n\nicon: X logo **@NSEIndia**\n\nicon: LinkedIn logo **NSE India**\n\ncode: YouTube channel subscription QR code\n\nSubscribe to our YouTube channel to get regular updates on the capital market.\n\nlogo: NSE IPFT",
+      "token_count_estimate": 91,
+      "page_start": 42,
+      "page_end": 44,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "MONEY MINDED MALINI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "MONEY MINDED MALINI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "samriddhi-active-investing-english:00092",
+      "document_id": "samriddhi-active-investing-english",
+      "source_pdf": "samriddhi-active-investing-english.pdf",
+      "chunk_type": "prose",
+      "content": "code: NSE Investor Awareness Program QR code\n\n**NSE Investor Awareness Program**\n\nSoch kar\n\nSamajh kar\n\nInvest kar\n\nicon: traffic light with marigold flower",
+      "token_count_estimate": 39,
+      "page_start": 44,
+      "page_end": 44,
+      "section_path": [
+        "FEEDBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FEEDBACK",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 2,
+      "item_index": 3,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 2 'Bar height' expects numeric, got 'Shortest' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, chart] but no table/form"
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 14,
+      "item_index": 8,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 15,
+      "item_index": 13,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 16,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 17,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 19,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 33,
+      "item_index": 21,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 2,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 8,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 14,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 18,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 34,
+      "item_index": 19,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 14,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 15,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 16,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 17,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 18,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 42,
+      "item_index": 19,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 43,
+      "item_index": 9,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 44,
+      "item_index": 10,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

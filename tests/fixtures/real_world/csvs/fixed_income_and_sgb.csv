@@ -1,0 +1,5 @@
+Asset Type,Description,Instrument,Account Ref,Principal or Units,Interest Rate (%),Start Date,Maturity Date,Current Value (INR),Status
+FD,Fixed Deposit,ABC Bank Retail FD,FD-00X184,250000,7.10,2024-12-10,2027-12-10,"2,85,000.00",Active
+FD,Fixed Deposit,XYZ Bank Cumulative FD,FD-00X295,150000,6.75,2025-03-01,2028-03-01,"1,62,000.00",Active
+Govt Security,Sovereign Gold Bond,SGBSEP31II-GB,DEMAT-00X721,20,,2023-09-20,2031-09-20,"1,24,000.00",Active
+Equity,Liquid ETF / unallocated cash parking,LIQUIDBEES,DEMAT-00X721,150,,2026-05-14,,"15,000.00",Active

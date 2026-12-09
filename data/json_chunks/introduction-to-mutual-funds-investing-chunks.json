@@ -1,0 +1,2438 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "introduction-to-mutual-funds-investing",
+    "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+    "source_job_id": "pjb-ehn9wrcua2ucebgq57wk86glwp1q",
+    "source_page_count": 25,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 62,
+  "chunks": [
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00001",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India\n\nphoto: SEBI headquarters building with Indian flag flying in front",
+      "token_count_estimate": 45,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 1,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00002",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Information contained in this presentation is as on January 15, 2024.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market.\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to **** .",
+      "token_count_estimate": 140,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00003",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00004",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- ➤ What is a Mutual Fund ?\n- ➤ Structure of Mutual Fund\n- ➤ What is an Asset Management Company (AMC)?\n- ➤ How does a Mutual Fund Work?\n- ➤ Classification of Mutual Funds\n- ➤ Based on Structure\n- ➤ Based on Investment Objective\n- ➤ Investment Portfolio\n- ➤ Risk vs Return\n- ➤ Categorization of Mutual Funds\n- ➤ How to invest in Mutual Funds?\n- ➤ Centralized KYC\n- ➤ Mutual Fund investment procedure\n- ➤ Investment Modes in Mutual Funds\n- ➤ Mutual Funds\n- ➤ Plans – Growth vs Dividend Options\n- ➤ How to check information about the Mutual Funds (Offer Document)?\n- ➤ Risk-o-Meter\n- ➤ Mutual fund investment on behalf of minor and nomination details",
+      "token_count_estimate": 162,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00005",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nCommon pool of funds contributed by investors and invested in accordance to the objectives.\n\nInvestments are held in a trust of which the investors alone are the joint beneficial owners.\n\nTrustees oversee the management by investment manager.",
+      "token_count_estimate": 64,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "What is a Mutual Fund (MF)?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is a Mutual Fund (MF)?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00006",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nflow_chart: Mutual Fund structure diagram",
+      "token_count_estimate": 14,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Structure of Mutual Fund"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Structure of Mutual Fund",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00007",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Sponsors\"]\n    B[\"Trustees\"]\n    C[\"Mutual Fund\"]\n    D[\"Investors\"]\n    E[\"Asset Management Company\"]\n    F[\"Custodian\"]\n    G[\"Agents/Distributors\"]\n    H[\"Bankers\"]\n    I[\"Fund Accountants\"]\n    J[\"Registrar & Transfer Agency\"]\n    A -.->|Execute a Trust Deed to form a trust| B\n    B --> C\n    C  D\n    C  E\n    E  F\n    E --> G\n    E --> H\n    E --> I\n    E --> J\n```",
+      "token_count_estimate": 125,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Structure of Mutual Fund"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Structure of Mutual Fund",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00008",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "What is an Asset Management Company (AMC)?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is an Asset Management Company (AMC)?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00009",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Investment manager of the mutual fund.\n- Appointed by the trustees, with SEBI approval.\n- Trustees and AMC enter into an investment management agreement.\n- Required to invest seed capital of 1% of amount raised subject to a maximum of Rs.50 lakh in all open-ended schemes.\n- Should have a net worth of at least Rs.50 crore at all times.\n- At least 50% of members of the board of an AMC have to be independent.\n- AMC of one mutual fund cannot be an AMC or trustee of another fund.\n- AMCs cannot engage in any business other than that of financial advisory and investment management",
+      "token_count_estimate": 146,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "What is an Asset Management Company (AMC)?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What is an Asset Management Company (AMC)?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00010",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI\n\nflow_chart: Mutual fund process diagram",
+      "token_count_estimate": 13,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "How does a Mutual Fund Work?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How does a Mutual Fund Work?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00011",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"INVESTORS\"]\n    B[\"FUND MANAGER\"]\n    C[\"STOCKS / SECURITIES\"]\n    D[\"RETURNS\"]\n    A -- \"Pool their money\" --> B\n    B -- \"Invest in\" --> C\n    C -- \"Helps generate\" --> D\n    D -- \"Delivered to\" --> A\n```",
+      "token_count_estimate": 81,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "How does a Mutual Fund Work?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How does a Mutual Fund Work?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00012",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Pool of investors money.\n- Invested according to pre-specified investment objectives.\n- Benefits accrue to those that contribute to this pool.\n- There is thus mutuality in the contribution and the benefit.\n- Hence the name ‘**mutual**’ fund.",
+      "token_count_estimate": 61,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "How does a Mutual Fund Work?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How does a Mutual Fund Work?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00013",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Classification of Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification of Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00014",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\ngraph TD\n    Root[\"Classification of Mutual Funds\"]\n    \n    Root --> B1[\"Based on Structure\"]\n    Root --> B2[\"Based on Investment Objective\"]\n    Root --> B3[\"Based on Investment Style\"]\n\n    B1 --> B1_1[\"Open Ended Funds\"]\n    B1 --> B1_2[\"Closed Ended Funds\"]\n    B1 --> B1_3[\"Interval Funds\"]\n\n    B2 --> B2_1[\"Debt Funds\"]\n    B2 --> B2_2[\"Equity Funds\"]\n    B2 --> B2_3[\"Hybrid Funds\"]\n\n    B3 --> B3_1[\"Passive Funds\"]\n    B3 --> B3_2[\"Active Funds\"]\n```",
+      "token_count_estimate": 146,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Classification of Mutual Funds",
+        "Classification of Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification of Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Classification of Mutual Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00015",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Classification ~ Based on Structure"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Structure",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00016",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- No fixed maturity date.\n- Accept continuous sale and re-purchase requests.\n- Transactions are NAV-based.\n- Unit capital is not fixed.",
+      "token_count_estimate": 34,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Classification ~ Based on Structure",
+        "Open Ended Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Structure",
+          "original_level": 1
+        },
+        {
+          "heading": "Open Ended Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00017",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Run for a specific period.\n- Offered in an NFO but are closed for further purchases after NFO.\n- Unit capital is kept constant.",
+      "token_count_estimate": 33,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Classification ~ Based on Structure",
+        "Closed Ended Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Structure",
+          "original_level": 1
+        },
+        {
+          "heading": "Closed Ended Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00018",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Variant of closed-ended funds.\n- Becomes open-ended at specific intervals.\n- Have to be mandatorily listed.",
+      "token_count_estimate": 28,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Classification ~ Based on Structure",
+        "Interval Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Structure",
+          "original_level": 1
+        },
+        {
+          "heading": "Interval Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00019",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Classification ~ Based on Investment Objective"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Objective",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00020",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Invest in short and long term debt instruments.\n- Aim to provide regular income.",
+      "token_count_estimate": 21,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Classification ~ Based on Investment Objective",
+        "Debt Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Objective",
+          "original_level": 1
+        },
+        {
+          "heading": "Debt Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00021",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Invest in equity securities.\n- Aim to provide growth and capital appreciation over long term.",
+      "token_count_estimate": 24,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Classification ~ Based on Investment Objective",
+        "Equity Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Objective",
+          "original_level": 1
+        },
+        {
+          "heading": "Equity Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00022",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Invest in a combination of equity & debt securities\n- Proportion of equity and debt may vary.\n- Aim to provide for both income and capital appreciation.",
+      "token_count_estimate": 39,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Classification ~ Based on Investment Objective",
+        "Hybrid Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Objective",
+          "original_level": 1
+        },
+        {
+          "heading": "Hybrid Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00023",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Classification ~ Based on Investment Style"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Style",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00024",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Replicate a market index.\n- Invest in same securities and in same proportion as that of index.\n- No active selection of any stock / sector.\n- Expenses are lower.\n- Portfolio is modified every time index composition changes.",
+      "token_count_estimate": 57,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Classification ~ Based on Investment Style",
+        "Passive Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Style",
+          "original_level": 1
+        },
+        {
+          "heading": "Passive Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00025",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Invests in securities and sectors that may offer a better return than the index.\n- Actively manage the allocation to market securities and cash.\n- May perform better or worse than the market index.\n- Incur a higher cost than passive funds.",
+      "token_count_estimate": 61,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Classification ~ Based on Investment Style",
+        "Active Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Classification ~ Based on Investment Style",
+          "original_level": 1
+        },
+        {
+          "heading": "Active Funds",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00026",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Categorization of Mutual Fund Schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Categorization of Mutual Fund Schemes",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00027",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- To ensure uniformity in characteristics of similar type of schemes launched by different mutual funds.\n- Helps investors to evaluate different options available before making informed decision to invest.",
+      "token_count_estimate": 52,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Categorization of Mutual Fund Schemes",
+        "Categorization of open-end mutual funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Categorization of Mutual Fund Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Categorization of open-end mutual funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00028",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    C[\"Categorization of Mutual Fund Schemes\"]\n    H[\"Hybrid Schemes\"]\n    D[\"Debt Schemes\"]\n    ES[\"Equity Schemes\"]\n    SO[\"Solution oriented Schemes (Retirement Funds, Children’s Funds)\"]\n    O[\"Other Schemes (Index Funds, ETFs, Fund of Funds)\"]\n    C --- H\n    C --- D\n    C --- ES\n    C --- SO\n    C --- O\n```",
+      "token_count_estimate": 99,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Categorization of Mutual Fund Schemes",
+        "Categorization of open-end mutual funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Categorization of Mutual Fund Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Categorization of open-end mutual funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00029",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "icon: chess king and queen\n\nicon: hand placing a coin on a calculator and coins\n\nicon: person with clock\n\nicon: person with chart and pie\n\nicon: hierarchy chart",
+      "token_count_estimate": 40,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Categorization of Mutual Fund Schemes",
+        "Categorization of open-end mutual funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Categorization of Mutual Fund Schemes",
+          "original_level": 1
+        },
+        {
+          "heading": "Categorization of open-end mutual funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00030",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI\n\nVia Physical Mutual Fund Application Form\n\nVia Online Mode (Website of Mutual Fund)\n\nVia Mobile App of Mutual Fund\n\nVia AMFI Registered Mutual Fund Distributor (using physical form / online / mobile app)",
+      "token_count_estimate": 54,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to invest in Mutual Funds?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in Mutual Funds?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00031",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Centralized KYC (C-KYC) in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Centralized KYC (C-KYC) in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00032",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- KYC registration is centralized through **KYC Registration Agencies (KRAs)** registered with SEBI.\n- Each investor to undergo KYC process **only once in securities market** and details would be shared with other intermediaries by the KRAs.\n- Standard Account Opening form (AOF) has 2 parts:\n  - **Part I** : Basic and uniform KYC details of the investor\n  - **Part II** : Additional KYC information as may be sought separately by the Mutual Fund",
+      "token_count_estimate": 112,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Centralized KYC (C-KYC) in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Centralized KYC (C-KYC) in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00033",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nIndicate whether you are a First Time Investor/ Existing Investor.\n\n↓\n\nVisit official website of KRA and check whether you are KYC compliant or not.\nYou must submit this KYC status.\n\n↓\n\nProvide your details like name, address, etc.\n\n↓\n\nSubmit Bank account details and copy of “Cancelled Cheque”.\n\n↓\n\nOnce documents are accepted by Mutual Fund Company, you may start making investment.",
+      "token_count_estimate": 99,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Mutual Funds investment procedure"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mutual Funds investment procedure",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 15,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00034",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Investment Modes in Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00035",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- One time investment.\n- Usually, large sum of money is invested in one go.\n- Investor faces risk of volatility in markets.",
+      "token_count_estimate": 31,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Investment Modes in Mutual Funds",
+        "Lump-sum Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Lump-sum Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00036",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Staggered Investment.\n- Period of commitment - 6 months, 1 / 3 / 5 years.\n- Specific intervals - monthly, quarterly, half-yearly.\n- Made on specific dates e.g. 1st, 5th, 10th, 15th of every month.",
+      "token_count_estimate": 51,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Investment Modes in Mutual Funds",
+        "Systematic Investment Plan (SIP)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Systematic Investment Plan (SIP)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00037",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Investment Modes in Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00038",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Directly offered by fund house.\n- No involvement of third party agents – brokers or distributors.\n- No commissions and brokerage.\n- Have low Expense ratio (because of no commissions).\n- Have high NAV.\n- Return is higher due to a lower expense ratio",
+      "token_count_estimate": 63,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Investment Modes in Mutual Funds",
+        "Direct Mutual Fund"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Direct Mutual Fund",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00039",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Bought through an intermediary.\n- Intermediaries can be brokers, advisors or distributors.\n- Commissions and brokerage paid.\n- High Expense ratio as there are commissions to pay.\n- Low NAV.\n- Return is lower due to a higher expense ratio",
+      "token_count_estimate": 60,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "Investment Modes in Mutual Funds",
+        "Regular Mutual Fund"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investment Modes in Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Regular Mutual Fund",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00040",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "MF Plans – Growth vs Dividend Options"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MF Plans – Growth vs Dividend Options",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00041",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Gains made in portfolio are retained and reflected in NAV.\n- Realized profit/loss is treated as capital gains or loss.\n- No increase or decrease in number of units, except if units are purchased or sold, by the investor.",
+      "token_count_estimate": 56,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "MF Plans – Growth vs Dividend Options",
+        "Growth Option"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MF Plans – Growth vs Dividend Options",
+          "original_level": 1
+        },
+        {
+          "heading": "Growth Option",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00042",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Fund declares dividend from realized profits.\n- Amount and frequency varies and depends upon distributable surplus.\n- NAV falls after dividend payout to the extent of dividend paid.",
+      "token_count_estimate": 46,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "MF Plans – Growth vs Dividend Options",
+        "Dividend Payout Option"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MF Plans – Growth vs Dividend Options",
+          "original_level": 1
+        },
+        {
+          "heading": "Dividend Payout Option",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00043",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Dividend is re-invested in same scheme by buying additional units at ex-dividend NAV.\n- Number of units standing to the credit of the investor, increases each time a dividend is declared, and reinvested back into the scheme.",
+      "token_count_estimate": 57,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "MF Plans – Growth vs Dividend Options",
+        "Dividend Reinvestment Option"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MF Plans – Growth vs Dividend Options",
+          "original_level": 1
+        },
+        {
+          "heading": "Dividend Reinvestment Option",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00044",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to check information about MFs (Offer Document)?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to check information about MFs (Offer Document)?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00045",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Contains generic and statutory information of mutual fund.\n- Contains financial information of mutual fund.\n- Lays down rights of investor.\n- Other additional information.",
+      "token_count_estimate": 44,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to check information about MFs (Offer Document)?",
+        "Statement of additional information (SAI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to check information about MFs (Offer Document)?",
+          "original_level": 1
+        },
+        {
+          "heading": "Statement of additional information (SAI)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00046",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Scheme type (open or closed end).\n- Investment objective.\n- Asset allocation.\n- Investment strategies.\n- Terms with regard to liquidity.\n- Fees and expenses.\n- Other information relating to the scheme.",
+      "token_count_estimate": 51,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to check information about MFs (Offer Document)?",
+        "Scheme information document (SID)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to check information about MFs (Offer Document)?",
+          "original_level": 1
+        },
+        {
+          "heading": "Scheme information document (SID)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00047",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00048",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "table",
+      "content": "| Risk Level      | Description     |\n| --------------- | --------------- |\n| LOW             | LOW             |\n| LOW to MODERATE | LOW to MODERATE |\n| MODERATE        | MODERATE        |\n| MODERATELY HIGH | MODERATELY HIGH |\n| HIGH            | HIGH            |\n| VERY HIGH       | VERY HIGH       |",
+      "token_count_estimate": 77,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "6 levels of risk for MF schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "6 levels of risk for MF schemes",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "Risk Level",
+          "Description"
+        ],
+        [
+          "LOW",
+          "LOW"
+        ],
+        [
+          "LOW to MODERATE",
+          "LOW to MODERATE"
+        ],
+        [
+          "MODERATE",
+          "MODERATE"
+        ],
+        [
+          "MODERATELY HIGH",
+          "MODERATELY HIGH"
+        ],
+        [
+          "HIGH",
+          "HIGH"
+        ],
+        [
+          "VERY HIGH",
+          "VERY HIGH"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00049",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "1. Low Risk\n2. Low to Moderate Risk\n3. Moderate Risk\n4. Moderately High Risk\n5. High Risk Very\n6. High Risk",
+      "token_count_estimate": 28,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "6 levels of risk for MF schemes"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "6 levels of risk for MF schemes",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": true,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00050",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "Helps align risk that a fund carries with the risk profile of the investor",
+      "token_count_estimate": 19,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "Importance of Risk-o-meter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "Importance of Risk-o-meter",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.95
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00051",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "Volatile, High Risk",
+      "token_count_estimate": 5,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "Importance of Risk-o-meter",
+        "Equity as Asset Class:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "Importance of Risk-o-meter",
+          "original_level": 2
+        },
+        {
+          "heading": "Equity as Asset Class:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.95
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00052",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "Stable, Low Risk",
+      "token_count_estimate": 4,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "Importance of Risk-o-meter",
+        "Debt as Asset Class:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "Importance of Risk-o-meter",
+          "original_level": 2
+        },
+        {
+          "heading": "Debt as Asset Class:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.94
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00053",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "Moderate; Risk depends on allocation and concentration\n\nlogo: SEBI",
+      "token_count_estimate": 17,
+      "page_start": 20,
+      "page_end": 21,
+      "section_path": [
+        "Risk-o-Meter and its importance",
+        "Importance of Risk-o-meter",
+        "Hybrid as Asset Class:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk-o-Meter and its importance",
+          "original_level": 1
+        },
+        {
+          "heading": "Importance of Risk-o-meter",
+          "original_level": 2
+        },
+        {
+          "heading": "Hybrid as Asset Class:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00054",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Investor to get two options regarding nomination\n  - ❖ To provide nomination in the prescribed form up to three person along with their percentage\n  - ❖ Opting out of nomination through prescribed declaration form\n- **Last date for submission of ‘choice of nomination’ for Demat Accounts and Mutual Fund Folios is June 30, 2024**\n- Applicable for opening new Demat account and trading accounts on or after October 01, 2021\n- Applicable for investor subscribing to mutual fund units on or after October 01, 2022.\n- For existing unit holder, AMC shall provide an option to submit\n  - ❖ In case of physical option, the form shall carry the wet signature\n  - ❖ In case of online option, AMC shall validate the form using e-Sign Or through two factor authentication (2FA)",
+      "token_count_estimate": 192,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Nomination for Trading/Demat/Mutual Fund Units"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Nomination for Trading/Demat/Mutual Fund Units",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00055",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Payment on behalf of minor shall be from",
+      "token_count_estimate": 14,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Mutual Fund investment by Minor"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mutual Fund investment by Minor",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00056",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Bank Account of the minor\n- Joint account of the minor with the guardian",
+      "token_count_estimate": 19,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Mutual Fund investment by Minor"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mutual Fund investment by Minor",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00057",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "❖ KYC process to be completed upon attaining the status of major",
+      "token_count_estimate": 16,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Mutual Fund investment by Minor"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mutual Fund investment by Minor",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00058",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n**https://investor.sebi.gov.in**\n\nicon: hand holding a coin with a dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: stack of books\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with a dollar sign and heartbeat line\n\nEvaluate your Financial Health with the easy check.\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**",
+      "token_count_estimate": 146,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "New SEBI Investor Website"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00059",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "*Empower yourself in the world of investing*\n\nscreenshot: SEBI investor website on a computer monitor\n\ncode: QR code to visit the SEBI investor website\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\nphoto: laptop, smartphone and tablet showing the SEBI investor website",
+      "token_count_estimate": 71,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "New SEBI Investor Website",
+        "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        },
+        {
+          "heading": "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 18,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00060",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nphoto: SEBI glass building with flag",
+      "token_count_estimate": 12,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00061",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "list",
+      "content": "- Please visit :\n  - **[www.sebi.gov.in/](http://www.sebi.gov.in/)**\n  - **https://investor.sebi.gov.in/**\n  - **SaaR̩thi App** logo: App Store logo: Google Play\n- Redressal of Grievances : **[www.scores.gov.in/](http://www.scores.gov.in/)**\n- Toll-free Helpline Numbers :",
+      "token_count_estimate": 107,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-mutual-funds-investing:00062",
+      "document_id": "introduction-to-mutual-funds-investing",
+      "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+      "chunk_type": "prose",
+      "content": "icon: telephone **1800 266 7575**\n\n***Helplines are available in 8 Languages***: **English, Hindi, Bengali, Gujarati,** **Marathi, Kannada, Telugu and Tamil**\n\nicon: telephone **1800 22 7575** [***9:00 am - 06:00 pm***] on all days except declared holidays]\n\nlogo: SBI",
+      "token_count_estimate": 83,
+      "page_start": 24,
+      "page_end": 25,
+      "section_path": [
+        "For Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "For Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 20,
+      "item_index": 3,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ]
+    }
+  ]
+}

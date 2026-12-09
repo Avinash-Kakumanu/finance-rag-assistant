@@ -1,0 +1,2700 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-46mgt9seccqny236at6ouevjceny",
+    "created_at": "2026-12-07T20:40:34.832870Z",
+    "updated_at": "2026-12-07T20:40:40.021251Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "mutual-funds-for-intermediate.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 72.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "logo: SEBI\n\n# **MUTUAL FUNDS: INTERMEDIATE**",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "logo: SEBI\n\n# **KNOW YOUR FUNDS**",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "# **EQUITY FUNDS**\n\nInvests in equities and equity related instruments of companies\n\nSeeking long term growth, but volatile in the short term\n\nSuitable for investors with higher risk appetite and longer investment horizon\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "# **EQUITY FUNDS**\n\n<table><tr><td>Multi Cap Fund*</td><td>At least 65% investment in equity &#x26; equity related instruments</td></tr><tr><td>Large Cap Fund</td><td>At least 80% investment in large cap stocks</td></tr><tr><td>Large &#x26; Mid Cap Fund</td><td>At least 35% investment in large cap stocks and 35% in mid cap stocks</td></tr><tr><td>Mid Cap Fund</td><td>At least 65% investment in mid cap stocks</td></tr><tr><td>Small Cap Fund</td><td>At least 65% investment in small cap stocks</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "# **EQUITY FUNDS**\n\n<table><tr><td>Dividend Yield Fund</td><td>Predominantly invest in dividend yielding stocks, with at least 65% in stocks</td></tr><tr><td>Value Fund</td><td>Value investment strategy, with at least 65% in stocks</td></tr><tr><td>Contra Fund</td><td>Scheme follows contrarian investment strategy with at least 65% in stocks</td></tr><tr><td>Focused Fund</td><td>Focused on the number of stocks (maximum 30) with at least 65% in equity &#x26; equity related instruments</td></tr><tr><td>Sectoral/ Thematic Fund</td><td>At least 80% investment in stocks of a particular sector/ theme</td></tr><tr><td>ELSS</td><td>At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "# **EQUITY LINKED SAVINGS SCHEME**\n## **(ELSS)**\n\n<table><tr><td>Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C</td></tr><tr><td>Invests predominantly in equity</td></tr><tr><td>Shortest lock-in period of 3 years as compared to other tax saving options</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "# **DEBT FUNDS**\n\n<table><tr><td>Invest in different types of fixed income securities</td></tr><tr><td>Aims to earn interest income and capital appreciation</td></tr><tr><td>Suitable for investors seeking income at moderate risk</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "# **DEBT FUNDS**\n\n<table><tr><td>Overnight Fund</td><td>Overnight securities having maturity of 1 day</td></tr><tr><td>Liquid Fund</td><td>Debt and money market securities with maturity of upto 91 days only</td></tr><tr><td>Ultra Short Duration Fund</td><td>Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months</td></tr><tr><td>Low Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration portfolio between 6 months- 12 months</td></tr><tr><td>Money Market Fund</td><td>Investment in Money Market instruments having maturity upto 1 Year</td></tr><tr><td>Short Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **DEBT FUNDS**\n\n<table><tr><td>Medium Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years</td></tr><tr><td>Medium to Long Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years</td></tr><tr><td>Long Duration Fund</td><td>Investment in Debt &#x26; Money Market Instruments with Macaulay duration of the portfolio greater than 7 years</td></tr><tr><td>Dynamic Bond</td><td>Investment across duration</td></tr><tr><td>Corporate Bond Fund</td><td>Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds</td></tr><tr><td>Credit Risk Fund</td><td>Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "# **DEBT FUNDS**\n\n<table><tr><td>Banking and PSU Fund</td><td>Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds</td></tr><tr><td>Gilt Fund</td><td>Minimum 80% in G-secs, across maturity</td></tr><tr><td>Gilt Fund with 10 year constant Duration</td><td>Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years</td></tr><tr><td>Floater Fund</td><td>Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives)</td></tr></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "# **HYBRID FUNDS**\n\nInvest in a mix of equities and debt\n\nGain from a healthy dose of equities but the debt portion fortifies them against any downturn\n\nIdeal for investors who are looking for a mixture of safety, income and modest capital appreciation\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "# **HYBRID FUNDS**\n\n<table><tr><td>Conservative Hybrid Fund</td><td>10% to 25% investment in equity &#x26; equity related instruments; and 75% to 90% in Debt instruments</td></tr><tr><td>Balanced Hybrid Fund</td><td>40% to 60% investment in equity &#x26; equity related instruments; and 40% to 60% in Debt instruments</td></tr><tr><td>Aggressive Hybrid Fund</td><td>65% to 80% investment in equity &#x26; equity related instruments; and 20% to 35% in Debt instruments</td></tr><tr><td>Dynamic Asset Allocation or Balanced Advantage</td><td>Investment in equity/ debt that is managed dynamically (0% to 100% in equity &#x26; equity related instruments; and 0% to 100% in Debt instruments)</td></tr><tr><td>Multi Asset Allocation</td><td>Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class</td></tr><tr><td>Arbitrage Fund</td><td>Scheme following arbitrage strategy, with minimum 65% investment in equity &#x26; equity related instruments</td></tr><tr><td>Equity Savings</td><td>Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)</td></tr></table>",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "# **SOLUTION ORIENTED & OTHER SCHEMES**\n\n<table><tr><td>Retirement Funds</td><td>Lock-in for at least 5 years or till retirement age whichever is earlier</td></tr><tr><td>Children’s Funds</td><td>Lock-in for at least 5 years or till the child attains age of majority whichever is earlier</td></tr><tr><td>Index Funds/ ETFs</td><td>Minimum 95% investment in securities of a particular index</td></tr><tr><td>Fund of Funds (Overseas/ Domestic)</td><td>Minimum 95% investment in the underlying fund</td></tr></table>",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "# **INDEX FUNDS**\n\nPortfolio replicates the index\n\nAims to provide returns in line with index\n\nSuitable for investors seeking returns similar to index\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **INDEX FUNDS**\n\n- Index funds create a portfolio that mirrors a market index like Nifty 50 or Sensex\n- The securities included in the portfolio and their weights are the same as that in the index\n- The fund offers the same return and risk represented by the index it tracks\n- The fees that an index fund can charge is capped at 1.5%\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "# **EXCHANGE TRADED FUNDS (ETFs)**\n\n- ETFs is a basket of assets that tracks an index, a commodity or bonds like Nifty 50, gold and so on\n- However, unlike a regular mutual funds, ETFs trade like a common stock on a stock exchange\n- The trading price of ETFS keeps on changing\n- ETFs simply replicate the performance of the underlying index\n- You need a demat account to buy and sell ETFs\n- ETFs may be bought and sold in real time throughout the trading day. In traditional mutual funds, investors cannot buy and sell at real time\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "markdown": "# **GOLD EXCHANGE TRADED FUNDS**\n\n- Gold ETF is an open ended scheme which invest pure physical gold bullion of 99.5 per cent purity\n\n- Gold ETFs issue units against gold held in the portfolio. Each unit represents a defined weight in gold, typically one gram\n\n- The price of gold ETF unit moves in line with the domestic price of gold\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "markdown": "# **INTERNATIONAL FUNDS**\n\n- International funds enable investments in markets outside India\n- International equity funds may also hold some of their portfolios in Indian equity or debt\n- They can hold some portion of the portfolio in money market instruments to manage liquidity\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "markdown": "# **FUND OF FUNDS (FOF)**\n\n- Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds\n- Its portfolio contains units of different underlying mutual fund scheme in which the FoF has invested\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "markdown": "# **UNDERSTANDING PASSIVES**\n\nlogo: SEBI\n\n<table>\n  <thead>\n    <tr>\n      <th>Features</th>\n      <th>Index Funds</th>\n      <th>Index ETF</th>\n    </tr>\n    <tr>\n      <th>Minimum\nInvestment</th>\n      <th>Rs 5,000 (usually)</th>\n      <th>Each unit is dependent on the value of the index</th>\n    </tr>\n    <tr>\n      <th>NAV</th>\n      <th>End of the day</th>\n      <th>Real time basis</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Expense Ratio</td>\n      <td>Usually between 0.3% to 1.5%</td>\n      <td>Usually between 0.3% to 1%</td>\n    </tr>\n    <tr>\n      <td>Investments</td>\n      <td>The fund house buys and sells the\nunits at all times</td>\n      <td>In the initial offer, fund house sells the units .Later, units\nare bought and sold on the exchange</td>\n    </tr>\n    <tr>\n      <td>SIP</td>\n      <td>Yes</td>\n      <td>No</td>\n    </tr>\n    <tr>\n      <td>Demat A/c</td>\n      <td>Not Required</td>\n      <td>Required</td>\n    </tr>\n  </tbody>\n</table>",
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "markdown": "# **RISK RETURN HIERARCHY**\n\n<table><thead><tr><th>Asset</th><th>Risks (Low to High)</th><th>Returns (Low to High)</th></tr></thead><tbody><tr><th>Liquid Funds</th><td>Low</td><td>High</td></tr><tr><th>Overnight Funds</th><td>Low</td><td>High</td></tr><tr><th>Funds</th><td>Low</td><td>High</td></tr><tr><th>Ultra Short Term Funds</th><td>Mid</td><td>High</td></tr><tr><th>Short Term Funds</th><td>Mid</td><td>High</td></tr><tr><th>Gilt &#x26; Bond Funds</th><td>Mid</td><td>High</td></tr><tr><th>Debt-oriented Hybrid</th><td>High</td><td>High</td></tr><tr><th>Debt-oriented Hybrid</th><td>High</td><td>High</td></tr></tbody></table>\n\n<table><thead><tr><th>Asset</th><th>Risks (Low to High)</th><th>Returns (Low to High)</th></tr></thead><tbody><tr><th>Equity Savings Funds</th><td>Low</td><td>High</td></tr><tr><th>Equity-oriented Hybrid</th><td>Low</td><td>High</td></tr><tr><th>Large Cap Funds</th><td>Mid</td><td>High</td></tr><tr><th>Diversified Funds</th><td>Mid</td><td>High</td></tr><tr><th>Mid Cap Funds</th><td>High</td><td>High</td></tr><tr><th>Sectoral funds</th><td>High</td><td>High</td></tr></tbody></table>\n\nlogo: SEBI wordmark",
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "markdown": "# **CONCEPT OF RISKOMETER**\n\n- Low – liquid funds and ultra-short term bond funds having average maturity of less than 90 days\n- Moderately low – short to medium term funds having average maturity between 91 days and 3 years\n- Moderate- income funds and gilt funds having average maturity of over 3 years; arbitrage funds and debt oriented hybrid funds having up to 20% exposure to equity components in the portfolio\n- Moderately high- diversified equity funds, balanced funds, indexed ETF and gold ETF\n- High- international funds and sectoral ETF\n- Very High - sectoral funds/thematic funds\n\ndrawing: Riskometer gauge showing Low, Medium, and High risk levels",
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "markdown": "# **TO SUM UP**\n\n- Equity funds invest in share of companies. It is ideal only if you have long investment horizon\n- Debt funds give exposure to fixed income securities across maturities\n- Hybrid funds invest in a mix of equity and debt\n- Index funds and ETFs replicate index like BSE Sensex and Nifty50\n- Riskometer indicates risk level of a mutual fund scheme\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 24,
+        "markdown": "logo: SEBI\n\n# **THANK YOU!**",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 225.66,
+                "h": 239.84,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **MUTUAL FUNDS: INTERMEDIATE**",
+            "bbox": [
+              {
+                "x": 264.96,
+                "y": 351.72,
+                "w": 908.64,
+                "h": 38.44,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "MUTUAL FUNDS: INTERMEDIATE"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 613.44,
+                "y": 54.27,
+                "w": 213.12,
+                "h": 92.34,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **KNOW YOUR FUNDS**",
+            "bbox": [
+              {
+                "x": 429.12,
+                "y": 351.72,
+                "w": 578.1,
+                "h": 38.44,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "KNOW YOUR FUNDS"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **EQUITY FUNDS**",
+            "bbox": [
+              {
+                "x": 565.28,
+                "y": 88.57,
+                "w": 311.73,
+                "h": 34.85,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "EQUITY FUNDS"
+          },
+          {
+            "type": "text",
+            "md": "Invests in equities and equity related instruments of companies",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 295.84,
+                "w": 725.35,
+                "h": 21.35,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 62,
+                "label": "text"
+              }
+            ],
+            "value": "Invests in equities and equity related instruments of companies"
+          },
+          {
+            "type": "text",
+            "md": "Seeking long term growth, but volatile in the short term",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 377.03,
+                "w": 637.54,
+                "h": 21.35,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 55,
+                "label": "text"
+              }
+            ],
+            "value": "Seeking long term growth, but volatile in the short term"
+          },
+          {
+            "type": "text",
+            "md": "Suitable for investors with higher risk appetite and longer investment horizon",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 452.2,
+                "w": 830.21,
+                "h": 48.04,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 77,
+                "label": "text"
+              }
+            ],
+            "value": "Suitable for investors with higher risk appetite and longer investment horizon"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **EQUITY FUNDS**",
+            "bbox": [
+              {
+                "x": 565.28,
+                "y": 81.74,
+                "w": 311.79,
+                "h": 34.87,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "EQUITY FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Multi Cap Fund\\*     | At least 65% investment in equity & equity related instruments        |\n| -------------------- | --------------------------------------------------------------------- |\n| Large Cap Fund       | At least 80% investment in large cap stocks                           |\n| Large & Mid Cap Fund | At least 35% investment in large cap stocks and 35% in mid cap stocks |\n| Mid Cap Fund         | At least 65% investment in mid cap stocks                             |\n| Small Cap Fund       | At least 65% investment in small cap stocks                           |",
+            "bbox": [
+              {
+                "x": 247.68,
+                "y": 211.41,
+                "w": 943.2,
+                "h": 446.31,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 580,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Multi Cap Fund*",
+                "At least 65% investment in equity & equity related instruments"
+              ],
+              [
+                "Large Cap Fund",
+                "At least 80% investment in large cap stocks"
+              ],
+              [
+                "Large & Mid Cap Fund",
+                "At least 35% investment in large cap stocks and 35% in mid cap stocks"
+              ],
+              [
+                "Mid Cap Fund",
+                "At least 65% investment in mid cap stocks"
+              ],
+              [
+                "Small Cap Fund",
+                "At least 65% investment in small cap stocks"
+              ]
+            ],
+            "html": "<table><tr><td>Multi Cap Fund*</td><td>At least 65% investment in equity &#x26; equity related instruments</td></tr><tr><td>Large Cap Fund</td><td>At least 80% investment in large cap stocks</td></tr><tr><td>Large &#x26; Mid Cap Fund</td><td>At least 35% investment in large cap stocks and 35% in mid cap stocks</td></tr><tr><td>Mid Cap Fund</td><td>At least 65% investment in mid cap stocks</td></tr><tr><td>Small Cap Fund</td><td>At least 65% investment in small cap stocks</td></tr></table>",
+            "csv": "\"Multi Cap Fund*\",\"At least 65% investment in equity & equity related instruments\"\n\"Large Cap Fund\",\"At least 80% investment in large cap stocks\"\n\"Large & Mid Cap Fund\",\"At least 35% investment in large cap stocks and 35% in mid cap stocks\"\n\"Mid Cap Fund\",\"At least 65% investment in mid cap stocks\"\n\"Small Cap Fund\",\"At least 65% investment in small cap stocks\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **EQUITY FUNDS**",
+            "bbox": [
+              {
+                "x": 565.28,
+                "y": 56.58,
+                "w": 311.73,
+                "h": 34.85,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "EQUITY FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Dividend Yield Fund     | Predominantly invest in dividend yielding stocks, with at least 65% in stocks                                |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------ |\n| Value Fund              | Value investment strategy, with at least 65% in stocks                                                       |\n| Contra Fund             | Scheme follows contrarian investment strategy with at least 65% in stocks                                    |\n| Focused Fund            | Focused on the number of stocks (maximum 30) with at least 65% in equity & equity related instruments        |\n| Sectoral/ Thematic Fund | At least 80% investment in stocks of a particular sector/ theme                                              |\n| ELSS                    | At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance |",
+            "bbox": [
+              {
+                "x": 158.4,
+                "y": 135.27,
+                "w": 1123.2,
+                "h": 563.76,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 971,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Dividend Yield Fund",
+                "Predominantly invest in dividend yielding stocks, with at least 65% in stocks"
+              ],
+              [
+                "Value Fund",
+                "Value investment strategy, with at least 65% in stocks"
+              ],
+              [
+                "Contra Fund",
+                "Scheme follows contrarian investment strategy with at least 65% in stocks"
+              ],
+              [
+                "Focused Fund",
+                "Focused on the number of stocks (maximum 30) with at least 65% in equity & equity related instruments"
+              ],
+              [
+                "Sectoral/ Thematic Fund",
+                "At least 80% investment in stocks of a particular sector/ theme"
+              ],
+              [
+                "ELSS",
+                "At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance"
+              ]
+            ],
+            "html": "<table><tr><td>Dividend Yield Fund</td><td>Predominantly invest in dividend yielding stocks, with at least 65% in stocks</td></tr><tr><td>Value Fund</td><td>Value investment strategy, with at least 65% in stocks</td></tr><tr><td>Contra Fund</td><td>Scheme follows contrarian investment strategy with at least 65% in stocks</td></tr><tr><td>Focused Fund</td><td>Focused on the number of stocks (maximum 30) with at least 65% in equity &#x26; equity related instruments</td></tr><tr><td>Sectoral/ Thematic Fund</td><td>At least 80% investment in stocks of a particular sector/ theme</td></tr><tr><td>ELSS</td><td>At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance</td></tr></table>",
+            "csv": "\"Dividend Yield Fund\",\"Predominantly invest in dividend yielding stocks, with at least 65% in stocks\"\n\"Value Fund\",\"Value investment strategy, with at least 65% in stocks\"\n\"Contra Fund\",\"Scheme follows contrarian investment strategy with at least 65% in stocks\"\n\"Focused Fund\",\"Focused on the number of stocks (maximum 30) with at least 65% in equity & equity related instruments\"\n\"Sectoral/ Thematic Fund\",\"At least 80% investment in stocks of a particular sector/ theme\"\n\"ELSS\",\"At least 80% in stocks in accordance with Equity Linked Saving Scheme, 2005, notified by Ministry of Finance\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **EQUITY LINKED SAVINGS SCHEME**",
+            "bbox": [
+              {
+                "x": 364.98,
+                "y": 81.74,
+                "w": 711.67,
+                "h": 34.87,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "EQUITY LINKED SAVINGS SCHEME"
+          },
+          {
+            "type": "heading",
+            "md": "## **(ELSS)**",
+            "bbox": [
+              {
+                "x": 676.51,
+                "y": 136.62,
+                "w": 86.66,
+                "h": 37.36,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "(ELSS)"
+          },
+          {
+            "type": "table",
+            "md": "| Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C           |\n| -------------------------------------------------------------------------- |\n| Invests predominantly in equity                                            |\n| Shortest lock-in period of 3 years as compared to other tax saving options |",
+            "bbox": [
+              {
+                "x": 287.31,
+                "y": 314.63,
+                "w": 835.71,
+                "h": 183.87,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 314,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C"
+              ],
+              [
+                "Invests predominantly in equity"
+              ],
+              [
+                "Shortest lock-in period of 3 years as compared to other tax saving options"
+              ]
+            ],
+            "html": "<table><tr><td>Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C</td></tr><tr><td>Invests predominantly in equity</td></tr><tr><td>Shortest lock-in period of 3 years as compared to other tax saving options</td></tr></table>",
+            "csv": "\"Deduction from taxable income of upto Rs. 1,50,000 under Sec 80C\"\n\"Invests predominantly in equity\"\n\"Shortest lock-in period of 3 years as compared to other tax saving options\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DEBT FUNDS**",
+            "bbox": [
+              {
+                "x": 586.16,
+                "y": 81.74,
+                "w": 270.01,
+                "h": 28.91,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "DEBT FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Invest in different types of fixed income securities   |\n| ------------------------------------------------------ |\n| Aims to earn interest income and capital appreciation  |\n| Suitable for investors seeking income at moderate risk |",
+            "bbox": [
+              {
+                "x": 286.45,
+                "y": 314.63,
+                "w": 620.51,
+                "h": 183.87,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 234,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Invest in different types of fixed income securities"
+              ],
+              [
+                "Aims to earn interest income and capital appreciation"
+              ],
+              [
+                "Suitable for investors seeking income at moderate risk"
+              ]
+            ],
+            "html": "<table><tr><td>Invest in different types of fixed income securities</td></tr><tr><td>Aims to earn interest income and capital appreciation</td></tr><tr><td>Suitable for investors seeking income at moderate risk</td></tr></table>",
+            "csv": "\"Invest in different types of fixed income securities\"\n\"Aims to earn interest income and capital appreciation\"\n\"Suitable for investors seeking income at moderate risk\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DEBT FUNDS**",
+            "bbox": [
+              {
+                "x": 586.16,
+                "y": 56.58,
+                "w": 269.93,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "DEBT FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Overnight Fund            | Overnight securities having maturity of 1 day                                                                  |\n| ------------------------- | -------------------------------------------------------------------------------------------------------------- |\n| Liquid Fund               | Debt and money market securities with maturity of upto 91 days only                                            |\n| Ultra Short Duration Fund | Debt & Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months            |\n| Low Duration Fund         | Investment in Debt & Money Market instruments with Macaulay duration portfolio between 6 months- 12 months     |\n| Money Market Fund         | Investment in Money Market instruments having maturity upto 1 Year                                             |\n| Short Duration Fund       | Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years |",
+            "bbox": [
+              {
+                "x": 191.52,
+                "y": 120.69,
+                "w": 1058.4,
+                "h": 582.39,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 999,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Overnight Fund",
+                "Overnight securities having maturity of 1 day"
+              ],
+              [
+                "Liquid Fund",
+                "Debt and money market securities with maturity of upto 91 days only"
+              ],
+              [
+                "Ultra Short Duration Fund",
+                "Debt & Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months"
+              ],
+              [
+                "Low Duration Fund",
+                "Investment in Debt & Money Market instruments with Macaulay duration portfolio between 6 months- 12 months"
+              ],
+              [
+                "Money Market Fund",
+                "Investment in Money Market instruments having maturity upto 1 Year"
+              ],
+              [
+                "Short Duration Fund",
+                "Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years"
+              ]
+            ],
+            "html": "<table><tr><td>Overnight Fund</td><td>Overnight securities having maturity of 1 day</td></tr><tr><td>Liquid Fund</td><td>Debt and money market securities with maturity of upto 91 days only</td></tr><tr><td>Ultra Short Duration Fund</td><td>Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months</td></tr><tr><td>Low Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration portfolio between 6 months- 12 months</td></tr><tr><td>Money Market Fund</td><td>Investment in Money Market instruments having maturity upto 1 Year</td></tr><tr><td>Short Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years</td></tr></table>",
+            "csv": "\"Overnight Fund\",\"Overnight securities having maturity of 1 day\"\n\"Liquid Fund\",\"Debt and money market securities with maturity of upto 91 days only\"\n\"Ultra Short Duration Fund\",\"Debt & Money Market instruments with Macaulay duration of the portfolio between 3 months - 6 months\"\n\"Low Duration Fund\",\"Investment in Debt & Money Market instruments with Macaulay duration portfolio between 6 months- 12 months\"\n\"Money Market Fund\",\"Investment in Money Market instruments having maturity upto 1 Year\"\n\"Short Duration Fund\",\"Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 1 year - 3 years\"",
+            "parse_concerns": [
+              {
+                "type": "header_value_type_mismatch",
+                "details": "col 1 'Overnight securities having maturity of 1 day' expects datetime, got 'Debt and money market securities with maturity of ...' in row 1"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.94,
+                "w": 136.8,
+                "h": 59.94,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DEBT FUNDS**",
+            "bbox": [
+              {
+                "x": 586.16,
+                "y": 56.58,
+                "w": 269.93,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "DEBT FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Medium Duration Fund         | Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years |\n| ---------------------------- | ----------------------------------------------------------------------------------------------------------- |\n| Medium to Long Duration Fund | Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years   |\n| Long Duration Fund           | Investment in Debt & Money Market Instruments with Macaulay duration of the portfolio greater than 7 years  |\n| Dynamic Bond                 | Investment across duration                                                                                  |\n| Corporate Bond Fund          | Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds                       |\n| Credit Risk Fund             | Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds                       |",
+            "bbox": [
+              {
+                "x": 191.52,
+                "y": 120.69,
+                "w": 1056.96,
+                "h": 582.39,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 999,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Medium Duration Fund",
+                "Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years"
+              ],
+              [
+                "Medium to Long Duration Fund",
+                "Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years"
+              ],
+              [
+                "Long Duration Fund",
+                "Investment in Debt & Money Market Instruments with Macaulay duration of the portfolio greater than 7 years"
+              ],
+              [
+                "Dynamic Bond",
+                "Investment across duration"
+              ],
+              [
+                "Corporate Bond Fund",
+                "Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds"
+              ],
+              [
+                "Credit Risk Fund",
+                "Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds"
+              ]
+            ],
+            "html": "<table><tr><td>Medium Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years</td></tr><tr><td>Medium to Long Duration Fund</td><td>Investment in Debt &#x26; Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years</td></tr><tr><td>Long Duration Fund</td><td>Investment in Debt &#x26; Money Market Instruments with Macaulay duration of the portfolio greater than 7 years</td></tr><tr><td>Dynamic Bond</td><td>Investment across duration</td></tr><tr><td>Corporate Bond Fund</td><td>Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds</td></tr><tr><td>Credit Risk Fund</td><td>Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds</td></tr></table>",
+            "csv": "\"Medium Duration Fund\",\"Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years\"\n\"Medium to Long Duration Fund\",\"Investment in Debt & Money Market instruments with Macaulay duration of the portfolio between 4 - 7 years\"\n\"Long Duration Fund\",\"Investment in Debt & Money Market Instruments with Macaulay duration of the portfolio greater than 7 years\"\n\"Dynamic Bond\",\"Investment across duration\"\n\"Corporate Bond Fund\",\"Minimum 80% investment in corporate bonds only in AA+ and above rated corporate bonds\"\n\"Credit Risk Fund\",\"Minimum 65% investment in corporate bonds, only in AA and below rated corporate bonds\"",
+            "parse_concerns": [
+              {
+                "type": "header_value_type_mismatch",
+                "details": "col 1 'Investment in Debt & Money Market instruments with Macaulay duration of portfolio between 3 years - 4 years' expects datetime, got 'Investment in Debt & Money Market instruments with...' in row 1"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1229.76,
+                "y": 707.94,
+                "w": 136.8,
+                "h": 59.94,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DEBT FUNDS**",
+            "bbox": [
+              {
+                "x": 586.16,
+                "y": 81.74,
+                "w": 270.01,
+                "h": 28.91,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "DEBT FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Banking and PSU Fund                     | Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds                   |\n| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |\n| Gilt Fund                                | Minimum 80% in G-secs, across maturity                                                                                                    |\n| Gilt Fund with 10 year constant Duration | Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years                                              |\n| Floater Fund                             | Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives) |",
+            "bbox": [
+              {
+                "x": 190.08,
+                "y": 181.44,
+                "w": 1058.4,
+                "h": 446.31,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 923,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Banking and PSU Fund",
+                "Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds"
+              ],
+              [
+                "Gilt Fund",
+                "Minimum 80% in G-secs, across maturity"
+              ],
+              [
+                "Gilt Fund with 10 year constant Duration",
+                "Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years"
+              ],
+              [
+                "Floater Fund",
+                "Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives)"
+              ]
+            ],
+            "html": "<table><tr><td>Banking and PSU Fund</td><td>Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds</td></tr><tr><td>Gilt Fund</td><td>Minimum 80% in G-secs, across maturity</td></tr><tr><td>Gilt Fund with 10 year constant Duration</td><td>Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years</td></tr><tr><td>Floater Fund</td><td>Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives)</td></tr></table>",
+            "csv": "\"Banking and PSU Fund\",\"Minimum 80% in Debt instruments of banks, Public Sector Undertakings, Public Financial Institutions and Municipal Bonds\"\n\"Gilt Fund\",\"Minimum 80% in G-secs, across maturity\"\n\"Gilt Fund with 10 year constant Duration\",\"Minimum 80% in G-secs, such that the Macaulay duration of the portfolio is equal to 10 years\"\n\"Floater Fund\",\"Minimum 65% in floating rate instruments (including fixed rate instruments converted to floating rate exposures using swaps/ derivatives)\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **HYBRID FUNDS**",
+            "bbox": [
+              {
+                "x": 561.06,
+                "y": 97.84,
+                "w": 320.32,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "HYBRID FUNDS"
+          },
+          {
+            "type": "text",
+            "md": "Invest in a mix of equities and debt",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 314.56,
+                "w": 399.79,
+                "h": 21.19,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 35,
+                "label": "text"
+              }
+            ],
+            "value": "Invest in a mix of equities and debt"
+          },
+          {
+            "type": "text",
+            "md": "Gain from a healthy dose of equities but the debt portion fortifies them against any downturn",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 389.64,
+                "w": 808.21,
+                "h": 52.34,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 92,
+                "label": "text"
+              }
+            ],
+            "value": "Gain from a healthy dose of equities but the debt portion fortifies them against any downturn"
+          },
+          {
+            "type": "text",
+            "md": "Ideal for investors who are looking for a mixture of safety, income and modest capital appreciation",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 489.76,
+                "w": 793.32,
+                "h": 52.15,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 98,
+                "label": "text"
+              }
+            ],
+            "value": "Ideal for investors who are looking for a mixture of safety, income and modest capital appreciation"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **HYBRID FUNDS**",
+            "bbox": [
+              {
+                "x": 561.06,
+                "y": 18.18,
+                "w": 320.32,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "HYBRID FUNDS"
+          },
+          {
+            "type": "table",
+            "md": "| Conservative Hybrid Fund                       | 10% to 25% investment in equity & equity related instruments; and 75% to 90% in Debt instruments                                               |\n| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |\n| Balanced Hybrid Fund                           | 40% to 60% investment in equity & equity related instruments; and 40% to 60% in Debt instruments                                               |\n| Aggressive Hybrid Fund                         | 65% to 80% investment in equity & equity related instruments; and 20% to 35% in Debt instruments                                               |\n| Dynamic Asset Allocation or Balanced Advantage | Investment in equity/ debt that is managed dynamically (0% to 100% in equity & equity related instruments; and 0% to 100% in Debt instruments) |\n| Multi Asset Allocation                         | Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class                                           |\n| Arbitrage Fund                                 | Scheme following arbitrage strategy, with minimum 65% investment in equity & equity related instruments                                        |\n| Equity Savings                                 | Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)      |",
+            "bbox": [
+              {
+                "x": 64.8,
+                "y": 68.04,
+                "w": 1308.96,
+                "h": 709.56,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 1566,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Conservative Hybrid Fund",
+                "10% to 25% investment in equity & equity related instruments; and 75% to 90% in Debt instruments"
+              ],
+              [
+                "Balanced Hybrid Fund",
+                "40% to 60% investment in equity & equity related instruments; and 40% to 60% in Debt instruments"
+              ],
+              [
+                "Aggressive Hybrid Fund",
+                "65% to 80% investment in equity & equity related instruments; and 20% to 35% in Debt instruments"
+              ],
+              [
+                "Dynamic Asset Allocation or Balanced Advantage",
+                "Investment in equity/ debt that is managed dynamically (0% to 100% in equity & equity related instruments; and 0% to 100% in Debt instruments)"
+              ],
+              [
+                "Multi Asset Allocation",
+                "Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class"
+              ],
+              [
+                "Arbitrage Fund",
+                "Scheme following arbitrage strategy, with minimum 65% investment in equity & equity related instruments"
+              ],
+              [
+                "Equity Savings",
+                "Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)"
+              ]
+            ],
+            "html": "<table><tr><td>Conservative Hybrid Fund</td><td>10% to 25% investment in equity &#x26; equity related instruments; and 75% to 90% in Debt instruments</td></tr><tr><td>Balanced Hybrid Fund</td><td>40% to 60% investment in equity &#x26; equity related instruments; and 40% to 60% in Debt instruments</td></tr><tr><td>Aggressive Hybrid Fund</td><td>65% to 80% investment in equity &#x26; equity related instruments; and 20% to 35% in Debt instruments</td></tr><tr><td>Dynamic Asset Allocation or Balanced Advantage</td><td>Investment in equity/ debt that is managed dynamically (0% to 100% in equity &#x26; equity related instruments; and 0% to 100% in Debt instruments)</td></tr><tr><td>Multi Asset Allocation</td><td>Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class</td></tr><tr><td>Arbitrage Fund</td><td>Scheme following arbitrage strategy, with minimum 65% investment in equity &#x26; equity related instruments</td></tr><tr><td>Equity Savings</td><td>Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)</td></tr></table>",
+            "csv": "\"Conservative Hybrid Fund\",\"10% to 25% investment in equity & equity related instruments; and 75% to 90% in Debt instruments\"\n\"Balanced Hybrid Fund\",\"40% to 60% investment in equity & equity related instruments; and 40% to 60% in Debt instruments\"\n\"Aggressive Hybrid Fund\",\"65% to 80% investment in equity & equity related instruments; and 20% to 35% in Debt instruments\"\n\"Dynamic Asset Allocation or Balanced Advantage\",\"Investment in equity/ debt that is managed dynamically (0% to 100% in equity & equity related instruments; and 0% to 100% in Debt instruments)\"\n\"Multi Asset Allocation\",\"Investment in at least 3 asset classes with a minimum allocation of at least 10% in each asset class\"\n\"Arbitrage Fund\",\"Scheme following arbitrage strategy, with minimum 65% investment in equity & equity related instruments\"\n\"Equity Savings\",\"Equity and equity related instruments (min.65%); Debt instruments (min.10%) and Derivatives (min. for hedging to be specified in the SID)\""
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SOLUTION ORIENTED & OTHER SCHEMES**",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 88.57,
+                "w": 868.32,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SOLUTION ORIENTED & OTHER SCHEMES"
+          },
+          {
+            "type": "table",
+            "md": "| Retirement Funds                   | Lock-in for at least 5 years or till retirement age whichever is earlier                    |\n| ---------------------------------- | ------------------------------------------------------------------------------------------- |\n| Children’s Funds                   | Lock-in for at least 5 years or till the child attains age of majority whichever is earlier |\n| Index Funds/ ETFs                  | Minimum 95% investment in securities of a particular index                                  |\n| Fund of Funds (Overseas/ Domestic) | Minimum 95% investment in the underlying fund                                               |",
+            "bbox": [
+              {
+                "x": 201.6,
+                "y": 227.61,
+                "w": 1035.36,
+                "h": 417.96,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 663,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Retirement Funds",
+                "Lock-in for at least 5 years or till retirement age whichever is earlier"
+              ],
+              [
+                "Children’s Funds",
+                "Lock-in for at least 5 years or till the child attains age of majority whichever is earlier"
+              ],
+              [
+                "Index Funds/ ETFs",
+                "Minimum 95% investment in securities of a particular index"
+              ],
+              [
+                "Fund of Funds (Overseas/ Domestic)",
+                "Minimum 95% investment in the underlying fund"
+              ]
+            ],
+            "html": "<table><tr><td>Retirement Funds</td><td>Lock-in for at least 5 years or till retirement age whichever is earlier</td></tr><tr><td>Children’s Funds</td><td>Lock-in for at least 5 years or till the child attains age of majority whichever is earlier</td></tr><tr><td>Index Funds/ ETFs</td><td>Minimum 95% investment in securities of a particular index</td></tr><tr><td>Fund of Funds (Overseas/ Domestic)</td><td>Minimum 95% investment in the underlying fund</td></tr></table>",
+            "csv": "\"Retirement Funds\",\"Lock-in for at least 5 years or till retirement age whichever is earlier\"\n\"Children’s Funds\",\"Lock-in for at least 5 years or till the child attains age of majority whichever is earlier\"\n\"Index Funds/ ETFs\",\"Minimum 95% investment in securities of a particular index\"\n\"Fund of Funds (Overseas/ Domestic)\",\"Minimum 95% investment in the underlying fund\"",
+            "parse_concerns": [
+              {
+                "type": "header_value_type_mismatch",
+                "details": "col 1 'Lock-in for at least 5 years or till retirement age whichever is earlier' expects datetime, got 'Lock-in for at least 5 years or till the child att...' in row 1"
+              }
+            ]
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **INDEX FUNDS**",
+            "bbox": [
+              {
+                "x": 576.92,
+                "y": 97.84,
+                "w": 288.55,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "INDEX FUNDS"
+          },
+          {
+            "type": "text",
+            "md": "Portfolio replicates the index",
+            "bbox": [
+              {
+                "x": 288.6,
+                "y": 314.63,
+                "w": 327.72,
+                "h": 21.19,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "text"
+              }
+            ],
+            "value": "Portfolio replicates the index"
+          },
+          {
+            "type": "text",
+            "md": "Aims to provide returns in line with index",
+            "bbox": [
+              {
+                "x": 283.68,
+                "y": 395.9,
+                "w": 473.76,
+                "h": 21.19,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "text"
+              }
+            ],
+            "value": "Aims to provide returns in line with index"
+          },
+          {
+            "type": "text",
+            "md": "Suitable for investors seeking returns similar to index",
+            "bbox": [
+              {
+                "x": 285.12,
+                "y": 477.16,
+                "w": 606.68,
+                "h": 21.34,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 54,
+                "label": "text"
+              }
+            ],
+            "value": "Suitable for investors seeking returns similar to index"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **INDEX FUNDS**",
+            "bbox": [
+              {
+                "x": 576.92,
+                "y": 88.57,
+                "w": 288.67,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "INDEX FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Index funds create a portfolio that mirrors a market index like Nifty 50 or Sensex\n* The securities included in the portfolio and their weights are the same as that in the index\n* The fund offers the same return and risk represented by the index it tracks\n* The fees that an index fund can charge is capped at 1.5%",
+            "bbox": [
+              {
+                "x": 211.68,
+                "y": 201.14,
+                "w": 1031.04,
+                "h": 334.73,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Index funds create a portfolio that mirrors a market index like Nifty 50 or Sensex",
+                "bbox": [
+                  {
+                    "x": 213.12,
+                    "y": 201.14,
+                    "w": 1029.6,
+                    "h": 73.92,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 81,
+                    "label": "text"
+                  }
+                ],
+                "value": "Index funds create a portfolio that mirrors a market index like Nifty 50 or Sensex"
+              },
+              {
+                "type": "text",
+                "md": "The securities included in the portfolio and their weights are the same as that in the index",
+                "bbox": [
+                  {
+                    "x": 213.12,
+                    "y": 303.16,
+                    "w": 989.7,
+                    "h": 73.86,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 91,
+                    "label": "text"
+                  }
+                ],
+                "value": "The securities included in the portfolio and their weights are the same as that in the index"
+              },
+              {
+                "type": "text",
+                "md": "The fund offers the same return and risk represented by the index it tracks",
+                "bbox": [
+                  {
+                    "x": 211.68,
+                    "y": 405.14,
+                    "w": 1017.79,
+                    "h": 73.91,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 74,
+                    "label": "text"
+                  }
+                ],
+                "value": "The fund offers the same return and risk represented by the index it tracks"
+              },
+              {
+                "type": "text",
+                "md": "The fees that an index fund can charge is capped at 1.5%",
+                "bbox": [
+                  {
+                    "x": 213.12,
+                    "y": 507.19,
+                    "w": 869.1,
+                    "h": 28.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 55,
+                    "label": "text"
+                  }
+                ],
+                "value": "The fees that an index fund can charge is capped at 1.5%"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **EXCHANGE TRADED FUNDS (ETFs)**",
+            "bbox": [
+              {
+                "x": 359.07,
+                "y": 87.37,
+                "w": 723.81,
+                "h": 37.36,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "EXCHANGE TRADED FUNDS (ETFs)"
+          },
+          {
+            "type": "list",
+            "md": "* ETFs is a basket of assets that tracks an index, a commodity or bonds like Nifty 50, gold and so on\n* However, unlike a regular mutual funds, ETFs trade like a common stock on a stock exchange\n* The trading price of ETFS keeps on changing\n* ETFs simply replicate the performance of the underlying index\n* You need a demat account to buy and sell ETFs\n* ETFs may be bought and sold in real time throughout the trading day. In traditional mutual funds, investors cannot buy and sell at real time",
+            "bbox": [
+              {
+                "x": 192.96,
+                "y": 174.72,
+                "w": 1047.92,
+                "h": 410.8,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "ETFs is a basket of assets that tracks an index, a commodity or bonds like Nifty 50, gold and so on",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 174.72,
+                    "w": 1046.48,
+                    "h": 74.74,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 98,
+                    "label": "text"
+                  }
+                ],
+                "value": "ETFs is a basket of assets that tracks an index, a commodity or bonds like Nifty 50, gold and so on"
+              },
+              {
+                "type": "text",
+                "md": "However, unlike a regular mutual funds, ETFs trade like a common stock on a stock exchange",
+                "bbox": [
+                  {
+                    "x": 192.96,
+                    "y": 270.74,
+                    "w": 1042.0,
+                    "h": 74.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 89,
+                    "label": "text"
+                  }
+                ],
+                "value": "However, unlike a regular mutual funds, ETFs trade like a common stock on a stock exchange"
+              },
+              {
+                "type": "text",
+                "md": "The trading price of ETFS keeps on changing",
+                "bbox": [
+                  {
+                    "x": 197.78,
+                    "y": 366.73,
+                    "w": 647.79,
+                    "h": 26.75,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 42,
+                    "label": "text"
+                  }
+                ],
+                "value": "The trading price of ETFS keeps on changing"
+              },
+              {
+                "type": "text",
+                "md": "ETFs simply replicate the performance of the underlying index",
+                "bbox": [
+                  {
+                    "x": 197.78,
+                    "y": 414.77,
+                    "w": 898.06,
+                    "h": 26.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 60,
+                    "label": "text"
+                  }
+                ],
+                "value": "ETFs simply replicate the performance of the underlying index"
+              },
+              {
+                "type": "text",
+                "md": "You need a demat account to buy and sell ETFs",
+                "bbox": [
+                  {
+                    "x": 197.78,
+                    "y": 463.19,
+                    "w": 687.82,
+                    "h": 26.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 44,
+                    "label": "text"
+                  }
+                ],
+                "value": "You need a demat account to buy and sell ETFs"
+              },
+              {
+                "type": "text",
+                "md": "ETFs may be bought and sold in real time throughout the trading day. In traditional mutual funds, investors cannot buy and sell at real time",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 510.77,
+                    "w": 1039.05,
+                    "h": 74.75,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 139,
+                    "label": "text"
+                  }
+                ],
+                "value": "ETFs may be bought and sold in real time throughout the trading day. In traditional mutual funds, investors cannot buy and sell at real time"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1204.0,
+                "y": 602.08,
+                "w": 236.0,
+                "h": 207.92,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **GOLD EXCHANGE TRADED FUNDS**",
+            "bbox": [
+              {
+                "x": 361.99,
+                "y": 88.57,
+                "w": 716.4,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "GOLD EXCHANGE TRADED FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Gold ETF is an open ended scheme which invest pure physical gold bullion of 99.5 per cent purity\n\n* Gold ETFs issue units against gold held in the portfolio. Each unit represents a defined weight in gold, typically one gram\n\n* The price of gold ETF unit moves in line with the domestic price of gold",
+            "bbox": [
+              {
+                "x": 194.4,
+                "y": 235.99,
+                "w": 1069.06,
+                "h": 260.76,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Gold ETF is an open ended scheme which invest pure physical gold bullion of 99.5 per cent purity",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 235.99,
+                    "w": 1069.06,
+                    "h": 65.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 95,
+                    "label": "text"
+                  }
+                ],
+                "value": "Gold ETF is an open ended scheme which invest pure physical gold bullion of 99.5 per cent purity"
+              },
+              {
+                "type": "text",
+                "md": "Gold ETFs issue units against gold held in the portfolio. Each unit represents a defined weight in gold, typically one gram",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 353.01,
+                    "w": 932.24,
+                    "h": 65.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 122,
+                    "label": "text"
+                  }
+                ],
+                "value": "Gold ETFs issue units against gold held in the portfolio. Each unit represents a defined weight in gold, typically one gram"
+              },
+              {
+                "type": "text",
+                "md": "The price of gold ETF unit moves in line with the domestic price of gold",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 470.0,
+                    "w": 1019.21,
+                    "h": 26.75,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 71,
+                    "label": "text"
+                  }
+                ],
+                "value": "The price of gold ETF unit moves in line with the domestic price of gold"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **INTERNATIONAL FUNDS**",
+            "bbox": [
+              {
+                "x": 469.59,
+                "y": 88.57,
+                "w": 502.98,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "INTERNATIONAL FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* International funds enable investments in markets outside India\n* International equity funds may also hold some of their portfolios in Indian equity or debt\n* They can hold some portion of the portfolio in money market instruments to manage liquidity",
+            "bbox": [
+              {
+                "x": 194.4,
+                "y": 202.01,
+                "w": 1058.93,
+                "h": 260.77,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "International funds enable investments in markets outside India",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 202.01,
+                    "w": 923.4,
+                    "h": 21.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 62,
+                    "label": "text"
+                  }
+                ],
+                "value": "International funds enable investments in markets outside India"
+              },
+              {
+                "type": "text",
+                "md": "International equity funds may also hold some of their portfolios in Indian equity or debt",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 280.03,
+                    "w": 1053.51,
+                    "h": 65.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 89,
+                    "label": "text"
+                  }
+                ],
+                "value": "International equity funds may also hold some of their portfolios in Indian equity or debt"
+              },
+              {
+                "type": "text",
+                "md": "They can hold some portion of the portfolio in money market instruments to manage liquidity",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 397.05,
+                    "w": 1058.93,
+                    "h": 65.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 90,
+                    "label": "text"
+                  }
+                ],
+                "value": "They can hold some portion of the portfolio in money market instruments to manage liquidity"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **FUND OF FUNDS (FOF)**",
+            "bbox": [
+              {
+                "x": 480.96,
+                "y": 87.37,
+                "w": 475.2,
+                "h": 37.36,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "FUND OF FUNDS (FOF)"
+          },
+          {
+            "type": "list",
+            "md": "* Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds\n* Its portfolio contains units of different underlying mutual fund scheme in which the FoF has invested",
+            "bbox": [
+              {
+                "x": 192.96,
+                "y": 244.25,
+                "w": 1048.69,
+                "h": 177.33,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds",
+                "bbox": [
+                  {
+                    "x": 194.4,
+                    "y": 244.25,
+                    "w": 1027.95,
+                    "h": 60.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 124,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fund of funds are mutual fund schemes that invest in the units of other schemes of the same mutual fund or other mutual funds"
+              },
+              {
+                "type": "text",
+                "md": "Its portfolio contains units of different underlying mutual fund scheme in which the FoF has invested",
+                "bbox": [
+                  {
+                    "x": 192.96,
+                    "y": 361.24,
+                    "w": 1048.69,
+                    "h": 60.34,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 100,
+                    "label": "text"
+                  }
+                ],
+                "value": "Its portfolio contains units of different underlying mutual fund scheme in which the FoF has invested"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **UNDERSTANDING PASSIVES**",
+            "bbox": [
+              {
+                "x": 426.58,
+                "y": 64.81,
+                "w": 588.77,
+                "h": 28.89,
+                "confidence": 0.612,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "UNDERSTANDING PASSIVES"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 225.66,
+                "h": 239.84,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "table",
+            "md": "| Features<br/>Minimum Investment<br/>NAV | Index Funds<br/>Rs 5,000 (usually)<br/>End of the day | Index ETF<br/>Each unit is dependent on the value of the index<br/>Real time basis                 |\n| --------------------------------------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------- |\n| Expense Ratio                           | Usually between 0.3% to 1.5%                          | Usually between 0.3% to 1%                                                                         |\n| Investments                             | The fund house buys and sells the units at all times  | In the initial offer, fund house sells the units .Later, units are bought and sold on the exchange |\n| SIP                                     | Yes                                                   | No                                                                                                 |\n| Demat A/c                               | Not Required                                          | Required                                                                                           |",
+            "bbox": [
+              {
+                "x": 109.76,
+                "y": 156.32,
+                "w": 1220.48,
+                "h": 497.36,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 1204,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Features<br/>Minimum Investment<br/>NAV",
+                "Index Funds<br/>Rs 5,000 (usually)<br/>End of the day",
+                "Index ETF<br/>Each unit is dependent on the value of the index<br/>Real time basis"
+              ],
+              [
+                "Expense Ratio",
+                "Usually between 0.3% to 1.5%",
+                "Usually between 0.3% to 1%"
+              ],
+              [
+                "Investments",
+                "The fund house buys and sells the units at all times",
+                "In the initial offer, fund house sells the units .Later, units are bought and sold on the exchange"
+              ],
+              [
+                "SIP",
+                "Yes",
+                "No"
+              ],
+              [
+                "Demat A/c",
+                "Not Required",
+                "Required"
+              ]
+            ],
+            "html": "<table>\n  <thead>\n    <tr>\n      <th>Features</th>\n      <th>Index Funds</th>\n      <th>Index ETF</th>\n    </tr>\n    <tr>\n      <th>Minimum\nInvestment</th>\n      <th>Rs 5,000 (usually)</th>\n      <th>Each unit is dependent on the value of the index</th>\n    </tr>\n    <tr>\n      <th>NAV</th>\n      <th>End of the day</th>\n      <th>Real time basis</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Expense Ratio</td>\n      <td>Usually between 0.3% to 1.5%</td>\n      <td>Usually between 0.3% to 1%</td>\n    </tr>\n    <tr>\n      <td>Investments</td>\n      <td>The fund house buys and sells the\nunits at all times</td>\n      <td>In the initial offer, fund house sells the units .Later, units\nare bought and sold on the exchange</td>\n    </tr>\n    <tr>\n      <td>SIP</td>\n      <td>Yes</td>\n      <td>No</td>\n    </tr>\n    <tr>\n      <td>Demat A/c</td>\n      <td>Not Required</td>\n      <td>Required</td>\n    </tr>\n  </tbody>\n</table>",
+            "csv": "\"Features<br/>Minimum Investment<br/>NAV\",\"Index Funds<br/>Rs 5,000 (usually)<br/>End of the day\",\"Index ETF<br/>Each unit is dependent on the value of the index<br/>Real time basis\"\n\"Expense Ratio\",\"Usually between 0.3% to 1.5%\",\"Usually between 0.3% to 1%\"\n\"Investments\",\"The fund house buys and sells the units at all times\",\"In the initial offer, fund house sells the units .Later, units are bought and sold on the exchange\"\n\"SIP\",\"Yes\",\"No\"\n\"Demat A/c\",\"Not Required\",\"Required\""
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **RISK RETURN HIERARCHY**",
+            "bbox": [
+              {
+                "x": 447.84,
+                "y": 62.37,
+                "w": 545.76,
+                "h": 31.59,
+                "confidence": 0.86,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "RISK RETURN HIERARCHY"
+          },
+          {
+            "type": "table",
+            "md": "| Asset                  | Risks (Low to High) | Returns (Low to High) |\n| ---------------------- | ------------------- | --------------------- |\n| Liquid Funds           | Low                 | High                  |\n| Overnight Funds        | Low                 | High                  |\n| Funds                  | Low                 | High                  |\n| Ultra Short Term Funds | Mid                 | High                  |\n| Short Term Funds       | Mid                 | High                  |\n| Gilt & Bond Funds      | Mid                 | High                  |\n| Debt-oriented Hybrid   | High                | High                  |\n| Debt-oriented Hybrid   | High                | High                  |",
+            "bbox": [
+              {
+                "x": 138.24,
+                "y": 187.92,
+                "w": 624.96,
+                "h": 515.16,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 728,
+                "label": "chart"
+              }
+            ],
+            "rows": [
+              [
+                "Asset",
+                "Risks (Low to High)",
+                "Returns (Low to High)"
+              ],
+              [
+                "Liquid Funds",
+                "Low",
+                "High"
+              ],
+              [
+                "Overnight Funds",
+                "Low",
+                "High"
+              ],
+              [
+                "Funds",
+                "Low",
+                "High"
+              ],
+              [
+                "Ultra Short Term Funds",
+                "Mid",
+                "High"
+              ],
+              [
+                "Short Term Funds",
+                "Mid",
+                "High"
+              ],
+              [
+                "Gilt & Bond Funds",
+                "Mid",
+                "High"
+              ],
+              [
+                "Debt-oriented Hybrid",
+                "High",
+                "High"
+              ],
+              [
+                "Debt-oriented Hybrid",
+                "High",
+                "High"
+              ]
+            ],
+            "html": "<table><thead><tr><th>Asset</th><th><span style=\"color:#ff3131\">Risks</span> (Low to High)</th><th><span style=\"color:#33a685\">Returns</span> (Low to High)</th></tr></thead><tbody><tr><th>Liquid Funds</th><td>Low</td><td>High</td></tr><tr><th>Overnight Funds</th><td>Low</td><td>High</td></tr><tr><th>Funds</th><td>Low</td><td>High</td></tr><tr><th>Ultra Short Term Funds</th><td>Mid</td><td>High</td></tr><tr><th>Short Term Funds</th><td>Mid</td><td>High</td></tr><tr><th>Gilt &#x26; Bond Funds</th><td>Mid</td><td>High</td></tr><tr><th>Debt-oriented Hybrid</th><td>High</td><td>High</td></tr><tr><th>Debt-oriented Hybrid</th><td>High</td><td>High</td></tr></tbody></table>",
+            "csv": "\"Asset\",\"Risks (Low to High)\",\"Returns (Low to High)\"\n\"Liquid Funds\",\"Low\",\"High\"\n\"Overnight Funds\",\"Low\",\"High\"\n\"Funds\",\"Low\",\"High\"\n\"Ultra Short Term Funds\",\"Mid\",\"High\"\n\"Short Term Funds\",\"Mid\",\"High\"\n\"Gilt & Bond Funds\",\"Mid\",\"High\"\n\"Debt-oriented Hybrid\",\"High\",\"High\"\n\"Debt-oriented Hybrid\",\"High\",\"High\"",
+            "parse_concerns": [
+              {
+                "type": "layout_lvm_disagreement",
+                "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+              },
+              {
+                "type": "multi_table_page",
+                "details": "2 tables on page"
+              },
+              {
+                "type": "multi_color_table_text",
+                "details": "output markup: red, teal"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "md": "| Asset                  | Risks (Low to High) | Returns (Low to High) |\n| ---------------------- | ------------------- | --------------------- |\n| Equity Savings Funds   | Low                 | High                  |\n| Equity-oriented Hybrid | Low                 | High                  |\n| Large Cap Funds        | Mid                 | High                  |\n| Diversified Funds      | Mid                 | High                  |\n| Mid Cap Funds          | High                | High                  |\n| Sectoral funds         | High                | High                  |",
+            "bbox": [
+              {
+                "x": 780.48,
+                "y": 187.11,
+                "w": 394.55999999999995,
+                "h": 515.16,
+                "confidence": 0.55,
+                "start_index": 0,
+                "end_index": 583,
+                "label": "chart"
+              }
+            ],
+            "rows": [
+              [
+                "Asset",
+                "Risks (Low to High)",
+                "Returns (Low to High)"
+              ],
+              [
+                "Equity Savings Funds",
+                "Low",
+                "High"
+              ],
+              [
+                "Equity-oriented Hybrid",
+                "Low",
+                "High"
+              ],
+              [
+                "Large Cap Funds",
+                "Mid",
+                "High"
+              ],
+              [
+                "Diversified Funds",
+                "Mid",
+                "High"
+              ],
+              [
+                "Mid Cap Funds",
+                "High",
+                "High"
+              ],
+              [
+                "Sectoral funds",
+                "High",
+                "High"
+              ]
+            ],
+            "html": "<table><thead><tr><th>Asset</th><th><span style=\"color:#ff3131\">Risks</span> (Low to High)</th><th><span style=\"color:#33a685\">Returns</span> (Low to High)</th></tr></thead><tbody><tr><th>Equity Savings Funds</th><td>Low</td><td>High</td></tr><tr><th>Equity-oriented Hybrid</th><td>Low</td><td>High</td></tr><tr><th>Large Cap Funds</th><td>Mid</td><td>High</td></tr><tr><th>Diversified Funds</th><td>Mid</td><td>High</td></tr><tr><th>Mid Cap Funds</th><td>High</td><td>High</td></tr><tr><th>Sectoral funds</th><td>High</td><td>High</td></tr></tbody></table>",
+            "csv": "\"Asset\",\"Risks (Low to High)\",\"Returns (Low to High)\"\n\"Equity Savings Funds\",\"Low\",\"High\"\n\"Equity-oriented Hybrid\",\"Low\",\"High\"\n\"Large Cap Funds\",\"Mid\",\"High\"\n\"Diversified Funds\",\"Mid\",\"High\"\n\"Mid Cap Funds\",\"High\",\"High\"\n\"Sectoral funds\",\"High\",\"High\"",
+            "parse_concerns": [
+              {
+                "type": "layout_lvm_disagreement",
+                "details": "layout detected [image, paragraph_title, chart, text] but no table/form"
+              },
+              {
+                "type": "multi_table_page",
+                "details": "2 tables on page"
+              },
+              {
+                "type": "multi_color_table_text",
+                "details": "output markup: red, teal"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI wordmark",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 225.66,
+                "h": 239.84,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI wordmark"
+          },
+          {
+            "type": "image",
+            "md": "",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.92,
+                "start_index": 0,
+                "end_index": 0,
+                "label": "image"
+              }
+            ],
+            "caption": "",
+            "url": ""
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **CONCEPT OF RISKOMETER**",
+            "bbox": [
+              {
+                "x": 436.32,
+                "y": 54.27,
+                "w": 564.48,
+                "h": 31.59,
+                "confidence": 0.94,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "CONCEPT OF RISKOMETER"
+          },
+          {
+            "type": "list",
+            "md": "* Low – liquid funds and ultra-short term bond funds having average maturity of less than 90 days\n* Moderately low – short to medium term funds having average maturity between 91 days and 3 years\n* Moderate- income funds and gilt funds having average maturity of over 3 years; arbitrage funds and debt oriented hybrid funds having up to 20% exposure to equity components in the portfolio\n* Moderately high- diversified equity funds, balanced funds, indexed ETF and gold ETF\n* High- international funds and sectoral ETF\n* Very High - sectoral funds/thematic funds",
+            "bbox": [
+              {
+                "x": 207.36,
+                "y": 156.03,
+                "w": 1036.42,
+                "h": 424.74,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Low – liquid funds and ultra-short term bond funds having average maturity of less than 90 days",
+                "bbox": [
+                  {
+                    "x": 207.35999999999999,
+                    "y": 159.57,
+                    "w": 964.8000000000001,
+                    "h": 69.66,
+                    "confidence": 0.99,
+                    "start_index": 0,
+                    "end_index": 95,
+                    "label": "text"
+                  }
+                ],
+                "value": "Low – liquid funds and ultra-short term bond funds having average maturity of less than 90 days"
+              },
+              {
+                "type": "text",
+                "md": "Moderately low – short to medium term funds having average maturity between 91 days and 3 years",
+                "bbox": [
+                  {
+                    "x": 207.35999999999999,
+                    "y": 238.14,
+                    "w": 1023.8399999999999,
+                    "h": 69.66,
+                    "confidence": 0.98,
+                    "start_index": 0,
+                    "end_index": 95,
+                    "label": "text"
+                  }
+                ],
+                "value": "Moderately low – short to medium term funds having average maturity between 91 days and 3 years"
+              },
+              {
+                "type": "text",
+                "md": "Moderate- income funds and gilt funds having average maturity of over 3 years; arbitrage funds and debt oriented hybrid funds having up to 20% exposure to equity components in the portfolio",
+                "bbox": [
+                  {
+                    "x": 207.35999999999999,
+                    "y": 315.09000000000003,
+                    "w": 1029.6,
+                    "h": 108.54,
+                    "confidence": 0.99,
+                    "start_index": 0,
+                    "end_index": 189,
+                    "label": "text"
+                  }
+                ],
+                "value": "Moderate- income funds and gilt funds having average maturity of over 3 years; arbitrage funds and debt oriented hybrid funds having up to 20% exposure to equity components in the portfolio"
+              },
+              {
+                "type": "text",
+                "md": "Moderately high- diversified equity funds, balanced funds, indexed ETF and gold ETF",
+                "bbox": [
+                  {
+                    "x": 207.35999999999999,
+                    "y": 432.54,
+                    "w": 1018.0799999999999,
+                    "h": 68.85000000000001,
+                    "confidence": 0.98,
+                    "start_index": 0,
+                    "end_index": 83,
+                    "label": "text"
+                  }
+                ],
+                "value": "Moderately high- diversified equity funds, balanced funds, indexed ETF and gold ETF"
+              },
+              {
+                "type": "text",
+                "md": "High- international funds and sectoral ETF",
+                "bbox": [
+                  {
+                    "x": 207.35999999999999,
+                    "y": 511.11,
+                    "w": 617.76,
+                    "h": 29.97,
+                    "confidence": 0.96,
+                    "start_index": 0,
+                    "end_index": 42,
+                    "label": "text"
+                  }
+                ],
+                "value": "High- international funds and sectoral ETF"
+              },
+              {
+                "type": "text",
+                "md": "Very High - sectoral funds/thematic funds",
+                "bbox": [
+                  {
+                    "x": 209.18,
+                    "y": 549.1800000000001,
+                    "w": 609.9580000000001,
+                    "h": 31.59,
+                    "confidence": 0.96,
+                    "start_index": 0,
+                    "end_index": 41,
+                    "label": "text"
+                  }
+                ],
+                "value": "Very High - sectoral funds/thematic funds"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "drawing: Riskometer gauge showing Low, Medium, and High risk levels",
+            "bbox": [],
+            "value": "drawing: Riskometer gauge showing Low, Medium, and High risk levels"
+          },
+          {
+            "type": "image",
+            "md": "",
+            "bbox": [
+              {
+                "x": 961.92,
+                "y": 513.54,
+                "w": 420.48,
+                "h": 264.87,
+                "confidence": 0.94,
+                "label": "chart"
+              }
+            ],
+            "caption": "",
+            "url": ""
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TO SUM UP**",
+            "bbox": [
+              {
+                "x": 597.6,
+                "y": 56.05,
+                "w": 239.34,
+                "h": 28.89,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "TO SUM UP"
+          },
+          {
+            "type": "list",
+            "md": "* Equity funds invest in share of companies. It is ideal only if you have long investment horizon\n* Debt funds give exposure to fixed income securities across maturities\n* Hybrid funds invest in a mix of equity and debt\n* Index funds and ETFs replicate index like BSE Sensex and Nifty50\n* Riskometer indicates risk level of a mutual fund scheme",
+            "bbox": [
+              {
+                "x": 207.36,
+                "y": 161.94,
+                "w": 1040.32,
+                "h": 372.39,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Equity funds invest in share of companies. It is ideal only if you have long investment horizon",
+                "bbox": [
+                  {
+                    "x": 207.36,
+                    "y": 161.94,
+                    "w": 1040.32,
+                    "h": 60.34,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 94,
+                    "label": "text"
+                  }
+                ],
+                "value": "Equity funds invest in share of companies. It is ideal only if you have long investment horizon"
+              },
+              {
+                "type": "text",
+                "md": "Debt funds give exposure to fixed income securities across maturities",
+                "bbox": [
+                  {
+                    "x": 207.36,
+                    "y": 278.97,
+                    "w": 998.79,
+                    "h": 28.83,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 68,
+                    "label": "text"
+                  }
+                ],
+                "value": "Debt funds give exposure to fixed income securities across maturities"
+              },
+              {
+                "type": "text",
+                "md": "Hybrid funds invest in a mix of equity and debt",
+                "bbox": [
+                  {
+                    "x": 210.66,
+                    "y": 357.0,
+                    "w": 679.26,
+                    "h": 26.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 46,
+                    "label": "text"
+                  }
+                ],
+                "value": "Hybrid funds invest in a mix of equity and debt"
+              },
+              {
+                "type": "text",
+                "md": "Index funds and ETFs replicate index like BSE Sensex and Nifty50",
+                "bbox": [
+                  {
+                    "x": 207.36,
+                    "y": 435.0,
+                    "w": 937.44,
+                    "h": 26.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 63,
+                    "label": "text"
+                  }
+                ],
+                "value": "Index funds and ETFs replicate index like BSE Sensex and Nifty50"
+              },
+              {
+                "type": "text",
+                "md": "Riskometer indicates risk level of a mutual fund scheme",
+                "bbox": [
+                  {
+                    "x": 207.36,
+                    "y": 513.02,
+                    "w": 810.1,
+                    "h": 21.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 54,
+                    "label": "text"
+                  }
+                ],
+                "value": "Riskometer indicates risk level of a mutual fund scheme"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 24,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 612.0,
+                "y": 53.46,
+                "w": 214.56,
+                "h": 93.15,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **THANK YOU!**",
+            "bbox": [
+              {
+                "x": 540.0,
+                "y": 351.72,
+                "w": 357.12,
+                "h": 38.44,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "THANK YOU!"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 0.908,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 0.748,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 0.975,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 0.763,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 0.793,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 0.827,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 0.525,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 0.786,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 0.785,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 0.809,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 0.623,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 0.879,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 0.884,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 0.567,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 0.851,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 0.781,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 17,
+        "confidence": 0.79,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 18,
+        "confidence": 0.592,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 19,
+        "confidence": 0.603,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 20,
+        "confidence": 0.26,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 21,
+        "confidence": 0.55,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 22,
+        "confidence": 0.979,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 23,
+        "confidence": 0.793,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 24,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-12-07T20:40:34.827765Z",
+      "throttled_at": null,
+      "running_at": "2026-12-07T20:40:35.116258Z",
+      "completed_at": "2026-12-07T20:40:40.037314Z",
+      "failed_at": null,
+      "cancelled_at": null
+    }
+  },
+  "raw_parameters": null,
+  "debug": null
+}

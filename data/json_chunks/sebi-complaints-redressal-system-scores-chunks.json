@@ -1,0 +1,2817 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "sebi-complaints-redressal-system-scores",
+    "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+    "source_job_id": "pjb-fbshdxeqcbssppb045kf2gcufyns",
+    "source_page_count": 24,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 68,
+  "chunks": [
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00001",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00002",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "photo: SEBI office building with Indian flag",
+      "token_count_estimate": 11,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [
+        "Securities and Exchange Board of India"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00003",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Information contained in this presentation is as on August 1, 2025.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to .",
+      "token_count_estimate": 138,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00004",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00005",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- ➤ Introduction to SCORES\n- ➤ Timeline to Lodge Complaint on SCORES\n- ➤ Salient Features of SCORES\n- ➤ Mandatory information for registering on SCORES\n- ➤ How to Lodge a Complaint on SCORES\n- ➤ Matters not treated as complaints on SCORES",
+      "token_count_estimate": 60,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00006",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nSCORES is an online platform wherein investors can lodge complaints pertaining to securities market.\n\nThis platform is designed for investors to file complaints against:",
+      "token_count_estimate": 46,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Introduction to SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Introduction to SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00007",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Listed companies.\n- SEBI-registered intermediaries\n- Market Infrastructure Institutions",
+      "token_count_estimate": 23,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Introduction to SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Introduction to SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00008",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Website url: https://scores.sebi.gov.in/\n\nSCORES Mobile App available on IOS and Android.",
+      "token_count_estimate": 24,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "Introduction to SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Introduction to SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00009",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Timeline to lodge complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Timeline to lodge complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00010",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- The complainant have to lodge the Complaint against the concerned entity on SCORES\n  - Within a period of one year from the date of occurrence of the cause of action.\n- If any complaint filed on SCORES beyond the limitation period specified above, SEBI may reject such complaint.",
+      "token_count_estimate": 71,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "Timeline to lodge complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Timeline to lodge complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00011",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00012",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- 21 Calendar days from date of receipt of complaint",
+      "token_count_estimate": 13,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Uniform timelines for redressal of investor complaints"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Uniform timelines for redressal of investor complaints",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00013",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Auto routing of the complaints to the concerned regulated entity so as to eliminate time lapses, if any, in the flow of complaints.",
+      "token_count_estimate": 34,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Auto-routing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Auto-routing",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00014",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Complaints are monitored by the ‘Designated Bodies, for timely redressal of the investors’ complaints.",
+      "token_count_estimate": 26,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Monitoring of Complaint"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Monitoring of Complaint",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00015",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- First review by the ‘Designated Body’ if the investor is dissatisfied with the resolution provided by the concerned regulated entity.\n- Second review by SEBI if the investor is still dissatisfied after the first review.",
+      "token_count_estimate": 56,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Two levels of review"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Two levels of review",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 9,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00016",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Integration with database of KYC registration agency database, for easy registration of investor on the SCORES",
+      "token_count_estimate": 28,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Integration with KYC Registration Agency database"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Integration with KYC Registration Agency database",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 11,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00017",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Salient Features of SCORES",
+        "Integration with KYC Registration Agency database"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Salient Features of SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Integration with KYC Registration Agency database",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00018",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "For lodging a complaint on SCORES, the following Know Your Customer (KYC) information has to be mandatorily provided by complainants/complainants.\n\nflow_chart: Mandatory information for registering on SCORES",
+      "token_count_estimate": 52,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Mandatory information for registering on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mandatory information for registering on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.97
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00019",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"Name\"]\n    B[\"Address\"]\n    C[\"Mobile Number\"]\n    D[\"E-mail Address\"]\n    E[\"PAN\"]\n    F[\"Date of Birth\"]\n    G[\"Mandatory information for registering on SCORES\"]\n    A --> G\n    B --> G\n    C --> G\n    D --> G\n    E --> G\n    F --> G\n```",
+      "token_count_estimate": 92,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Mandatory information for registering on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Mandatory information for registering on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00020",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00021",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n**भारतीय प्रतिभूति और विनिमय बोर्ड**\n**Securities and Exchange Board of India**\n\nscreenshot: SEBI login form\n\n**Login**\n\nPlease fill your detail to access your account.",
+      "token_count_estimate": 60,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 1: Register on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 1: Register on SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00022",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Investor\n- Entity\n- Designated Body",
+      "token_count_estimate": 10,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 1: Register on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 1: Register on SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 8,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00023",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "**Login With::**",
+      "token_count_estimate": 8,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 1: Register on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 1: Register on SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00024",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- User Id\n- Mobile Number\n- Email Id",
+      "token_count_estimate": 9,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 1: Register on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 1: Register on SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 10,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00025",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "User Id\n\nForgot User ID?\n\nSend OTP\n\nDon't have an account ?Register",
+      "token_count_estimate": 17,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 1: Register on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 1: Register on SCORES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.404
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00026",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00027",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Sign in / Sign up",
+      "token_count_estimate": 7,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 2: Investors can fetch registration details from KYC Registration Agency"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 2: Investors can fetch registration details from KYC Registration Agency",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00028",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- **PAN/PEKRN**\\*: [___]",
+      "token_count_estimate": 14,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 2: Investors can fetch registration details from KYC Registration Agency",
+        "Fetch Registration Details"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 2: Investors can fetch registration details from KYC Registration Agency",
+          "original_level": 2
+        },
+        {
+          "heading": "Fetch Registration Details",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00029",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Enter your PAN number here",
+      "token_count_estimate": 7,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 2: Investors can fetch registration details from KYC Registration Agency",
+        "Fetch Registration Details"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 2: Investors can fetch registration details from KYC Registration Agency",
+          "original_level": 2
+        },
+        {
+          "heading": "Fetch Registration Details",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.853
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00030",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- **Date of Birth**\\*: [___]",
+      "token_count_estimate": 14,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 2: Investors can fetch registration details from KYC Registration Agency",
+        "Fetch Registration Details"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 2: Investors can fetch registration details from KYC Registration Agency",
+          "original_level": 2
+        },
+        {
+          "heading": "Fetch Registration Details",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00031",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "dd/mm/yyyy\n\nicon: calendar\n\n[Validate PAN]",
+      "token_count_estimate": 12,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 2: Investors can fetch registration details from KYC Registration Agency",
+        "Fetch Registration Details"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 2: Investors can fetch registration details from KYC Registration Agency",
+          "original_level": 2
+        },
+        {
+          "heading": "Fetch Registration Details",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00032",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nStep 3: login to SCORES by clicking on sign in/sign up and enter following- User ID credentials shared through e-mail/SMS or Mobile Number or E-mail ID\n\nlogo: Sign in / Sign up\n\nlogo: SEBI — भारतीय प्रतिभूति और विनिमय बोर्ड Securities and Exchange Board of India",
+      "token_count_estimate": 80,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00033",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Please fill your detail to access your account.",
+      "token_count_estimate": 12,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Login"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Login",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.969
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00034",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Investor\n- Entity\n- Designated Body",
+      "token_count_estimate": 10,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Login"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Login",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00035",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Login With::",
+      "token_count_estimate": 4,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Login"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Login",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00036",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- User Id\n- Mobile Number\n- Email Id\n- **User Id:** [___]",
+      "token_count_estimate": 20,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Login"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Login",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 9,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00037",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Forgot User ID?\n\nSend OTP\n\nDon't have an account ?Register",
+      "token_count_estimate": 15,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Login"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Login",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.51
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00038",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00039",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "screenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button\n\nscreenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button\n\nscreenshot: SEBI login screen with fields for Investor, Entity, Designated Body, Login With options, OTP, and Verify OTP button",
+      "token_count_estimate": 97,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 4: Enter OTP and Enter Password and Captcha"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 4: Enter OTP and Enter Password and Captcha",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00040",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00041",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "screenshot: SBI SCORES Investor Dashboard interface",
+      "token_count_estimate": 13,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 5: Investor dashboard will be opened- Click on lodge a complaint"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 5: Investor dashboard will be opened- Click on lodge a complaint",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00042",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00043",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "**The following matters are not treated as complaints on SCORES**\n\na. Suggestions\n\nb. Seeking Information\n\nc. Sub-Judice matters\n\nd. Disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions [as per SEBI master circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145 dated July 31, 2023] etc.\n\ne. References which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such references may be lodged only in Market Intellegence (MI) Portal. For further information with regard to Market Intelligence portal please refer to FAQs.\n\nf. Complaints lodged will directly be forwarded to the concerned Entity. Therefore, do no provide any Market Intelligence input here. You can provide the same in Market Intelligence (MI) Portal.\n\ng. For resolving issues related to freezing of PAN from accessing securities market ,you may launch complaints on secure (secure.sebi.gov.in) portal.",
+      "token_count_estimate": 252,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 6: Provide Declaration"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 6: Provide Declaration",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.581
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00044",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- I declare that my complaint does not fall under any of the above.",
+      "token_count_estimate": 17,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 6: Provide Declaration"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 6: Provide Declaration",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 11,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00045",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "[OK]",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 6: Provide Declaration"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 6: Provide Declaration",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.781
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00046",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00047",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 7: Select Appropriate Category"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 7: Select Appropriate Category",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00048",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    subgraph Sidebar\n        A1[Dashboard]\n        A2[Lodge a Complaint]\n        A3[View Complaint Status]\n        A4[Seek Review]\n        A5[Provide Feedback]\n        A6[Disposed Complaints]\n        A7[My Profile]\n    end\n    subgraph Main\n        B1[Stock Broker]\n        B2[Listed Company- Equity Issue (Dividend/Transfer/Transmission/Duplicate Shares/Bonus Shares etc.)]\n        B3[Mutual Fund]\n        B4[Registrar and Share Transfer Agent]\n        B5[Depository Participant]\n        B6[Investment Advisors]\n        B7[Research Analyst]\n        B8[Exchange]\n        B9[Depository]\n        B10[Debenture Trustee]\n        B11[Listed Company- IPO/Prelisting/Offer document (shares)]\n        B12[Listed Company-IPO/Prelisting /Offer Document (Debenture and Bonds)]\n        B13[Merchant Bankers]\n        B14[Bankers to the issue]\n        B15[Listed Company- Buy Back of Securities]\n    end\n    A1 --> B1\n    A2 --> B1\n    A3 --> B4\n    A4 --> B4\n    A5 --> B7\n    A6 --> B6\n    A7 --> B10\n    B1 --> B2\n    B4 --> B5\n    B7 --> B8\n    B10 --> B11\n    B13 --> B14\n    B15 --> B14\n```",
+      "token_count_estimate": 277,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 7: Select Appropriate Category"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 7: Select Appropriate Category",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00049",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00050",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "**Navigation:** Stock Broker (selected) | Listed Company- Equity Issue (Dividend/Transfer/Transmission/Du Shares/Bonus Shares etc.) | Mutual Fund | Registrar and Share Transfer Agent",
+      "token_count_estimate": 46,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 8: Select complaint against (i.e. name of entity) and Nature of grievance"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 8: Select complaint against (i.e. name of entity) and Nature of grievance",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.954
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00051",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- **Complaint Against**\\*:\n  - **Select Entity:** [___]\n  - **Client ID:** [___]\n- Account opening / closing / suspension related\n- Technical glitches/outage/connectivity/system related problem\n- Dispute in Auction value / close out value\n- **Stock Exchange**\\*:\n  - **Select:** [___]\n  - **DP ID:** [___]\n- Closing off / squaring up position without consent\n- Delay in receipt of securities\n- Excess brokerage",
+      "token_count_estimate": 109,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "Step 8: Select complaint against (i.e. name of entity) and Nature of grievance"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "Step 8: Select complaint against (i.e. name of entity) and Nature of grievance",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00052",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\nStep 9: Your complaint will be submitted to the concerned entity and work flow as below will start from the day of lodging the complaint.",
+      "token_count_estimate": 38,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to lodge a complaint on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00053",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: SCORES Redressal Process Flow",
+      "token_count_estimate": 11,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00054",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"1\"] --> B[\"2\"]\n    B -- \"Auto Assign to Entity\" --> C[\"3\"]\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D[\"4\"]\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E[\"5\"]\n    E -. \"Opt For ODR\" .-> F[\"Online Dispute Resolution\"]\n    F -. \"Can Opt for online dispute resolution at any stage\" .-> F\n```",
+      "token_count_estimate": 127,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00055",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "**Investor**\n**Lodge Complaint**\n**Entity to submit Action Taken Report**\n**Designated Body To submit Action Taken Report**\n**SEBI**",
+      "token_count_estimate": 37,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to lodge a complaint on SCORES",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to lodge a complaint on SCORES",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00056",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "Tutorial video available on step by step procedure on how to lodge the complaint on SCORES - https://scores.sebi.gov.in/tutorial-video\n\nFAQs pertaining to SCORES which includes timelines and which type of complaint can be handled on the following link https://scores.sebi.gov.in/faqs",
+      "token_count_estimate": 71,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "SCORES Help"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES Help",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00057",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Matters not treated as complaints on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Matters not treated as complaints on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00058",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Complaint not pertaining to investment in securities market\n- Anonymous Complaints\n- Incomplete or un-specific complaints\n- Allegations without supporting documents\n- Suggestions or seeking guidance/explanation\n- Not satisfied with trading price of the shares of the companies\n- Non-listing of shares of private offer",
+      "token_count_estimate": 80,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "Matters not treated as complaints on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Matters not treated as complaints on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00059",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Matters not treated as complaints on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Matters not treated as complaints on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00060",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- Disputes arising out of private agreement with companies/intermediaries\n- Matter involving fake/forged documents\n- Complaints on matters not in SEBI purview\n- Complaints about any unregistered/ un-regulated activity\n- Complaints which are in the nature of market intelligence i.e., information given to SEBI regarding violation of any of the provisions of the securities laws. Such complaints can be lodged on https://mi.sebi.gov.in.\n- Complaints against the companies which are unlisted/delisted, placed on the Dissemination Board of Stock Exchange.",
+      "token_count_estimate": 138,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Matters not treated as complaints on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Matters not treated as complaints on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00061",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI\n\nComplaints against a sick company where a moratorium order is passed in winding up / insolvency proceedings / companies under liquidation.\n\nComplaints against the companies where the name of company is struck off from Registrar of Companies (RoC) or a Vanishing Company as per list published by Ministry of Corporate Affairs (MCA).\n\nComplaints against companies, falling under the purview of other regulatory bodies viz. RBI, IRDAI, PFRDA, CCI, etc., or under the purview of other ministries viz., MCA, etc.\n\nComplaints relating to cases pending in a court or subject matter of quasi-judicial proceedings, disputes pending with Online Dispute Resolution mechanism under the aegis of Market Infrastructure Institutions etc.",
+      "token_count_estimate": 184,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Matters not treated as complaints on SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Matters not treated as complaints on SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00062",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI **भारतीय प्रतिभूति और विनिमय बोर्ड** **Securities and Exchange Board of India** | logo: NISM **National Institute of Securities Markets** A Capacity Building Initiative of SEBI\n\nTEST YOUR KNOWLEDGE WITH",
+      "token_count_estimate": 64,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "SEBI Investor Awareness Test"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Awareness Test",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00063",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead\n\nphoto: person giving a thumbs up with certificate and free exam badges",
+      "token_count_estimate": 52,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "SEBI Investor Awareness Test",
+        "SEBI-Investor Awareness Test"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "SEBI-Investor Awareness Test",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00064",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "icon: mobile phone Test your knowledge of securities Markets and investment.\n\nicon: mobile phone Test yor knowledge about investment process and associated risks\n\nicon: mobile phone Test your attitude and behaviour towards Investment\n\nicon: phone **+91 8080806476**\n\nicon: email ****",
+      "token_count_estimate": 71,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "SEBI Investor Awareness Test",
+        "Think you know the basics of securities market?",
+        "Benefits:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "Benefits:",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 12,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00065",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "list",
+      "content": "- To test your Knowledge about securities market",
+      "token_count_estimate": 12,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "SEBI Investor Awareness Test",
+        "Think you know the basics of securities market?",
+        "FREE ONLINE CERTIFICATION EXAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "FREE ONLINE CERTIFICATION EXAM",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 14,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00066",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "icon: ribbon **Free Study Material**\n\nicon: ribbon **No Exam Fee**\n\ncode: SCAN FOR REGISTRATION **SCAN FOR REGISTRATION**\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\ncode: SCAN TO VISIT SEBI Investor Website **SCAN TO VISIT**\n**SEBI Investor Website** **https://Investor.Sebi.Gov.In**",
+      "token_count_estimate": 87,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "SEBI Investor Awareness Test",
+        "Think you know the basics of securities market?",
+        "FREE ONLINE CERTIFICATION EXAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Think you know the basics of securities market?",
+          "original_level": 2
+        },
+        {
+          "heading": "FREE ONLINE CERTIFICATION EXAM",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 19,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00067",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saaरthi App**\n\nlogo: SEBI Saaरthi Investor Education\n\ncode: SEBI Saaरthi app download\n\ncode: SEBI Saaरthi app download\n\nicon: user profile\n\nUser-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: video\n\nResources and Educational Videos designed to increase investor awareness.\n\nicon: speaker\n\nUnbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass\n\nReliable and essential insights into the securities market.\n\nicon: clock\n\nVital for young investors, who are at the beginning of their financial journey\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators,\n\nicon: health checkup\n\nDo your Financial Health Check-up,\n\n*Empower yourself in the world of investing*\n\nscreenshot: SEBI Saaरthi app screens showing Money Matters, SIP Calculator, and Investment Guide",
+      "token_count_estimate": 239,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "SEBI Saaरthi App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI Saaरthi App",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 19,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 20,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 21,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "sebi-complaints-redressal-system-scores:00068",
+      "document_id": "sebi-complaints-redressal-system-scores",
+      "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n**https://investor.sebi.gov.in**\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE\n\n*Empower yourself in the world of investing*\n\nicon: hand holding a coin with dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: books\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with dollar sign\n\nEvaluate your Financial Health with the easy check.\n\nicon: downward arrow\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**\n\nscreenshot: SEBI investor website on a computer monitor\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\ncode: SEBI investor website QR code\n\nphoto: laptop, tablet and smartphone showing the website on different devices\n\nlogo: SBI",
+      "token_count_estimate": 230,
+      "page_start": 23,
+      "page_end": 24,
+      "section_path": [
+        "New SEBI Investor Website"
+      ],
+      "section_path_details": [
+        {
+          "heading": "New SEBI Investor Website",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 17,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 18,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 21,
+      "item_index": 21,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

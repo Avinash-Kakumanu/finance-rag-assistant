@@ -1,0 +1,93 @@
+%PDF-1.4
+% synthetic fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1764 >>
+stream
+BT
+/F1 8 Tf
+50 760 Td
+12 TL
+(CONSOLIDATED ACCOUNT STATEMENT) Tj
+T*
+(NSDL / CDSL - INVESTOR PORTFOLIO SUMMARY \(SYNTHETIC SAMPLE\)) Tj
+T*
+(Investor: Rohan Sharma                     Statement date: 15-Nov-2026) Tj
+T*
+(Client ID: XX00-12345678                    PAN: ABCDE1234F) Tj
+T*
+(Summary: 3 demat equity positions and 2 mutual-fund folios) Tj
+T*
+(All values are illustrative and shown in INR.) Tj
+T*
+() Tj
+T*
+(DEMAT EQUITY HOLDINGS) Tj
+T*
+(ISIN          Security       Quantity    Purchase date   Invested cost   Market value) Tj
+T*
+(INE000A01001  HDFCBANK       45          12-Feb-2024     58,500.00       77,400.00) Tj
+T*
+(INE000A01002  ICICIBANK      32          08-Jun-2025     36,800.00       42,240.00) Tj
+T*
+(INE000A01003  INFY           20          19-Jan-2026     29,000.00       36,400.00) Tj
+T*
+(Demat subtotal: invested INR 1,24,300.00; current market value INR 1,56,040.00) Tj
+T*
+() Tj
+T*
+(MUTUAL FUND FOLIO VALUATION) Tj
+T*
+(AMC / scheme name \(wrapped\)                   ISIN          Folio        Units) Tj
+T*
+(Purchase date     NAV date    NAV       Invested cost    Current value) Tj
+T*
+(PPFAS Mutual Fund - Parag Parikh Flexi Cap) Tj
+T*
+(  Fund - Direct Plan - Growth                 INF000000A11  90012345/67  950.000) Tj
+T*
+(01-Jul-2026       15-Nov-2026 84.50     72,000.00        80,275.00) Tj
+T*
+(HDFC Mutual Fund - HDFC Flexi Cap Fund) Tj
+T*
+(  - Direct Plan - Growth                       INF000000B10  81234567/89  1,310.000) Tj
+T*
+(15-Aug-2026       15-Nov-2026 61.00     68,000.00        79,910.00) Tj
+T*
+(Folio subtotal: invested INR 1,40,000.00; current market value INR 1,60,185.00) Tj
+T*
+() Tj
+T*
+(Statement generated for software testing; not an actual depository statement.) Tj
+ET
+BT
+/F1 8 Tf
+500 24 Td
+(Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000029 00000 n 
+0000000078 00000 n 
+0000000135 00000 n 
+0000000261 00000 n 
+0000002076 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2144
+%%EOF

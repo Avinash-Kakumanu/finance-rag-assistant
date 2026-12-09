@@ -1,0 +1,42 @@
+{
+  "description": "Synthetic multi-document Indian retail portfolio scenario; all account references and investor details are fictitious.",
+  "files": [
+    "bundle_equity_zerodha.csv",
+    "bundle_mf_cams.pdf",
+    "bundle_debt_fd.csv"
+  ],
+  "expected_combined_holdings_count": 11,
+  "expected_asset_types": [
+    "Equity",
+    "Mutual Fund",
+    "FD",
+    "Govt Security"
+  ],
+  "expected_user_profile": {
+    "horizon": "<2 yrs",
+    "risk_comfort": "Conservative"
+  },
+  "expected_triggered_pain_points": [
+    {
+      "name": "Single-holding and sector concentration",
+      "expected": "HDFCBANK is over 20% of full portfolio value; HDFCBANK plus ICICIBANK are over 30% of full portfolio value in the Banking sector."
+    },
+    {
+      "name": "Same-category mutual-fund overlap",
+      "expected": "Two Mutual Fund holdings share the Flexi Cap category."
+    },
+    {
+      "name": "Horizon and risk-comfort alignment",
+      "expected": "Derived Equity exposure is over 40%; user profile is horizon '<2 yrs' and risk_comfort 'Conservative'."
+    },
+    {
+      "name": "Short-period return metric guard",
+      "expected": "Both Flexi Cap purchases are under 365 days old and the slice is over 30 days old; get_cagr returns cagr_pct null with its reason while get_xirr can compute a finite xirr_pct."
+    }
+  ],
+  "notes": [
+    "The expected holding count is 6 direct equities + 2 mutual funds + 2 FDs + 1 Sovereign Gold Bond.",
+    "FD units are principal amounts and buy_price_or_rate is below 25, exercising the fixed-income cost-basis rule.",
+    "The two Flexi Cap dates are 01-Jul-2026 and 15-Aug-2026; fixtures are dated against the sample valuation date 15-Nov-2026."
+  ]
+}

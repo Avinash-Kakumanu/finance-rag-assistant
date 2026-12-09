@@ -1,0 +1,6132 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "pragati-basics-capital-markets-english-2025",
+    "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+    "source_job_id": "pjb-wwth6y83pwol7foozisjztn36i1z",
+    "source_page_count": 53,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 144,
+  "chunks": [
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00001",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00002",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of financial investors with a smartphone showing a rising chart, a large money bag with rupee symbol, coins, banknotes, a safe, and a gear\n\nlogo: NSE",
+      "token_count_estimate": 42,
+      "page_start": 1,
+      "page_end": 2,
+      "section_path": [
+        "THE SECURITIES MARKET- LEVEL 2",
+        "UNDERSTANDING THEM FROM AN INVESTOR’S PERSPECTIVE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "THE SECURITIES MARKET- LEVEL 2",
+          "original_level": 1
+        },
+        {
+          "heading": "UNDERSTANDING THEM FROM AN INVESTOR’S PERSPECTIVE",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00003",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "LEVEL 1-RECAP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LEVEL 1-RECAP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00004",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- **Savings vs. Investments – Investments grow wealth faster than savings**\n- **Passive Income – A key path to financial freedom**\n- **Inflation Impact – Money loses value over time; investing helps beat inflation**\n- **Investment Benefits – Wealth creation, financial security, and goal fulfillment**\n- **Diversification – Reduces risk and improves returns**\n- **Power of Compounding – Small investments grow significantly over time**\n- **Financial Planning – A structured approach to achieving financial goals**",
+      "token_count_estimate": 129,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "LEVEL 1-RECAP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LEVEL 1-RECAP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00005",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: illustration of a man in a purple t-shirt and blue jeans\n\nlogo: NSE logo\n\nicon: blue circular graphic",
+      "token_count_estimate": 27,
+      "page_start": 3,
+      "page_end": 4,
+      "section_path": [
+        "LEVEL 1-RECAP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LEVEL 1-RECAP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00006",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE logo",
+      "token_count_estimate": 4,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "An Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "An Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00007",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Primary Market donut chart\n\n**Objective:** To raise funds Includes issuance of new Securities through an IPO, i.e. Initial Public Offer.\n\nicon: Secondary Market donut chart\n\n**Objective:** Capital Appreciation Includes further trading of securities already offered to the public\n\nlogo: NSE",
+      "token_count_estimate": 74,
+      "page_start": 5,
+      "page_end": 6,
+      "section_path": [
+        "SECURITIES MARKET"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SECURITIES MARKET",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00008",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Shares, representing ownership in a company.",
+      "token_count_estimate": 11,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Diving Into Investments In The Securities Market",
+        "EQUITY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Securities Market",
+          "original_level": 1
+        },
+        {
+          "heading": "EQUITY",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.884
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00009",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Also called debentures and bonds, these represent money borrowed by companies/ institutions from an investor.",
+      "token_count_estimate": 28,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Diving Into Investments In The Securities Market",
+        "FIXED INCOME/ BONDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Securities Market",
+          "original_level": 1
+        },
+        {
+          "heading": "FIXED INCOME/ BONDS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00010",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Financial instruments linked to the value of other assets (e.g., shares, bonds, commodities).",
+      "token_count_estimate": 24,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "Diving Into Investments In The Securities Market",
+        "DERIVATIVES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Securities Market",
+          "original_level": 1
+        },
+        {
+          "heading": "DERIVATIVES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00011",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A product that pools money collected from several investors and deploys it in diverse securities like shares, bonds, money market instruments, and other assets.\n\nlogo: NSE",
+      "token_count_estimate": 43,
+      "page_start": 6,
+      "page_end": 7,
+      "section_path": [
+        "Diving Into Investments In The Securities Market",
+        "MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Diving Into Investments In The Securities Market",
+          "original_level": 1
+        },
+        {
+          "heading": "MUTUAL FUNDS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00012",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    C[\"Key Parameters To Consider Before Investing\"]\n    A[\"Investment Objective: Align strategy with long-term & short-term goals (growth vs. conservative).\"]\n    B[\"Liquidity: Quick conversion of investments into cash for emergencies.\"]\n    R[\"Risk Tolerance: Ability to handle market fluctuations.\"]\n    T[\"Time Horizon: Duration to hold investments before needing funds.\"]\n    X[\"Tax Implications: Understanding varying tax treatments can help optimize returns.\"]\n    I[\"Investment Options: Diversify to match goals, risk, and timeline.\"]\n    C --- A\n    C --- B\n    C --- R\n    C --- T\n    C --- X\n    C --- I\n```",
+      "token_count_estimate": 161,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00013",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Investment Objective**",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00014",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Align strategy with long-term & short-term goals (growth vs. conservative).",
+      "token_count_estimate": 20,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00015",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Liquidity**",
+      "token_count_estimate": 5,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.681
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00016",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Quick conversion of investments into cash for emergencies.",
+      "token_count_estimate": 15,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00017",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Risk Tolerance**",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.606
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00018",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Ability to handle market fluctuations.",
+      "token_count_estimate": 10,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 8,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00019",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Time Horizon**",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.512
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00020",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Duration to hold investments before needing funds.",
+      "token_count_estimate": 13,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 10,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00021",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Tax Implications**",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.512
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00022",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Understanding varying tax treatments can help optimize returns.",
+      "token_count_estimate": 17,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 12,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00023",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Investment Options**",
+      "token_count_estimate": 6,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.512
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00024",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Diversify to match goals, risk, and timeline.",
+      "token_count_estimate": 12,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 14,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00025",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Key Parameters To Consider Before Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Parameters To Consider Before Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00026",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00027",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TB\n    C[\"Key Risks Of Investing In The Securities Market\"]\n    A[\"Market/Systematic Risk — Affects entire economy or markets.\"]\n    B[\"Unsystematic Risk — Specific to a company or industry.\"]\n    L[\"Liquidity Risk — Difficulty selling investments quickly.\"]\n    I[\"Inflation Risk — Value loss due to inflation.\"]\n    V[\"Volatility Risk — Price fluctuations in stocks.\"]\n    BR[\"Business Risk — Operational or market issues impacting a business.\"]\n    CR[\"Credit Risk — Default risk from borrowers.\"]\n    CUR[\"Currency Risk — Loss due to foreign exchange fluctuations.\"]\n    C --- A\n    C --- B\n    C --- L\n    C --- I\n    C --- V\n    C --- BR\n    C --- CR\n    C --- CUR\n```",
+      "token_count_estimate": 177,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00028",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Market/Systematic Risk**",
+      "token_count_estimate": 8,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.744
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00029",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Affects entire economy or markets.",
+      "token_count_estimate": 9,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00030",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Unsystematic Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00031",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Specific to a company or industry.",
+      "token_count_estimate": 9,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00032",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Liquidity Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00033",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Difficulty selling investments quickly.",
+      "token_count_estimate": 11,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00034",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Inflation Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.512
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00035",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Value loss due to inflation.",
+      "token_count_estimate": 8,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 9,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00036",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Key Risks Of Investing In The Securities Market**\n\n**Volatility Risk**",
+      "token_count_estimate": 18,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 11,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00037",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Price fluctuations in stocks.",
+      "token_count_estimate": 8,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 12,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00038",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Business Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 13,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.512
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00039",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Operational or market issues impacting a business.",
+      "token_count_estimate": 13,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 14,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00040",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Credit Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 15,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00041",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Default risk from borrowers.",
+      "token_count_estimate": 8,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 16,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00042",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Currency Risk**",
+      "token_count_estimate": 6,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 17,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.713
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00043",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Loss due to foreign exchange fluctuations.",
+      "token_count_estimate": 11,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 18,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00044",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE logo",
+      "token_count_estimate": 4,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "Key Risks Of Investing In The Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Key Risks Of Investing In The Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00045",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "The relationship between the amount of risk taken and the amount of return gained on an investment. The higher the return required, the higher the risk that must be undertaken.",
+      "token_count_estimate": 44,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "The Risk And Reward Relationship"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.95
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00046",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| Point | REWARD | RISK |\n| ----- | ------ | ---- |\n| 1     | 0      | 0    |\n| 2     | 10     | 10   |\n| 3     | 20     | 20   |\n| 4     | 30     | 30   |\n| 5     | 40     | 40   |\n| 6     | 50     | 50   |\n| 7     | 60     | 60   |\n| 8     | 70     | 70   |\n| 9     | 80     | 80   |\n| 10    | 90     | 90   |\n| 11    | 100    | 100  |\n| 12    | 110    | 110  |\n| 13    | 120    | 120  |\n| 14    | 130    | 130  |\n| 15    | 140    | 140  |\n| 16    | 150    | 150  |\n| 17    | 160    | 160  |\n| 18    | 170    | 170  |\n| 19    | 180    | 180  |\n| 20    | 190    | 190  |",
+      "token_count_estimate": 166,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "The Risk And Reward Relationship",
+        "RISK VS REWARD"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        },
+        {
+          "heading": "RISK VS REWARD",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart, caption] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Point",
+          "REWARD",
+          "RISK"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "10",
+          "10"
+        ],
+        [
+          "3",
+          "20",
+          "20"
+        ],
+        [
+          "4",
+          "30",
+          "30"
+        ],
+        [
+          "5",
+          "40",
+          "40"
+        ],
+        [
+          "6",
+          "50",
+          "50"
+        ],
+        [
+          "7",
+          "60",
+          "60"
+        ],
+        [
+          "8",
+          "70",
+          "70"
+        ],
+        [
+          "9",
+          "80",
+          "80"
+        ],
+        [
+          "10",
+          "90",
+          "90"
+        ],
+        [
+          "11",
+          "100",
+          "100"
+        ],
+        [
+          "12",
+          "110",
+          "110"
+        ],
+        [
+          "13",
+          "120",
+          "120"
+        ],
+        [
+          "14",
+          "130",
+          "130"
+        ],
+        [
+          "15",
+          "140",
+          "140"
+        ],
+        [
+          "16",
+          "150",
+          "150"
+        ],
+        [
+          "17",
+          "160",
+          "160"
+        ],
+        [
+          "18",
+          "170",
+          "170"
+        ],
+        [
+          "19",
+          "180",
+          "180"
+        ],
+        [
+          "20",
+          "190",
+          "190"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.52
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00047",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| Financial product | Risk level |\n| ----------------- | ---------- |\n| Private Assets    | 1          |\n| Equities          | 2          |\n| Derivatives       | 3          |\n| High-Yield Bonds  | 4          |\n| Mutual Funds      | 5          |\n| Risk-free Bonds   | 6          |\n| Bank Deposits     | 7          |",
+      "token_count_estimate": 81,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "The Risk And Reward Relationship",
+        "RISK LEVELS OF FINANCIAL PRODUCTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        },
+        {
+          "heading": "RISK LEVELS OF FINANCIAL PRODUCTS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 6,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart, caption] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Financial product",
+          "Risk level"
+        ],
+        [
+          "Private Assets",
+          "1"
+        ],
+        [
+          "Equities",
+          "2"
+        ],
+        [
+          "Derivatives",
+          "3"
+        ],
+        [
+          "High-Yield Bonds",
+          "4"
+        ],
+        [
+          "Mutual Funds",
+          "5"
+        ],
+        [
+          "Risk-free Bonds",
+          "6"
+        ],
+        [
+          "Bank Deposits",
+          "7"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00048",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "The Risk And Reward Relationship",
+        "RISK LEVELS OF FINANCIAL PRODUCTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        },
+        {
+          "heading": "RISK LEVELS OF FINANCIAL PRODUCTS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00049",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Investors can try to mitigate risk by different means. Key strategies include:\n\nicon: risk gauge showing low risk, medium risk, and high risk segments with a needle in the medium risk zone\n\nlogo: NSE",
+      "token_count_estimate": 50,
+      "page_start": 11,
+      "page_end": 12,
+      "section_path": [
+        "The Risk And Reward Relationship",
+        "Mitigating Risk"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        },
+        {
+          "heading": "Mitigating Risk",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00050",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Investors can try to mitigate risk by different means. Key strategies include:\n\n**Asset Allocation:** Distribute investments across asset classes based on goals, risk, and outlook.\n\n**Diversification:** Spread investments across various assets to reduce risk.\n\nillustration: risk gauge with low risk, medium risk, and high risk segments\n\nlogo: NSE",
+      "token_count_estimate": 87,
+      "page_start": 12,
+      "page_end": 13,
+      "section_path": [
+        "The Risk And Reward Relationship",
+        "Mitigating Risk"
+      ],
+      "section_path_details": [
+        {
+          "heading": "The Risk And Reward Relationship",
+          "original_level": 1
+        },
+        {
+          "heading": "Mitigating Risk",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 12,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 13,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00051",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Short-term focus, aiming to profit from market fluctuations.\n- High risk due to frequent market exposure.",
+      "token_count_estimate": 27,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Trading Vs Investment",
+        "Trading"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading Vs Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Trading",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00052",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: **VS**",
+      "token_count_estimate": 7,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Trading Vs Investment",
+        "Trading"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading Vs Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Trading",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00053",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Long-term focus, aiming for wealth growth through capital appreciation.\n- Lower risk, as it minimizes the impact of short-term volatility.",
+      "token_count_estimate": 35,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Trading Vs Investment",
+        "Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading Vs Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00054",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Trading Vs Investment",
+        "Investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Trading Vs Investment",
+          "original_level": 1
+        },
+        {
+          "heading": "Investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00055",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| Value Investors  | 1 |\n| ---------------- | - |\n| Growth Investors | 2 |\n| Income Investors | 3 |\n| Index Investors  | 4 |",
+      "token_count_estimate": 44,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Types Of Investors And Traders"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types Of Investors And Traders",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Value Investors' expects numeric, got 'Growth Investors' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Value Investors",
+          "1"
+        ],
+        [
+          "Growth Investors",
+          "2"
+        ],
+        [
+          "Income Investors",
+          "3"
+        ],
+        [
+          "Index Investors",
+          "4"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00056",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| 1 | Day Traders      |\n| - | ---------------- |\n| 2 | Swing Traders    |\n| 3 | Scalpers         |\n| 4 | Position Traders |",
+      "token_count_estimate": 43,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "Types Of Investors And Traders"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types Of Investors And Traders",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Day Traders' expects datetime, got 'Swing Traders' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "1",
+          "Day Traders"
+        ],
+        [
+          "2",
+          "Swing Traders"
+        ],
+        [
+          "3",
+          "Scalpers"
+        ],
+        [
+          "4",
+          "Position Traders"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00057",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Types Of Investors And Traders"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types Of Investors And Traders",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00058",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| Trader                     | Parameter          | Investor                    |\n| -------------------------- | ------------------ | --------------------------- |\n| Seek quick gains           | Objective          | Aim for wealth accumulation |\n| Short-term                 | Investment Horizon | Long-term                   |\n| Higher than investors      | Risk Tolerance     | Prefer stable growth        |\n| Constant market monitoring | Time Commitment    | Less frequent adjustments   |\n| Technical analysis         | Analysis Approach  | Fundamental analysis        |",
+      "token_count_estimate": 144,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "Characteristics & Parameters Defining Traders & Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Characteristics & Parameters Defining Traders & Investors",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Trader",
+          "Parameter",
+          "Investor"
+        ],
+        [
+          "Seek quick gains",
+          "Objective",
+          "Aim for wealth accumulation"
+        ],
+        [
+          "Short-term",
+          "Investment Horizon",
+          "Long-term"
+        ],
+        [
+          "Higher than investors",
+          "Risk Tolerance",
+          "Prefer stable growth"
+        ],
+        [
+          "Constant market monitoring",
+          "Time Commitment",
+          "Less frequent adjustments"
+        ],
+        [
+          "Technical analysis",
+          "Analysis Approach",
+          "Fundamental analysis"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00059",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "Characteristics & Parameters Defining Traders & Investors"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Characteristics & Parameters Defining Traders & Investors",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00060",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Rohit buys shares of a tech company, expecting to sell them within a week as he believes the stock will surge due to an upcoming product launch.\n\n**Response:** Rohit is acting as a Swing Trader because he is looking for short-term gains based on a specific event.",
+      "token_count_estimate": 66,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "QUIZ TIME",
+        "Situation-01"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Situation-01",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00061",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Meena invests in a mutual fund that tracks the Nifty 50 and plans to hold it for 10 years to fund her child’s education.\n\n**Response:** Meena is a Long-term Index Investor, focusing on market-average returns over time.",
+      "token_count_estimate": 55,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "QUIZ TIME",
+        "Situation-02"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Situation-02",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00062",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Anil trades intraday, buying and selling stocks within the same day, aiming to profit from small price movements.\n\n**Response:** Anil is a Day Trader due to his intraday trading strategy.\n\nlogo: NSE",
+      "token_count_estimate": 50,
+      "page_start": 16,
+      "page_end": 17,
+      "section_path": [
+        "QUIZ TIME",
+        "Situation-03"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Situation-03",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 16,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00063",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Simran purchases shares of a pharmaceutical company undervalued due to temporary setbacks, planning to hold them until the company recovers.\n\n**Response:** Simran is a Value Investor, targeting stocks with strong fundamentals that are currently undervalued.",
+      "token_count_estimate": 65,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "QUIZ TIME",
+        "Situation-04"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Situation-04",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00064",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Vikas invests in government bonds for steady income and plans to use the returns for his retirement.\n\n**Response:** Vikas is an Income Investor, focusing on regular income through interest payments.\n\nlogo: NSE",
+      "token_count_estimate": 53,
+      "page_start": 17,
+      "page_end": 18,
+      "section_path": [
+        "QUIZ TIME",
+        "Situation-05"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Situation-05",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 17,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00065",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A mutual fund pools money from many investors to invest in stocks, bonds, money-market instruments, other securities, or a combination of these\n\nRegistered with SEBI, mutual funds cater to different investor needs:",
+      "token_count_estimate": 54,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "An Introduction To Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "An Introduction To Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.97
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00066",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Conservative Investors: Prefer low risk.\n- Moderate Investors: Can tolerate some risk.\n- Aggressive Investors: Seek higher returns with higher risk.",
+      "token_count_estimate": 38,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "An Introduction To Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "An Introduction To Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00067",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: vertical list of advantages with connecting lines\n\nProfessional Management\n\nDiversification\n\nAffordability\n\nLiquidity\n\nTax benefits\n\nLower expenses\n\nRegulated\n\nlogo: NSE",
+      "token_count_estimate": 44,
+      "page_start": 18,
+      "page_end": 19,
+      "section_path": [
+        "An Introduction To Mutual Funds",
+        "Advantages of Investing in Mutual Funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "An Introduction To Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Advantages of Investing in Mutual Funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 18,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 19,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00068",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Tracks an index (e.g., Nifty 50, Sensex) and mirrors its performance.\n- ❖ Low management costs, minimal active trading.\n- ❖ Broad market exposure through one investment.\n- ❖ Suitable for long-term, low-cost growth-focused investors.",
+      "token_count_estimate": 59,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "Index Fundex"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Index Fundex",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00069",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of people looking at a large screen showing an index fund with rising chart, gears, calendar and laptop\n\nlogo: NSE\n\nflow_chart: Types Of Mutual Funds diagram",
+      "token_count_estimate": 44,
+      "page_start": 19,
+      "page_end": 20,
+      "section_path": [
+        "Index Fundex"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Index Fundex",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00070",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    A[\"1\"]\n    B[\"2\"]\n    C[\"3\"]\n    D[\"4\"]\n    E[\"5\"]\n    A --- B\n    B --- C\n    C --- D\n    D --- E\n```",
+      "token_count_estimate": 59,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "Index Fundex"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Index Fundex",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00071",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "Types Of Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types Of Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00072",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "How To Invest In Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How To Invest In Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00073",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A one-time lump sum investment that helps you seize market opportunities instantly",
+      "token_count_estimate": 21,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "How To Invest In Mutual Funds",
+        "Lumpsum investment"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How To Invest In Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Lumpsum investment",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00074",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Invest fixed amounts in a particular scheme regularly.",
+      "token_count_estimate": 14,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "How To Invest In Mutual Funds",
+        "Systematic Investment Plans"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How To Invest In Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Systematic Investment Plans",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00075",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Withdraw fixed amounts in a particular scheme regularly.",
+      "token_count_estimate": 14,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "How To Invest In Mutual Funds",
+        "Systematic Withdrawal Plans"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How To Invest In Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Systematic Withdrawal Plans",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.947
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00076",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Transfer fixed amounts from one scheme to another scheme, of the same fund house, regularly.\n\nlogo: NSE",
+      "token_count_estimate": 26,
+      "page_start": 22,
+      "page_end": 23,
+      "section_path": [
+        "How To Invest In Mutual Funds",
+        "Systematic Transfer Plans"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How To Invest In Mutual Funds",
+          "original_level": 1
+        },
+        {
+          "heading": "Systematic Transfer Plans",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00077",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Definition: Track indices, commodities, or asset baskets.\n- Objective: Mimic returns of a specific index (e.g., Nifty 50, Sensex 30), investing in securities in the same proportion as the index.",
+      "token_count_estimate": 49,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Exchange Traded Funds (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Exchange Traded Funds (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00078",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Compared to Mutual Funds, ETFs give you the following benefits:",
+      "token_count_estimate": 16,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Exchange Traded Funds (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Exchange Traded Funds (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.93
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00079",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "|   | Higher Liquidity                            |\n| - | ------------------------------------------- |\n|   | Lower fees                                  |\n|   | Reflect performance of the underlying index |",
+      "token_count_estimate": 66,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Exchange Traded Funds (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Exchange Traded Funds (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "",
+          "Higher Liquidity"
+        ],
+        [
+          "",
+          "Lower fees"
+        ],
+        [
+          "",
+          "Reflect performance of the underlying index"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00080",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: ETF illustration with financial charts, currency symbols, and growth indicators\n\nlogo: NSE wordmark",
+      "token_count_estimate": 27,
+      "page_start": 23,
+      "page_end": 24,
+      "section_path": [
+        "Exchange Traded Funds (ETFs)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Exchange Traded Funds (ETFs)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 24,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00081",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "table",
+      "content": "| Mutual fund category             | Return (position) | Risk (position) |\n| -------------------------------- | ----------------- | --------------- |\n| Liquid                           | 1                 | 1               |\n| Ultra Short Term                 | 2                 | 2               |\n| Arbitrage                        | 3                 | 3               |\n| Capital Protection Oriented Fund | 4                 | 4               |\n| Income - ST                      | 5                 | 5               |\n| Income - LT                      | 6                 | 6               |\n| Gilt                             | 7                 | 7               |\n| Monthly Income Plan (MIP)        | 8                 | 8               |\n| Balanced                         | 9                 | 9               |\n| Index                            | 10                | 10              |\n| Equity                           | 11                | 11              |\n| Thematic/Sector                  | 12                | 12              |",
+      "token_count_estimate": 263,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Risk/Return Trade-off By Mutual Fund Category"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk/Return Trade-off By Mutual Fund Category",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, chart, paragraph_title, footer] but no table/form"
+        }
+      ],
+      "table_rows": [
+        [
+          "Mutual fund category",
+          "Return (position)",
+          "Risk (position)"
+        ],
+        [
+          "Liquid",
+          "1",
+          "1"
+        ],
+        [
+          "Ultra Short Term",
+          "2",
+          "2"
+        ],
+        [
+          "Arbitrage",
+          "3",
+          "3"
+        ],
+        [
+          "Capital Protection Oriented Fund",
+          "4",
+          "4"
+        ],
+        [
+          "Income - ST",
+          "5",
+          "5"
+        ],
+        [
+          "Income - LT",
+          "6",
+          "6"
+        ],
+        [
+          "Gilt",
+          "7",
+          "7"
+        ],
+        [
+          "Monthly Income Plan (MIP)",
+          "8",
+          "8"
+        ],
+        [
+          "Balanced",
+          "9",
+          "9"
+        ],
+        [
+          "Index",
+          "10",
+          "10"
+        ],
+        [
+          "Equity",
+          "11",
+          "11"
+        ],
+        [
+          "Thematic/Sector",
+          "12",
+          "12"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00082",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Risk/Return Trade-off By Mutual Fund Category"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Risk/Return Trade-off By Mutual Fund Category",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00083",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Depicts risk levels of the Principal: Low, Low to Moderate, Moderate, Moderately High, High, Very High.\n- Risk-o-meter is updated monthly and disclosed on fund and AMFI websites within 10 days of the close of each month.",
+      "token_count_estimate": 56,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "RISK meter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RISK meter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00084",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of a risk gauge with a man and a woman standing beside it, labeled RISK\n\nlogo: NSE",
+      "token_count_estimate": 26,
+      "page_start": 25,
+      "page_end": 26,
+      "section_path": [
+        "RISK meter"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RISK meter",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00085",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "The process by which a private company offers its shares to the public for the first time, transitioning into a publicly traded entity.",
+      "token_count_estimate": 34,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "IPOs: The Buzzword"
+      ],
+      "section_path_details": [
+        {
+          "heading": "IPOs: The Buzzword",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00086",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Raise capital for expansion and growth.\n- ❖ Enhance company credibility and public image.\n- ❖ Provide liquidity to early investors and employees.",
+      "token_count_estimate": 38,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "IPOs: The Buzzword",
+        "Purpose of IPOs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "IPOs: The Buzzword",
+          "original_level": 1
+        },
+        {
+          "heading": "Purpose of IPOs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00087",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Access to early investment opportunities in companies.\n- ❖ Diversification of investment portfolios.",
+      "token_count_estimate": 26,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "IPOs: The Buzzword",
+        "Investor Opportunities:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "IPOs: The Buzzword",
+          "original_level": 1
+        },
+        {
+          "heading": "Investor Opportunities:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00088",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: money bag with rupee symbol, coins, and upward red arrow\n\nlogo: NSE",
+      "token_count_estimate": 19,
+      "page_start": 26,
+      "page_end": 27,
+      "section_path": [
+        "IPOs: The Buzzword",
+        "Investor Opportunities:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "IPOs: The Buzzword",
+          "original_level": 1
+        },
+        {
+          "heading": "Investor Opportunities:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00089",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Illustration of a hand pointing between a green YES button and a blue NO button, with two people standing on either side\n\nlogo: NSE",
+      "token_count_estimate": 35,
+      "page_start": 27,
+      "page_end": 28,
+      "section_path": [
+        "Do’s and Don’ts of Investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Don’ts of Investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 27,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 28,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00090",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Research the company, product, or fund before investing. Read the prospectus, financial statements, and market reviews.\n- ❖ Verify the credentials of financial advisors and agents.\n- ❖ Ensure the product is authorized by regulatory bodies like SEBI (Securities and Exchange Board of India).\n- ❖ Diversify your portfolio across different asset classes to mitigate risks.\n- ❖ Stay informed through reliable sources about market trends, economic news, and regulatory changes.\n- ❖ Use official channels to invest.\n- ❖ Be cautious with new opportunities; seek advice from trusted financial professionals if unsure.\n- ❖ Regularly monitor your investments to ensure alignment with your financial goals. Adjust your investments based on performance and market conditions.",
+      "token_count_estimate": 192,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Do’s and Don’ts of Investing",
+        "DO’s"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Don’ts of Investing",
+          "original_level": 1
+        },
+        {
+          "heading": "DO’s",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00091",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ Don’t build a copycat portfolio – your objectives may be different from your friend’s.\n- ❖ Avoid making investment decisions based on fear, greed, or social media hype. Rely on data and reasoning.\n- ❖ Don’t fall for get-rich-quick schemes (Ponzi schemes).\n- ❖ Be skeptical of guarantees or unrealistic claims.\n- ❖ Don’t trust unverified advisors or influencers.\n- ❖ Don’t invest in unauthorized products.",
+      "token_count_estimate": 102,
+      "page_start": 28,
+      "page_end": 28,
+      "section_path": [
+        "Do’s and Don’ts of Investing",
+        "DON’Ts"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Don’ts of Investing",
+          "original_level": 1
+        },
+        {
+          "heading": "DON’Ts",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 28,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00092",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "Do’s and Don’ts of Investing",
+        "DON’Ts"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Do’s and Don’ts of Investing",
+          "original_level": 1
+        },
+        {
+          "heading": "DON’Ts",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00093",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A. Invest without any research.\n\nB. Diversify your investments to spread risk\n\nC. Follow every tip from financial influencers without verification.\n\nD. Invest all your money in one high-return scheme",
+      "token_count_estimate": 50,
+      "page_start": 29,
+      "page_end": 29,
+      "section_path": [
+        "QUIZ TIME",
+        "Q1 Which of the following is a recommended practice when investing?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Q1 Which of the following is a recommended practice when investing?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.875
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00094",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A. Regularly reviewing your investment portfolio\n\nB. Falling for schemes that promise extremely high returns with no risk.\n\nC. Setting clear financial goals before investing.\n\nD. Understanding your risk tolerance before making investments.\n\nlogo: NSE",
+      "token_count_estimate": 63,
+      "page_start": 29,
+      "page_end": 30,
+      "section_path": [
+        "QUIZ TIME",
+        "Q2 Which of the following is a common mistake to avoid when investing?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "QUIZ TIME",
+          "original_level": 1
+        },
+        {
+          "heading": "Q2 Which of the following is a common mistake to avoid when investing?",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 29,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 29,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00095",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A trading account is a platform that allows individuals to buy and sell financial securities like stocks and bonds, and it's necessary for executing trades in the financial markets.\n\n**Reduced risk**\n\n**Cost-effective**\n\n**Time-saving**\n\n**Easy tracking**\n\n**Can hold diverse investments**\n\nlogo: NSE",
+      "token_count_estimate": 75,
+      "page_start": 30,
+      "page_end": 31,
+      "section_path": [
+        "Demat & Trading account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Demat & Trading account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 30,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 30,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 31,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00096",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE\n\n**Select a depository participant (DP)**\n\n**Submit an application form, PAN card, and other required documents**",
+      "token_count_estimate": 31,
+      "page_start": 32,
+      "page_end": 32,
+      "section_path": [
+        "How to Open a Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to Open a Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00097",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**Wait for the DP to verify your KYC information and approve your application**\n\n**Receive an account number and password to access your Demat account**\n\nlogo: NSE",
+      "token_count_estimate": 41,
+      "page_start": 32,
+      "page_end": 33,
+      "section_path": [
+        "How to Open a Demat Account"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to Open a Demat Account",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 32,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 32,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 33,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00098",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 34,
+      "page_end": 34,
+      "section_path": [
+        "Precautions For Account Opening"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Precautions For Account Opening",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00099",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Sign, and indicate trading segment preferences (e.g., Cash, F&O, Currency, Derivatives\n\nUnderstand charges, fees, and brokerage applicable on your account.\n\nDerivatives trading requires product understanding.\n\nFor extra facilities (e.g., Running Account, Demat Debit and Pledge Instruction (DDPI), etc.), provide explicit authorization to your stock broker.\n\nEnsure your email ID and mobile number are correctly registered so that you receive all updates.\n\nAlways keep a copy of the account opening form safely for easy reference and details whenever required.\n\nMake sure that all documents submitted at the time of account opening are correct, clear, and updated to avoid any verification or compliance issues.\n\nRead all terms, conditions, and policies carefully before opening the account and clarify any doubts beforehand.\n\nlogo: NSE",
+      "token_count_estimate": 209,
+      "page_start": 34,
+      "page_end": 35,
+      "section_path": [
+        "Precautions For Account Opening"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Precautions For Account Opening",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 34,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 34,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 35,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00100",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**SEBI is the regulator for the securities market in India, established in 1992 to protect investors' interests.**",
+      "token_count_estimate": 29,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00101",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Regulation\n- Supervision\n- Investor Protection\n- Market Development",
+      "token_count_estimate": 18,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI)",
+        "Key Functions:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI)",
+          "original_level": 1
+        },
+        {
+          "heading": "Key Functions:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00102",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "**SEBI: https://www.sebi.gov.in/**",
+      "token_count_estimate": 18,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI)",
+        "Key Functions:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI)",
+          "original_level": 1
+        },
+        {
+          "heading": "Key Functions:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.853
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00103",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Ensures fair trading practices.\n- Protects against fraudulent practices and scams.\n- Provides guidelines for safe investing.",
+      "token_count_estimate": 32,
+      "page_start": 35,
+      "page_end": 35,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI)",
+        "Key Functions:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI)",
+          "original_level": 1
+        },
+        {
+          "heading": "Key Functions:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 35,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00104",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE\n\nFalling for “double returns” can double your loss. Follow only SEBI-registered advisors and pay via SEBI-verified UPI ID.\n\n**CLICK TO PLAY**\n\nphoto: man in traditional cap speaking into a microphone\n\nlogo: NSE\n\n**Beware of \"Double Return\" Scams!**\n\n**#SEBIvsSCAM**\n\nlogo: NSE\n\nFake apps may look real, but the risk is real too. Check SEBI’s verified app list and download only those.\n\n**CLICK TO PLAY**\n\nphoto: woman in traditional attire with decorative peacock fan motif\n\nlogo: NSE\n\n**Beware of fake trading apps!**\n\n\\#SEBIvsSCAM\n\nlogo: NSE\n\nEvery smiling face isn’t real. Beware of deepfake videos — get investment information only from SEBI-authorized sources.\n\n**CLICK TO PLAY**\n\nphoto: man in a maroon turban and plaid shirt adjusting a microphone\n\nlogo: NSE",
+      "token_count_estimate": 194,
+      "page_start": 36,
+      "page_end": 38,
+      "section_path": [
+        "Securities and Exchange Board of India (SEBI)",
+        "Key Functions:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Securities and Exchange Board of India (SEBI)",
+          "original_level": 1
+        },
+        {
+          "heading": "Key Functions:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 36,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 36,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 37,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 38,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00105",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "\\#SEBIvsSCAM\n\nlogo: NSE",
+      "token_count_estimate": 6,
+      "page_start": 38,
+      "page_end": 39,
+      "section_path": [
+        "Beware of Deepfakes!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Beware of Deepfakes!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 38,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00106",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Here’s how you can safeguard your investments by recognizing these everyday tactics.\n\n*Issued in the interest of investor safety by National Stock Exchange of India Ltd.*\n\nicon: illustration of a hacker in a hoodie attacking a computer with various security icons like fingerprint, WiFi, lock, and keyboard\n\nlogo: NSE",
+      "token_count_estimate": 80,
+      "page_start": 39,
+      "page_end": 40,
+      "section_path": [
+        "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SPOT THE SCAMMERS BEFORE THEY SPOT YOU!",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 39,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 39,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00107",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Scammers provide fraudulent trading platforms falsely claiming or suggesting affiliation with its registered Foreign Portfolio Investors (FPIs). These platforms are misleading individuals by claiming to offer them trading opportunities through FPI or Foreign Institutional Investor (FII) sub-accounts or institutional accounts with special privileges.\n\nicon: laptop showing stock candlestick chart with BUY and SELL indicators and dollar symbols",
+      "token_count_estimate": 112,
+      "page_start": 40,
+      "page_end": 40,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "1 FOREIGN PORTFOLIO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "1 FOREIGN PORTFOLIO",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00108",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Scammers create unregulated trading apps that appear legitimate to lure investors into disclosing their account information. The apps' ‘apk’ files are sent to investors to download using various social media and are not listed on official stores. NEVER DOWNLOAD UNKNOWN FILES even if sent by friends or contacts listed on your phone or computer.\n\nicon: two people using a key to unlock a phone screen with a warning sign and password",
+      "token_count_estimate": 109,
+      "page_start": 40,
+      "page_end": 40,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "2 FAKE TRADING APPS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "2 FAKE TRADING APPS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00109",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "“FOLLOW MY CHANNEL” and “JOIN MY CHAT GROUP” are amongst the biggest red flags to spot! SEBI registered stockbrokers NEVER OFFER TIPS and advice on chat groups. Do not trust any testimonials or credit receipts from other investors claiming to have received expert advice and returns from these chats as they are fabrications designed to lure you.\n\nicon: person on a video call with question mark, surrounded by chat bubbles and social media icons\n\nlogo: NSE",
+      "token_count_estimate": 115,
+      "page_start": 40,
+      "page_end": 41,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "3 UNREGISTERED INVESTMENT ADVICE VIA SOCIAL/MESSAGING PLATFORMS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "3 UNREGISTERED INVESTMENT ADVICE VIA SOCIAL/MESSAGING PLATFORMS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 40,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 40,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00110",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: 4",
+      "token_count_estimate": 3,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00111",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "The faces of celebrities, public figures, professors, chief analysts, people of repute, the Govt. official emblem, and other well-established organizations are often illegally used to convince investors of their endorsements. NEVER SUBSCRIBE TO UNVERIFIED CLAIMS AND PROFILES. In a world of rapidly developing AI, ACCEPT NOTHING AT FACE VALUE.\n\nSubscribe\n\nicon: 5",
+      "token_count_estimate": 91,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "DEEPFAKE VIDEOS OF INFLUENCERS/PUBLIC FIGURES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "DEEPFAKE VIDEOS OF INFLUENCERS/PUBLIC FIGURES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.381
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00112",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Opinion trading scams in the securities market mislead users into betting on financial outcomes under the guise of legitimate trading, without involving actual securities. These platforms mimic stock market behavior but operate outside SEBI’s regulation, exposing users to high risk and no legal protection.\n\nicon: OPINION TRADING infographic with expert commentary, news, market sentiment gauge, buy and sell buttons\n\nicon: 6",
+      "token_count_estimate": 107,
+      "page_start": 41,
+      "page_end": 41,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "OPINION TRADING"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "OPINION TRADING",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00113",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Registered stockbrokers NEVER ASK FOR YOUR LOGIN ID & PASSWORD. Providing your account credentials to anyone gives them direct access to your funds. This ultimately leads to your account being flushed and deleted without any chance of recovery. CHANGE YOUR PASSWORDS REGULARLY and NEVER SHARE YOUR CREDENTIALS WITH ANYONE.\n\nicon: credit card being swiped by a burglar on a smartphone showing login screen\n\nlogo: NSE",
+      "token_count_estimate": 104,
+      "page_start": 41,
+      "page_end": 42,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "GOOD DIGITAL PRACTICES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "GOOD DIGITAL PRACTICES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 41,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 41,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 42,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00114",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Don’t fall for stock tips or investment advice provided under the guise of providing free / paid trading courses. \"You’ll definitely make money”—nobody can promise that. Scammers also use fake success stories and flashy ads to trick people into paying. If someone guarantees profits, it’s a big warning sign—stay away! Fake agents may also present themselves as SEBI-registered intermediaries who are making large returns through stock trading. If they offer to trade on your behalf with advertisements that say – ‘ASSURED’‘GUARANTEED’ ‘5X’ ‘10X’and sometimes even ‘100X RETURNS!’ - it’s a SCAM!",
+      "token_count_estimate": 149,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "7 PAID TRADING COURSE WITH GUARANTEED RETURNS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "7 PAID TRADING COURSE WITH GUARANTEED RETURNS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00115",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Don't fall for the hype. It is a fraudulent market practices that may leave investors with significant loss. Scammers buy stocks in large quantity and then artificially inflate its price using fake news and hype. Scammers then sell these stocks which crashes the prices.",
+      "token_count_estimate": 68,
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "8 PUMP & DUMP SCAM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "8 PUMP & DUMP SCAM",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00116",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Dabba Trading is an illegal trading in which prices of securities on recognized stock exchanges are used as benchmarks and the investor’s trades do not get executed on the stock exchange system but in the dabba operator’s books only. Trading outside the Stock Exchange through unregistered entities is prohibited by law. No compensation or support is available for such dealings. Always trade with SEBI registered intermediaries.\n\nlogo: NSE",
+      "token_count_estimate": 110,
+      "page_start": 42,
+      "page_end": 43,
+      "section_path": [
+        "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+        "9 DABBA TRADING"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Here are 9 COMMON TACTICS SCAMMERS USE – Investors must be aware of",
+          "original_level": 1
+        },
+        {
+          "heading": "9 DABBA TRADING",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 42,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00117",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Do not get lured with guaranteed / fixed returns in the securities market. Guaranteed returns are illegal in the securities market. Do not accept any offer at face value.\n\n❖ Avoid unsolicited messages from unknown sources. Verify any news from official websites like SEBI, NSE, company website.\n\n❖ Do not download unregulated trading apps or join chat groups offering advice.\n\n❖ Deal only with SEBI registered intermediaries. Verify the details of the intermediary: https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes\n\n❖ Download trading apps only of SEBI registered Trading Members from App Store or Google. Verify the details of the apps on: https://investor.sebi.gov.in/Investor-support.html\n\n❖ Transfer funds only to registered client bank accounts of the stockbroker. Verify the bank accounts on: https://enit.nseindia.com/MemDirWeb/form/tradingMemberLocator_beta.jsp\n\n❖ Starting October 1st, 2025, SEBI has introduced Structured UPI mechanism with features like thumbs-up inside a green triangle & SEBI check before making payment to any SEBI registered intermediary. This feature facilitates you to make payments only to SEBI registered intermediaries.(abc.brk\\@validbank)\n\n❖ Report any fraudulent activity to [www.cybercrime.gov.in](http://www.cybercrime.gov.in) or call 1930. For investor support call 1800 266 0050.\n\nlogo: NSE",
+      "token_count_estimate": 339,
+      "page_start": 43,
+      "page_end": 44,
+      "section_path": [
+        "HOW CAN YOU PROTECT YOURSELF?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HOW CAN YOU PROTECT YOURSELF?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 43,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 43,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 44,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00118",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- ❖ SEBI mandates intermediaries to follow Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) guidelines.\n- ❖ Investor Responsibilities & Protections\n- ❖ Investors must undergo Client Due Diligence (CDD) including identity verification, beneficial ownership disclosure, update personal and financial information regularly with intermediaries.\n- ❖ Avoid anonymous or fictitious accounts. High-risk clients (e.g., PEPs, NGOs, foreign investors) require enhanced scrutiny/due diligence.\n- ❖ Investors should be aware of the risks and cooperate with intermediaries during onboarding and transactions.\n- ❖ Investors must provide accurate and complete KYC documents.\n- ❖ Transactions are monitored for suspicious activity; STRs (Suspicious Transaction Reports) may be filed without investor notification.\n- ❖ SEBI ensures confidentiality and protection of investor data under AML/CFT framework.",
+      "token_count_estimate": 227,
+      "page_start": 44,
+      "page_end": 44,
+      "section_path": [
+        "AML & CFT Guidelines in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AML & CFT Guidelines in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00119",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "image: AML & CFT in the Securities Market — Investor’s Perspective\n\nlogo: NSE",
+      "token_count_estimate": 20,
+      "page_start": 44,
+      "page_end": 45,
+      "section_path": [
+        "AML & CFT Guidelines in Securities Market"
+      ],
+      "section_path_details": [
+        {
+          "heading": "AML & CFT Guidelines in Securities Market",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 44,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 45,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00120",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Investors now have easier access to various fixed-income instruments through the online bond platforms.\n- Investors must understand the underlying features, risks, and costs associated with such investments.\n- YTM is not a guaranteed return—it can fluctuate based on factors such as changes in market interest rates, liquidity conditions, time to maturity, and the creditworthiness of the issuer.\n- Coupon rate refers to the fixed annual interest paid by the issuer which provides regular income. Payments are not risk-free and dependent on the financial health and credit reliability of the issuer. Bond prices and yields have an inverse relationship",
+      "token_count_estimate": 164,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Online Bond Platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Online Bond Platforms",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00121",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "screenshot: Bond platform dashboard with line chart, bar chart, donut charts, and Bond Listings table",
+      "token_count_estimate": 26,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Online Bond Platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Online Bond Platforms",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00122",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- Before investing through any online bond platform, investors must take into account several important factors such as checking the bond’s credit rating, the issuer’s track record in timely repayments, the liquidity of the instrument, settlement timelines, and the tax implications of the investment.\n- Investors are urged to exercise caution and avoid transacting on unregistered online bond platforms. Investors should verify the registration status of the OBPPs prior to transacting, and deal only with SEBI-registered entities, in order to safeguard their interests.\n- SEBI website: https://www.sebi.gov.in/online-bond-platform-providers.html",
+      "token_count_estimate": 162,
+      "page_start": 45,
+      "page_end": 45,
+      "section_path": [
+        "Online Bond Platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Online Bond Platforms",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 45,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00123",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 46,
+      "page_end": 46,
+      "section_path": [
+        "Online Bond Platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Online Bond Platforms",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 46,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00124",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "With an aim to enhance access and facilitate resolution of investor complaints, Common Investor Service Centres have been operationalised across the country. To find a CISC near you, click here: https://www.nseindia.com/contact/investor-services-centre\n\nlogo: NSE",
+      "token_count_estimate": 66,
+      "page_start": 46,
+      "page_end": 46,
+      "section_path": [
+        "COMMON INVESTOR SERVICE CENTRES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON INVESTOR SERVICE CENTRES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 46,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 46,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00125",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "A mission to empower every Indian in their investment journey\n\n**37 Common Investor Service Centers Pan India**\n\nmap: Map of India with 37 location pins marking Common Investor Service Centre locations across the country\n\nlogo: NSE\n\nlogo: SEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\n\nSecurities and Exchange Board of India\n\nlogo: NISM\n\nNational Institute of Securities Markets\n\nA Capacity Building Initiative of SEBI",
+      "token_count_estimate": 103,
+      "page_start": 46,
+      "page_end": 47,
+      "section_path": [
+        "COMMON INVESTOR SERVICE CENTRES",
+        "Common Investor Service Centres"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON INVESTOR SERVICE CENTRES",
+          "original_level": 1
+        },
+        {
+          "heading": "Common Investor Service Centres",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 46,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 46,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 46,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 0,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00126",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "Available in Hindi and English languages\n\nphoto: person using laptop with certificate, trophy and award icons\n\n**FREE**\n**(Study Material and No Exam Fee)**",
+      "token_count_estimate": 39,
+      "page_start": 47,
+      "page_end": 47,
+      "section_path": [
+        "SEBI- Investor Awareness Test"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 47,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00127",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "- **To create Investor awareness and education in securities markets**\n- **To scale up securities market related knowledge among the investing public**\n- **To develop right attitude/behavior when investing in the market**",
+      "token_count_estimate": 56,
+      "page_start": 47,
+      "page_end": 47,
+      "section_path": [
+        "SEBI- Investor Awareness Test",
+        "Exam Objectives:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Exam Objectives:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 47,
+          "item_index": 12,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00128",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: SCAN FOR REGISTRATION\n\n**SCAN FOR REGISTRATION**\n\nicon: phone +91 8080806476\n\nicon: email ****\n\nlogo: NSE",
+      "token_count_estimate": 28,
+      "page_start": 47,
+      "page_end": 48,
+      "section_path": [
+        "SEBI- Investor Awareness Test",
+        "Exam Objectives:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SEBI- Investor Awareness Test",
+          "original_level": 1
+        },
+        {
+          "heading": "Exam Objectives:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 47,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 47,
+          "item_index": 16,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00129",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+      "token_count_estimate": 18,
+      "page_start": 48,
+      "page_end": 48,
+      "section_path": [
+        "Saa₹thi App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Saa₹thi App",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00130",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: user profile User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: resources Resources and Educational Videos designed to increase investor awareness.\n\nicon: megaphone Unbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass Reliable and essential insights into the securities market.\n\nicon: clock Vital for young investors, who are at the beginning of their financial journey\n\nicon: calculator Access a range of Financial Tools and Calculators,\n\nicon: health checkup Do your Financial Health Check-up,\n\nlogo: SEBI Saa₹thi Investor Education\n\ncode: SEBI app download\n\ncode: SEBI app download\n\nscreenshot: SEBI Saa₹thi app interface showing Money Matters and SIP Calculator\n\n*Empower yourself in the world of investing*\n\nlogo: NSE",
+      "token_count_estimate": 204,
+      "page_start": 48,
+      "page_end": 49,
+      "section_path": [
+        "Saa₹thi App",
+        "UNLOCK THE WEALTH OF KNOWLEDGE WITH Saa₹thi App"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Saa₹thi App",
+          "original_level": 1
+        },
+        {
+          "heading": "UNLOCK THE WEALTH OF KNOWLEDGE WITH Saa₹thi App",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 48,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 48,
+          "item_index": 15,
+          "type": "text"
+        },
+        {
+          "page_number": 49,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00131",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: SCORES Redressal Process Flow",
+      "token_count_estimate": 11,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00132",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"1\"]\n    B[\"2\"]\n    C[\"3\"]\n    D[\"4\"]\n    E[\"5\"]\n    F[\"Investor\"]\n    G[\"Lodge Complaint\"]\n    H[\"Entity to submit Action Taken Report Within 21 calendar Days\"]\n    I[\"Designated Body To submit Action Taken Report Within 10 calendar Days\"]\n    J[\"SEBI\"]\n    K[\"Online Dispute Resolution\"]\n    A --> B\n    B -- \"Auto Assign to Entity\" --> C\n    C -- \"Auto Escalate/First level review Within 15 Calendar Days\" --> D\n    D -- \"Auto Escalate/Second level review Within 15 Calendar Days\" --> E\n    E -.-> K\n    K -.-> A\n    K -.-> E\n    subgraph \" \"\n    direction TB\n    L[\"Can Opt for online dispute resolution at any stage\"]\n    end\n```",
+      "token_count_estimate": 191,
+      "page_start": 49,
+      "page_end": 49,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 49,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00133",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 50,
+      "page_end": 50,
+      "section_path": [
+        "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+        "SCORES Redressal Process Flow"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SCORES 2.0 - Online Grievance Redressal Facilitation Platform",
+          "original_level": 1
+        },
+        {
+          "heading": "SCORES Redressal Process Flow",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 50,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00134",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "The SMART ODR Portal – Securities Market Approach for Resolution Through ODR Portal, has been established by the 7 Market Infrastructure Institutions together with ODR Institutions to help investors access efficient dispute resolution fully online.\n\nFollow the steps below to resolve a dispute.",
+      "token_count_estimate": 74,
+      "page_start": 50,
+      "page_end": 50,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 50,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 50,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00135",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "list",
+      "content": "1. **Register on SMART ODR Portal**\n  - Click on Create Account to register on the platform.\n2. **FILE A NEW DISPUTE**\n  - Click on File a New Dispute to begin.\n3. **Select Intermediary**\n  - Select the Intermediary against whom you wish to file a dispute.\n4. **Select Category**\n  - Select the relevant Categories for your dispute.\n5. **Enter Dispute Details**\n  - Fill details of the dispute and attach relevant files or documents.\n6. **Track Resolution Progress**\n  - Once your dispute is filed, track progress easily under the Dispute Timeline.",
+      "token_count_estimate": 137,
+      "page_start": 50,
+      "page_end": 50,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 50,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": true,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00136",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "logo: NSE",
+      "token_count_estimate": 3,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00137",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Investor Awareness Series",
+      "token_count_estimate": 11,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "INVESTOR AWARENESS SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "INVESTOR AWARENESS SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00138",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Investing Demystified Series",
+      "token_count_estimate": 12,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "INVESTING DEMYSTIFIED SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "INVESTING DEMYSTIFIED SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00139",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Parsi Café Series",
+      "token_count_estimate": 9,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "PARSI CAFÉ SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "PARSI CAFÉ SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00140",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Father & Son Series",
+      "token_count_estimate": 10,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "FATHER & SON SERIES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "FATHER & SON SERIES",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00141",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Podcast – Shashakt Niveshak",
+      "token_count_estimate": 12,
+      "page_start": 51,
+      "page_end": 51,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "PODCAST – SHASHAKT NIVESHAK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "PODCAST – SHASHAKT NIVESHAK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00142",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: QR code for Money Minded Malini\n\nlogo: NSE",
+      "token_count_estimate": 12,
+      "page_start": 51,
+      "page_end": 52,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "MONEY MINDED MALINI"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "MONEY MINDED MALINI",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 51,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00143",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "icon: Facebook **NSE India**\n\nicon: Instagram **@nseindia**\n\nicon: YouTube **NSE India**\n\nicon: X **@NSEIndia**\n\nicon: LinkedIn **NSE India**\n\nFollow us on your favorite social media channel to stay connected with important information related to the financial and capital markets.\n\ncode: YouTube channel QR code\n\nSubscribe to our YouTube channel to get regular updates on the capital market.\n\nlogo: NSE",
+      "token_count_estimate": 101,
+      "page_start": 52,
+      "page_end": 53,
+      "section_path": [
+        "ODR – ONLINE DISPUTE RESOLUTION",
+        "We are also present on these platforms"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ODR – ONLINE DISPUTE RESOLUTION",
+          "original_level": 1
+        },
+        {
+          "heading": "We are also present on these platforms",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 52,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 52,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.1
+    },
+    {
+      "chunk_id": "pragati-basics-capital-markets-english-2025:00144",
+      "document_id": "pragati-basics-capital-markets-english-2025",
+      "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+      "chunk_type": "prose",
+      "content": "code: NSE Investor Awareness Program QR code\n\n**NSE Investor Awareness Program**\n\nSoch kar\n\nSamajh kar\n\nInvest kar\n\nicon: traffic light with red, yellow, and green lights",
+      "token_count_estimate": 43,
+      "page_start": 53,
+      "page_end": 53,
+      "section_path": [
+        "FEEDBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FEEDBACK",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 53,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 53,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 3,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 6,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 8,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 9,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 10,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 3,
+      "item_index": 11,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 4,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 5,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 10,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart, caption] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "item_index": 6,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart, caption] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 0 'Value Investors' expects numeric, got 'Growth Investors' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "item_index": 3,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Day Traders' expects datetime, got 'Swing Traders' in row 1"
+        },
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, footer, chart, text] but no table/form"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "2 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 18,
+      "item_index": 15,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 21,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 23,
+      "item_index": 4,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [text, image, paragraph_title, footer, chart] but no table/form"
+        }
+      ]
+    },
+    {
+      "page_number": 23,
+      "item_index": 7,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 24,
+      "item_index": 2,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "layout_lvm_disagreement",
+          "details": "layout detected [image, chart, paragraph_title, footer] but no table/form"
+        }
+      ]
+    },
+    {
+      "page_number": 34,
+      "item_index": 3,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 14,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 15,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 16,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 17,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 18,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 51,
+      "item_index": 19,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 53,
+      "item_index": 10,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+%PDF-1.4
+% synthetic fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1175 >>
+stream
+BT
+/F1 8 Tf
+50 760 Td
+12 TL
+(BUNDLE CAMS VALUATION - SYNTHETIC CONSOLIDATED STATEMENT) Tj
+T*
+(Investor: Rohan Sharma | Valuation date: 15-Nov-2026) Tj
+T*
+(Direct Plan - Growth folios; values and account references are fictitious.) Tj
+T*
+() Tj
+T*
+(AMC / scheme name \(wrapped\)                 Category       ISIN          Folio) Tj
+T*
+(Purchase date   Units      NAV date       NAV       Invested cost  Current value) Tj
+T*
+(PPFAS Mutual Fund - Parag Parikh Flexi Cap) Tj
+T*
+(  Fund - Direct Plan - Growth               Flexi Cap      INF000000A11 90012345/67) Tj
+T*
+(01-JUL-2026     950.000    15-Nov-2026    84.21     72,000.00      80,000.00) Tj
+T*
+(Identifier: PPFAS-FLEXI-001 | Asset type: Mutual Fund) Tj
+T*
+() Tj
+T*
+(HDFC Mutual Fund - HDFC Flexi Cap Fund) Tj
+T*
+(  - Direct Plan - Growth                     Flexi Cap      INF000000B10 81234567/89) Tj
+T*
+(15-AUG-2026     1,310.000  15-Nov-2026    61.07     68,000.00      80,000.00) Tj
+T*
+(Identifier: HDFC-FLEXI-002 | Asset type: Mutual Fund) Tj
+T*
+() Tj
+T*
+(Category subtotal: Flexi Cap; two folios; invested INR 1,40,000.00;) Tj
+T*
+(current value INR 1,60,000.00.) Tj
+ET
+BT
+/F1 8 Tf
+500 24 Td
+(Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000029 00000 n 
+0000000078 00000 n 
+0000000135 00000 n 
+0000000261 00000 n 
+0000001487 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1555
+%%EOF

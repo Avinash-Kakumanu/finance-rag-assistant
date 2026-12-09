@@ -1,0 +1,1430 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "mutual-funds-for-advanced",
+    "source_pdf": "mutual-funds-for-advanced.pdf",
+    "source_job_id": "pjb-0wro0m6dk24lyuri31yemo899qwu",
+    "source_page_count": 21,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 40,
+  "chunks": [
+    {
+      "chunk_id": "mutual-funds-for-advanced:00001",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00002",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Absolute returns\n- CAGR\n- Risk adjusted returns (RaR)",
+      "token_count_estimate": 14,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "RETURNS IN MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RETURNS IN MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00003",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "RETURNS IN MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "RETURNS IN MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00004",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Identify your goals\n- Know your risk appetite",
+      "token_count_estimate": 12,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00005",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY"
+      ],
+      "section_path_details": [
+        {
+          "heading": "THINGS TO KEEP IN MIND BEFORE STARTING YOUR MUTUAL FUND INVESTMENT JOURNEY",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00006",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Track record of fund managers\n- Reputation of mutual fund company\n- Schemes should have a track record\n- Consider costs\n- Comparative performance\n- Risk involved",
+      "token_count_estimate": 41,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "SELECTING RIGHT FUNDS",
+        "ACTIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SELECTING RIGHT FUNDS",
+          "original_level": 1
+        },
+        {
+          "heading": "ACTIVE FUNDS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00007",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "SELECTING RIGHT FUNDS",
+        "ACTIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SELECTING RIGHT FUNDS",
+          "original_level": 1
+        },
+        {
+          "heading": "ACTIVE FUNDS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00008",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Tracking error and tracking difference",
+      "token_count_estimate": 10,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "PASSIVE FUNDS",
+        "INDEX FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "PASSIVE FUNDS",
+          "original_level": 1
+        },
+        {
+          "heading": "INDEX FUNDS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00009",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Impact costs\n- Average trading volume",
+      "token_count_estimate": 10,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "PASSIVE FUNDS",
+        "ETF"
+      ],
+      "section_path_details": [
+        {
+          "heading": "PASSIVE FUNDS",
+          "original_level": 1
+        },
+        {
+          "heading": "ETF",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00010",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "PASSIVE FUNDS",
+        "ETF"
+      ],
+      "section_path_details": [
+        {
+          "heading": "PASSIVE FUNDS",
+          "original_level": 1
+        },
+        {
+          "heading": "ETF",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00011",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- NFO is not IPO\n- Investing all your money in one fund\n- Following others\n- Timing the market\n- Exiting mid way",
+      "token_count_estimate": 28,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "COMMON PITFALLS IN SELECTING MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON PITFALLS IN SELECTING MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00012",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "COMMON PITFALLS IN SELECTING MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMMON PITFALLS IN SELECTING MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00013",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- 5-6 schemes are adequate\n- Invest in open ended schemes for better flexibility\n- Invest in schemes with good track record\n- Include equity, hybrid, debt and passive funds",
+      "token_count_estimate": 43,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "STEPS TO CREATE AN IDEAL PORTFOLIO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "STEPS TO CREATE AN IDEAL PORTFOLIO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00014",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "STEPS TO CREATE AN IDEAL PORTFOLIO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "STEPS TO CREATE AN IDEAL PORTFOLIO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00015",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Scheme Information Document (SID)\n- Contains information specific to each MF scheme\n- Concise and detailed information on schemes that investors should know",
+      "token_count_estimate": 40,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00016",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SOME RELEVANT DOCUMENTS THAT YOU MUST REFER TO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00017",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "Contains information with regards to each mutual fund and is common across all schemes of a mutual fund\n\nlogo: SBI",
+      "token_count_estimate": 29,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "STATEMENT OF ADDITIONAL INFORMATION (SAI)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "STATEMENT OF ADDITIONAL INFORMATION (SAI)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00018",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Abridged version of SID\n- Simple to understand and contains key / essential information",
+      "token_count_estimate": 23,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "KEY INFORMATION MEMORANDUM (KIM)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "KEY INFORMATION MEMORANDUM (KIM)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00019",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "KEY INFORMATION MEMORANDUM (KIM)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "KEY INFORMATION MEMORANDUM (KIM)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00020",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- **Fact sheets help you assess a scheme and keep track of its performance**\n- **Issued every month**\n- **Easy to understand and provides a snapshot of the scheme**\n- **Show following key information at a glance:**\n  - **NAV**\n  - **Returns**\n  - **Fund Managers managing the portfolio**\n  - **Riskometer**\n  - **Other statistics allowing investors to compare mutual funds and decide which ones to invest in**",
+      "token_count_estimate": 103,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "FACTSHEET"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FACTSHEET",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00021",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "FACTSHEET"
+      ],
+      "section_path_details": [
+        {
+          "heading": "FACTSHEET",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00022",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Pre-requisites\n  1. KYC (Know Your Customer) Process\n  2. PAN Card\n  3. Bank Account\n- Steps to complete KYC Process\nVisit any MF Branch Investor Service Centre / Branch with required KYC Documents, namely\n  4. Address Proof - Aadhaar Card, Passport, Tel. bill etc.\n  5. Identity Proof - PAN Card, Aadhaar Card, Passport, Voter’s card etc\n- Submit Completed KYC form with photograph with required documents\n- After completing KYC, youcan open a MF Folio with any Mutual Fund and start investing.",
+      "token_count_estimate": 125,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "STEPS TO INVEST IN MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "STEPS TO INVEST IN MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00023",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "STEPS TO INVEST IN MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "STEPS TO INVEST IN MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00024",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Physical Mode (Traditional/ Paper based)\n- Online Mode",
+      "token_count_estimate": 14,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "MODE OF INVESTMENT"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MODE OF INVESTMENT",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00025",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "MODE OF INVESTMENT"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MODE OF INVESTMENT",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00026",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Facility that enables an individual unitholder to nominate a person, who can claim the units held by the unitholder in the event of death the unitholder\n- Nomination can be made at the time of initial application for purchase of units\n- Nomination once made can be changed subsequently any time and any number of times\n- Investors can nominate up to 10 nominees",
+      "token_count_estimate": 91,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "NOMINATION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "NOMINATION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00027",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "NOMINATION"
+      ],
+      "section_path_details": [
+        {
+          "heading": "NOMINATION",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00028",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Contact the Investor Relations Officer of the Mutual Fund\n- Name and contact details of the Investor Relations Officer are available in SID and also on the website of fund houses\n- If you are not happy with the resolution, you can reach out to SEBI through SEBI Complaints Redress System (SCORES) platform",
+      "token_count_estimate": 77,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "COMPLIANT REDRESSAL AND SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMPLIANT REDRESSAL AND SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00029",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "COMPLIANT REDRESSAL AND SCORES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "COMPLIANT REDRESSAL AND SCORES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00030",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- Capital gains\n- Dividend income",
+      "token_count_estimate": 9,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00031",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00032",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "table",
+      "content": "### Equity Oriented Funds\n\n| Type of Tax              | Individual / HUF                   | Domestic Company                   | NRI                                |\n| ------------------------ | ---------------------------------- | ---------------------------------- | ---------------------------------- |\n| Short Term Capital Gains | 20%                                | 20%                                | 20%                                |\n| Long Term Capital Gains  | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh |",
+      "token_count_estimate": 214,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 0,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Equity Oriented Funds<br/>Type of Tax",
+          "Equity Oriented Funds<br/>Individual / HUF",
+          "Equity Oriented Funds<br/>Domestic Company",
+          "Equity Oriented Funds<br/>NRI"
+        ],
+        [
+          "Short Term Capital Gains",
+          "20%",
+          "20%",
+          "20%"
+        ],
+        [
+          "Long Term Capital Gains",
+          "12.5% on gains above Rs. 1.25 lakh",
+          "12.5% on gains above Rs. 1.25 lakh",
+          "12.5% on gains above Rs. 1.25 lakh"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.644
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00033",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00034",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "table",
+      "content": "### Debt Oriented Funds\n\n| Type of Tax              | Individual / HUF                   | Domestic Company                   | NRI                                |\n| ------------------------ | ---------------------------------- | ---------------------------------- | ---------------------------------- |\n| Short Term Capital Gains | As per investor's slab rate        | As per investor's slab rate        | As per investor's slab rate        |\n| Long Term Capital Gains  | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh | 12.5% on gains above Rs. 1.25 lakh |",
+      "token_count_estimate": 229,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 0,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Debt Oriented Funds<br/>Type of Tax",
+          "Debt Oriented Funds<br/>Individual / HUF",
+          "Debt Oriented Funds<br/>Domestic Company",
+          "Debt Oriented Funds<br/>NRI"
+        ],
+        [
+          "Short Term Capital Gains",
+          "As per investor's slab rate",
+          "As per investor's slab rate",
+          "As per investor's slab rate"
+        ],
+        [
+          "Long Term Capital Gains",
+          "12.5% on gains above Rs. 1.25 lakh",
+          "12.5% on gains above Rs. 1.25 lakh",
+          "12.5% on gains above Rs. 1.25 lakh"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.644
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00035",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00036",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "table",
+      "content": "| TDS on Redemptions by NRIs | TDS on Redemptions by NRIs    | TDS on Redemptions by NRIs     |\n| -------------------------- | ----------------------------- | ------------------------------ |\n| Equity Funds               | Short Term (Within 12 Months) | 15%                            |\n|                            | Long Term (After 12 Months)   | 10% on gains over Rs. 1 lakh   |\n| Debt Funds                 | Short Term (Within 36 Months) | As per the applicable tax rate |\n|                            | Long Term (After 36 Months)   | 20% on gains over Rs. 1 lakh   |",
+      "token_count_estimate": 182,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 0,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "TDS on Redemptions by NRIs",
+          "TDS on Redemptions by NRIs",
+          "TDS on Redemptions by NRIs"
+        ],
+        [
+          "Equity Funds",
+          "Short Term (Within 12 Months)",
+          "15%"
+        ],
+        [
+          "",
+          "Long Term (After 12 Months)",
+          "10% on gains over Rs. 1 lakh"
+        ],
+        [
+          "Debt Funds",
+          "Short Term (Within 36 Months)",
+          "As per the applicable tax rate"
+        ],
+        [
+          "",
+          "Long Term (After 36 Months)",
+          "20% on gains over Rs. 1 lakh"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00037",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "TAXATION",
+        "TYPES OF INCOME"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TAXATION",
+          "original_level": 1
+        },
+        {
+          "heading": "TYPES OF INCOME",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00038",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "list",
+      "content": "- You can evaluate performance of mutual funds through CaGR and RaR\n- Better to invest in a scheme with good track record\n- For passive funds, you need to look at tracking error and tracking difference\n- Fact sheets help you assess a scheme better\n- You can reach out to SEBI through SCORES platform for resolution of grievances",
+      "token_count_estimate": 82,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "SUMMING UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SUMMING UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00039",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "SUMMING UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SUMMING UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-advanced:00040",
+      "document_id": "mutual-funds-for-advanced",
+      "source_pdf": "mutual-funds-for-advanced.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "THANK YOU"
+      ],
+      "section_path_details": [
+        {
+          "heading": "THANK YOU",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": []
+}

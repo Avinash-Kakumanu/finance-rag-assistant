@@ -1,0 +1,3109 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "introduction-to-exchange-traded-funds-etfs",
+    "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+    "source_job_id": "pjb-2aw1btqy228znvjkn462vrobmfv6",
+    "source_page_count": 27,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 71,
+  "chunks": [
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00001",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: Securities and Exchange Board of India",
+      "token_count_estimate": 11,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00002",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "photo: Modern glass-facade building of the SEBI office",
+      "token_count_estimate": 14,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [
+        "भारतीय प्रतिभूति और विनिमय बोर्ड",
+        "Securities and Exchange Board of India"
+      ],
+      "section_path_details": [
+        {
+          "heading": "भारतीय प्रतिभूति और विनिमय बोर्ड",
+          "original_level": 1
+        },
+        {
+          "heading": "Securities and Exchange Board of India",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00003",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n❖ Information contained in this presentation is as on May 09, 2022.\n\n❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market .\n\n❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n\n❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n\n❖ Suggestions or feedbacks, if any, may please be sent by mail to .",
+      "token_count_estimate": 138,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "Disclaimer"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Disclaimer",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 2,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00004",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI\n\n1. What are ETFs? - Overview; 2. Advantages of investing in ETFs;\n3\\. Difference between ETFs, Stocks & MFs; 4. Types of ETFs; 5. How to apply for ETFs – during NFO; 6. How to invest in ETFs at SEs (Post closure of NFO); 7. iNAV and Market / Traded price of ETF; 8. Redemption of ETF units by AMC; 9. Buying ETFs directly from AMC (Bulk deal); 10. Tax on ETF Trades, etc.; 11. Points to ponder before investing.\n\nimage: Word cloud of ETF-related terms including ETF, fund, index, exchange, market, traded, stocks, benchmark, growth, portfolio, expense ratio",
+      "token_count_estimate": 146,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "Flow of Presentation"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Flow of Presentation",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00005",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00006",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "icon: downward arrow\n\nETF are like diversified mutual funds that are listed and traded on the stock exchange\n\nOperationally are like Mutual Fund\n\nTrade like Shares\n\nicon: upward arrow\n\nicon: circular arrows",
+      "token_count_estimate": 52,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "What are ETFs? Overview",
+        "SHARES EXCHANGE TRADED FUND (ETF) MUTUAL FUND"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        },
+        {
+          "heading": "SHARES EXCHANGE TRADED FUND (ETF) MUTUAL FUND",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 4,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.3
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00007",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI\n\n❖ Funds collected by ETF are invested in securities (debt/equity)/assets (gold/silver) which forms part of an Index/Asset Class.\n\n❖ ETFs try to follow or replicate the performance of benchmark index",
+      "token_count_estimate": 53,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 5,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00008",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- ❑ Objective of ETF is to track the returns of a particular Index, viz. Nifty 50 or Sensex 30,\n- ❑ It will invest in the securities which are part of Nifty 50 or Sensex 30 in the same proportion as that of the index.",
+      "token_count_estimate": 55,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00009",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Holder of ETF units gets exposure similar to that of buying shares of the Index",
+      "token_count_estimate": 21,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00010",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- ❑ Thereby ETF holder gets benefits of diversification at a lower cost.",
+      "token_count_estimate": 18,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 6,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00011",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI\n\n❖ Investment style of ETF units is called Passive Investing.\n\n❖ What is Active Investing Vs. Passive Investing.",
+      "token_count_estimate": 31,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "What are ETFs? Overview"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 6,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00012",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Fund manager invest and tracks returns of the selected securities (Stock picking based on analysis and judgement).\n- Main purpose of fund is to beat benchmark index.\n- To get Alfa Returns (i.e. To get returns above benchmark index).\n- Rely on professional fund managers who manage investments.",
+      "token_count_estimate": 74,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "What are ETFs? Overview",
+        "□ Active Investing -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        },
+        {
+          "heading": "□ Active Investing -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00013",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Fund manager invest in the securities which are part of Index (No stock picking).\n- Main aim of fund is to replicate or follow the returns of Index by making investment in the same proportion as that of the index.\n- To replicate the return of the benchmark index by minimizing the tracking error.\n- No Active fund management required.",
+      "token_count_estimate": 84,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "What are ETFs? Overview",
+        "□ Passive Investing -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "What are ETFs? Overview",
+          "original_level": 1
+        },
+        {
+          "heading": "□ Passive Investing -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00014",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Investing in ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing in ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00015",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Constructed to track an index\n- Open ended mutual fund\n- Lower expense ratio generally as compared to an active fund\n- Lower turnover\n- More transparent",
+      "token_count_estimate": 39,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Investing in ETFs",
+        "Like a fund…"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "Like a fund…",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00016",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "icon: basket of eggs\n\n**Index Fund**",
+      "token_count_estimate": 11,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Investing in ETFs",
+        "Like a fund…"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "Like a fund…",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00017",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Trading flexibility intraday on the exchange\n- Real time price\n- Put limit orders\n- Minimum trading lot is just 1 unit\n- Delivery into your Demat account",
+      "token_count_estimate": 39,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Investing in ETFs",
+        "Like a stock…"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "Like a stock…",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00018",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "icon: cart of eggs\n\n**Stocks**\n\nicon: **ETF**",
+      "token_count_estimate": 17,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "Investing in ETFs",
+        "Like a stock…"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Investing in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "Like a stock…",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 10,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.381
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00019",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI\n\nicon: Buy and Sell speech bubbles\n\nCan be bought/ sold like a stock on the exchange\n\nicon: Limit Order with arrows\n\nAbility to put limit orders\n\nicon: Per Unit money bag with rupee symbol\n\nMinimum trading lot just one unit\n\nicon: Rupee currency symbol with check mark\n\nBuy and Sell at real time prices\n\nicon: DEMAT briefcase\n\nDelivery in your demat account\n\nicon: Low Cost rupee symbol with down arrow\n\nLower Expense ratio, No STT on purchase of units, STT on sale of units is 0.001%\n\nInvestors in ETFs can benefit both the flexibility of a stock as well as the diversification",
+      "token_count_estimate": 147,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "Advantages of ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Advantages of ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 9,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 10,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 11,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 12,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 13,
+          "type": "text"
+        },
+        {
+          "page_number": 8,
+          "item_index": 14,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00020",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Difference between ETFs, Stocks & Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Difference between ETFs, Stocks & Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00021",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "table",
+      "content": "| Functionality                                                                      | ETFs | Stocks | MF Units |\n| ---------------------------------------------------------------------------------- | ---- | ------ | -------- |\n| ❖ Real time trading & pricing throughout market hours                              | ✓    | ✓      | ✗        |\n| ❖ Can be purchased through brokers and /or online trading a/c                      | ✓    | ✓      | ✗        |\n| ❖ Can be traded real time on the Exchange platform                                 | ✓    | ✓      | ✗        |\n| ❖ Is Diversification possible with a single unit                                   | ✓    | ✗      | ✓        |\n| ❖ Returns at par with the market / Index (subject to applicable fees and expenses) | ✓    | ✗      | ✗        |\n| ❖ Paper less investing                                                             | ✓    | ✓      | ✓        |\n| ❖ Exit Load                                                                        | ✗    | ✗      | ✓        |",
+      "token_count_estimate": 257,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "Difference between ETFs, Stocks & Mutual Funds"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Difference between ETFs, Stocks & Mutual Funds",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "Functionality",
+          "ETFs",
+          "Stocks",
+          "MF Units"
+        ],
+        [
+          "❖ Real time trading & pricing throughout market hours",
+          "✓",
+          "✓",
+          "✗"
+        ],
+        [
+          "❖ Can be purchased through brokers and /or online trading a/c",
+          "✓",
+          "✓",
+          "✗"
+        ],
+        [
+          "❖ Can be traded real time on the Exchange platform",
+          "✓",
+          "✓",
+          "✗"
+        ],
+        [
+          "❖ Is Diversification possible with a single unit",
+          "✓",
+          "✗",
+          "✓"
+        ],
+        [
+          "❖ Returns at par with the market / Index (subject to applicable fees and expenses)",
+          "✓",
+          "✗",
+          "✗"
+        ],
+        [
+          "❖ Paper less investing",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        [
+          "❖ Exit Load",
+          "✗",
+          "✗",
+          "✓"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00022",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI\n\n**Equity / Index ETFs**\n\n**Debt ETFs**\n\nicon: plant with leaves\n\n**Gold / Silver ETFs**\n\n**Global Equity ETFs**\n\nlogo: EBI",
+      "token_count_estimate": 40,
+      "page_start": 10,
+      "page_end": 11,
+      "section_path": [
+        "Types of ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Types of ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 10,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 11,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00023",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Equity ETFs are exchange-traded funds that seek to replicate and track a benchmark index like SENSEX, NIFTY, etc., as closely as possible;\n- Equity ETFs offers instant diversification in a tax efficient and cost effective investment.\n- The price fluctuations in Equity ETFs are directly linked to the index it follows,\n- Equity ETF returns are not exactly the same as the benchmark index due to tracking error.\n- Tacking error is the annualized standard deviation of the difference in daily returns between the underlying Index/goods and the NAV of the ETF calculated on a rolling basis.\n- The Lower the tracking error means, more is the accurate replicating of the index .",
+      "token_count_estimate": 169,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "Equity ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Equity ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00024",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Gold ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Gold ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00025",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Gold ETF aims to track the physical gold price.\n- Gold ETFs are units representing physical gold.\n- Gold ETFs – Having flexibility of stock investment and the simplicity of gold investments.\n- Buying an Gold ETFs means an Investor is purchasing Gold in an electronic form.",
+      "token_count_estimate": 69,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "Gold ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Gold ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00026",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Debt ETFs & Global Equity ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt ETFs & Global Equity ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00027",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Debt ETFs invest according to specific Debt Index.\n- Debt ETFs also tracks different fixed income securities depending on an underlying fixed income index like Nifty 8-13 years G-Sec Index or NIFTY 4-8 years G-Sec Index.",
+      "token_count_estimate": 56,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Debt ETFs & Global Equity ETFs",
+        "❖ Debt ETF -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt ETFs & Global Equity ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Debt ETF -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00028",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Allow the investors to take an exposure to international indices.",
+      "token_count_estimate": 17,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "Debt ETFs & Global Equity ETFs",
+        "❖ Global Equity ETF -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Debt ETFs & Global Equity ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Global Equity ETF -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00029",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI\n\n❖ Investor need to have three accounts\n\n**Bank**\n**Account**\n\n**Trading**\n**Account**\n**with Brokers**\n\n**Demat**\n**Account**\n**with DPs**",
+      "token_count_estimate": 52,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "How to invest in ETFs?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 14,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00030",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to invest in ETFs?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00031",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: NFO and On going offer diagram",
+      "token_count_estimate": 11,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to invest in ETFs?",
+        "NFO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs?",
+          "original_level": 1
+        },
+        {
+          "heading": "NFO",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00032",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart TD\n    subgraph \"Primary Market\"\n        A[\"Investor\"]\n        B[\"Fund\"]\n        C[\"Subscription\"]\n        A  B\n        A  C\n    end\n    subgraph \"On going offer\"\n        D[\"Stock Exchanges\"]\n        E[\"Seller\"]\n        F[\"Buyer\"]\n        G[\"Secondary Market\"]\n        H[\"Cash\"]\n        I[\"ETF Units\"]\n        J[\"Cash\"]\n        K[\"ETF Units\"]\n        E  D\n        F  D\n        D  E\n        D  F\n    end\n    A -- \"Buy/Sell\" --> D\n    D -- \"Buy/Sell\" --> A\n```",
+      "token_count_estimate": 128,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "How to invest in ETFs?",
+        "NFO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs?",
+          "original_level": 1
+        },
+        {
+          "heading": "NFO",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 4,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00033",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to invest in ETFs"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00034",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- ₹ 500/- or such other minimum amount",
+      "token_count_estimate": 10,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to invest in ETFs",
+        "❖ During New Fund Offer (NFO) -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ During New Fund Offer (NFO) -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00035",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- On the Exchange :\n1 Unit & in multiples thereof\n- Directly with Fund :\nLarge investors can directly purchase the units from the AMC in stead of buying from exchange",
+      "token_count_estimate": 42,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "How to invest in ETFs",
+        "❖ Post Closure of Fund Offer, Ongoing Basis -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Post Closure of Fund Offer, Ongoing Basis -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00036",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "How to apply for ETFs-during NFO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply for ETFs-during NFO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00037",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- ETF Units available only in dematerialized (electronic) mode.\n- Beneficiary account with a Depository Participant of NSDL/CDSL.\n- Following details to be indicated in the application form :\n  - Depository Participant’s name,\n  - Depository Participant’s ID Number,\n  - Beneficiary account number of the applicant with DP.",
+      "token_count_estimate": 81,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "How to apply for ETFs-during NFO",
+        "❖ How to Apply:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply for ETFs-during NFO",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ How to Apply:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00038",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "How to apply for ETFs-during NFO"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply for ETFs-during NFO",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00039",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Intimation of allotment sent within five days from date of allotment.\n- ETF Units are credited in DP account.",
+      "token_count_estimate": 28,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "How to apply for ETFs-during NFO",
+        "❖ Allotment:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply for ETFs-during NFO",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Allotment:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00040",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Listing of ETF units on the Stock Exchanges.\n  - within 5 working days from the date of allotment.",
+      "token_count_estimate": 25,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "How to apply for ETFs-during NFO",
+        "❖ Listing:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to apply for ETFs-during NFO",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Listing:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00041",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to invest in ETFs at Stock Exchange (Post close of NFO)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs at Stock Exchange (Post close of NFO)",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00042",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Similar to buy / sell of shares in Secondary market.\n- Investor need to place buy / sell order with stock broker.\n- Investors can buy or sell at stock exchange post listing of ETF units .\n- Minimum number of units for buy / sell : 1 (one) unit.",
+      "token_count_estimate": 62,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to invest in ETFs at Stock Exchange (Post close of NFO)",
+        "❖ Buy / Sell ETF units at stock exchange -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs at Stock Exchange (Post close of NFO)",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Buy / Sell ETF units at stock exchange -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00043",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Buying of ETF units -\n  - Payment of funds before the funds pay-in day of the settlement cycle.\n  - ETF units get credited in investor’s demat account after pay-out day.\n- Selling of ETF units -\n  - Delivery of ETF units to broker before securities pay-in day.\n  - Payment gets credited in investor’s bank account after pay-out day.",
+      "token_count_estimate": 84,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "How to invest in ETFs at Stock Exchange (Post close of NFO)",
+        "❖ Settlement of trades in ETF -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "How to invest in ETFs at Stock Exchange (Post close of NFO)",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Settlement of trades in ETF -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00044",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00045",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Value of each unit of ETF calculated by AMC of ETF.",
+      "token_count_estimate": 14,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "❖ Net Asset Value (NAV) of ETF -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Net Asset Value (NAV) of ETF -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00046",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Price at which ETF units brought / sold at stock exchange.\n- Price of ETF changes, based on market demand or supply of ETF.\n  - Price increase, if there are more buyers of ETF.\n  - Price decrease, if there are more sellers of ETF.\n- Market price is premium / discount if traded price is more /less than NAV.",
+      "token_count_estimate": 78,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "❖ Market Price / Traded price of ETF -"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ Market Price / Traded price of ETF -",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00047",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- iNAV reported every 10-15 sec on the website of MF AMC during market hours. Currently, iNAV for Gols and Silver ETFs are also available on Exchange Platform.\n- Before buying or selling decision, check iNAV of ETF units.",
+      "token_count_estimate": 56,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "❖ What is iNAV (Indicative NAV)"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "❖ What is iNAV (Indicative NAV)",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00048",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00049",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "**Quote** As on Aug 31, 2020 12:49:15 IST\n\n**ETF NIFTY**\n\nSeries: EQ |\n\nSymbol: [Redacted] ISIN: [Redacted] Status: Listed | Market Tracker\n\n**123.01** ▼ -1.03 -0.83% | **Pr. Close** 124.04 | **Open** 139.00 | **High** 139.00 | **Low** 122.66 | **Close\\*** -",
+      "token_count_estimate": 107,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Live Quotes on Exchange site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Live Quotes on Exchange site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 21,
+          "item_index": 8,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00050",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "table",
+      "content": "| Trade Snapshot             | Company Information | Peer Comparison | Historical Data |\n| -------------------------- | ------------------- | --------------- | --------------- |\n| Print                      |                     |                 |                 |\n| VWAP                       | 124.05              |                 |                 |\n| Face Value                 | 1.00                |                 |                 |\n| Traded Volume (shares)     | 10,25,063           |                 |                 |\n| Traded Value (lacs)        | 1,271.59            |                 |                 |\n| Free Float Market Cap(Crs) | -                   |                 |                 |\n| 52 week high               | 142.95 (05-MAR-20)  |                 |                 |\n| 52 week low                | 81.00 (23-MAR-20)   |                 |                 |\n| Lower Price Band           | 98.51               |                 |                 |\n| Upper Price Band           | 147.75              |                 |                 |\n| Adjusted Price             | -                   |                 |                 |",
+      "token_count_estimate": 289,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Live Quotes on Exchange site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Live Quotes on Exchange site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 9,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Trade Snapshot",
+          "Company Information",
+          "Peer Comparison",
+          "Historical Data"
+        ],
+        [
+          "Print",
+          "",
+          "",
+          ""
+        ],
+        [
+          "VWAP",
+          "124.05",
+          "",
+          ""
+        ],
+        [
+          "Face Value",
+          "1.00",
+          "",
+          ""
+        ],
+        [
+          "Traded Volume (shares)",
+          "10,25,063",
+          "",
+          ""
+        ],
+        [
+          "Traded Value (lacs)",
+          "1,271.59",
+          "",
+          ""
+        ],
+        [
+          "Free Float Market Cap(Crs)",
+          "-",
+          "",
+          ""
+        ],
+        [
+          "52 week high",
+          "142.95 (05-MAR-20)",
+          "",
+          ""
+        ],
+        [
+          "52 week low",
+          "81.00 (23-MAR-20)",
+          "",
+          ""
+        ],
+        [
+          "Lower Price Band",
+          "98.51",
+          "",
+          ""
+        ],
+        [
+          "Upper Price Band",
+          "147.75",
+          "",
+          ""
+        ],
+        [
+          "Adjusted Price",
+          "-",
+          "",
+          ""
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": null
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00051",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "table",
+      "content": "| Order Book<br/>Buy Qty. | Intra-day Chart<br/>Buy Price | Stock V/s Index Chart<br/>Sell Price | Quarterly Charts<br/>Sell Qty. |\n| ----------------------- | ----------------------------- | ------------------------------------ | ------------------------------ |\n| 837                     | 123.01                        | 123.04                               | 20                             |\n| 21,899                  | 123.00                        | 123.05                               | 868                            |\n| 1                       | 122.99                        | 123.08                               | 10,606                         |\n| 704                     | 122.98                        | 123.09                               | 6,848                          |\n| 1                       | 122.97                        | 123.10                               | 673                            |\n| 7,81,402                | Total Quantity                |                                      | 8,41,006                       |",
+      "token_count_estimate": 264,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Live Quotes on Exchange site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Live Quotes on Exchange site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 10,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Intra-day Chart' expects datetime, got 'Buy Price' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Order Book<br/>Buy Qty.",
+          "Intra-day Chart<br/>Buy Price",
+          "Stock V/s Index Chart<br/>Sell Price",
+          "Quarterly Charts<br/>Sell Qty."
+        ],
+        [
+          "837",
+          "123.01",
+          "123.04",
+          "20"
+        ],
+        [
+          "21,899",
+          "123.00",
+          "123.05",
+          "868"
+        ],
+        [
+          "1",
+          "122.99",
+          "123.08",
+          "10,606"
+        ],
+        [
+          "704",
+          "122.98",
+          "123.09",
+          "6,848"
+        ],
+        [
+          "1",
+          "122.97",
+          "123.10",
+          "673"
+        ],
+        [
+          "7,81,402",
+          "Total Quantity",
+          "",
+          "8,41,006"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00052",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Security-wise Delivery Position (31-Aug-2020 12:00:00) [checked]\n- Value at Risk (VaR in %) [Updated intra-day] [checked]",
+      "token_count_estimate": 39,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Live Quotes on Exchange site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Live Quotes on Exchange site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 11,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00053",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "table",
+      "content": "| Scheme Name               | Current NAV | Previous NAV | % Change |\n| ------------------------- | ----------- | ------------ | -------- |\n| \\[Redacted] ETF Nifty IT  | 18.0908     | 18.1450      | -0.30 %  |\n| \\[Redacted] ETF Hang Seng | 308.9783    | 308.6877     | 0.09 %   |\n| \\[Redacted] ETF Infra     | 335.1102    | 337.4217     | -0.69 %  |\n| \\[Redacted] ETF Junior    | 285.7094    | 292.6763     | -2.38 %  |\n| \\[Redacted] ETF PSU Bank  | 17.1906     | 17.3651      | -2.13 %  |\n| \\[Redacted] ETF Shariah   | 283.6090    | 285.0042     | -0.49 %  |\n| \\[Redacted] ETF Gold      | 45.8506     | 45.6314      | 0.48 %   |\n| \\[Redacted] ETF Bank      | 241.8540    | 246.6444     | -1.94 %  |\n| \\[Redacted] ETF Nifty     | 123.1168    | 124.0638     | -0.76 %  |",
+      "token_count_estimate": 273,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Real Time NAV on AMC site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Real Time NAV on AMC site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 13,
+          "type": "table"
+        }
+      ],
+      "warnings": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ],
+      "table_rows": [
+        [
+          "Scheme Name",
+          "Current NAV",
+          "Previous NAV",
+          "% Change"
+        ],
+        [
+          "[Redacted] ETF Nifty IT",
+          "18.0908",
+          "18.1450",
+          "-0.30 %"
+        ],
+        [
+          "[Redacted] ETF Hang Seng",
+          "308.9783",
+          "308.6877",
+          "0.09 %"
+        ],
+        [
+          "[Redacted] ETF Infra",
+          "335.1102",
+          "337.4217",
+          "-0.69 %"
+        ],
+        [
+          "[Redacted] ETF Junior",
+          "285.7094",
+          "292.6763",
+          "-2.38 %"
+        ],
+        [
+          "[Redacted] ETF PSU Bank",
+          "17.1906",
+          "17.3651",
+          "-2.13 %"
+        ],
+        [
+          "[Redacted] ETF Shariah",
+          "283.6090",
+          "285.0042",
+          "-0.49 %"
+        ],
+        [
+          "[Redacted] ETF Gold",
+          "45.8506",
+          "45.6314",
+          "0.48 %"
+        ],
+        [
+          "[Redacted] ETF Bank",
+          "241.8540",
+          "246.6444",
+          "-1.94 %"
+        ],
+        [
+          "[Redacted] ETF Nifty",
+          "123.1168",
+          "124.0638",
+          "-0.76 %"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00054",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "**Note:** NAV = Indicative Net Asset Value.\\\n**Values as on :** Monday, 31 August 2020 12:51:00 PM\n\nlogo: EBi",
+      "token_count_estimate": 36,
+      "page_start": 21,
+      "page_end": 22,
+      "section_path": [
+        "iNAV and Market/Traded price of ETF",
+        "Real Time Pricing",
+        "Real Time NAV on AMC site"
+      ],
+      "section_path_details": [
+        {
+          "heading": "iNAV and Market/Traded price of ETF",
+          "original_level": 1
+        },
+        {
+          "heading": "Real Time Pricing",
+          "original_level": 2
+        },
+        {
+          "heading": "Real Time NAV on AMC site",
+          "original_level": 3
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 14,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00055",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "❖ In Normal case, Investor need to sell ETF units at Exchange through trading account.\n\n❖ However, investors can directly approach AMC for redemption of ETF units, subject to the following conditions:\n\na) Traded price of the ETF units -",
+      "token_count_estimate": 59,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Redemption of ETF Units by AMC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Redemption of ETF Units by AMC",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 22,
+          "item_index": 4,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.938
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00056",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- is at discount of more than 3% to NAV for continuous 30 days.",
+      "token_count_estimate": 16,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Redemption of ETF Units by AMC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Redemption of ETF Units by AMC",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00057",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "a) Bid price quoted at exchange -",
+      "token_count_estimate": 9,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Redemption of ETF Units by AMC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Redemption of ETF Units by AMC",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 6,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.906
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00058",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- is at discount of more than 3% NAV for 7 consecutive days.\n- No quotes are available on exchange for 3 consecutive trading days.\n- Total bid size on the Exchange is less than half of Creation Units Size daily, averaged over a period of 7 consecutive trading days.",
+      "token_count_estimate": 67,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "Redemption of ETF Units by AMC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Redemption of ETF Units by AMC",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00059",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBi",
+      "token_count_estimate": 3,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Redemption of ETF Units by AMC"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Redemption of ETF Units by AMC",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00060",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "❖ Investors willing to buy ETFs in bulk may deal with AMCs directly.\n\n❖ This facility is not suitable for small investors.\n\n❖ Creation of ETF units is defined for every ETF and displayed on the AMC website.\n\n❖ Creation Unit is a fixed number of ETF units, which is exchanged for a basket of shares underlying the index called the \"Portfolio Deposit\" and a \"Cash Component\".\n\n❖ For e.g. to subscribe 10,000 units of an ETF with the Fund.",
+      "token_count_estimate": 109,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Buying ETFs directly from AMC (Bulk deal)",
+        "Applicable to Investors having large funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Buying ETFs directly from AMC (Bulk deal)",
+          "original_level": 1
+        },
+        {
+          "heading": "Applicable to Investors having large funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 23,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00061",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Investor need to deposit a pre-defined underlying portfolio and the cash component.",
+      "token_count_estimate": 22,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Buying ETFs directly from AMC (Bulk deal)",
+        "Applicable to Investors having large funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Buying ETFs directly from AMC (Bulk deal)",
+          "original_level": 1
+        },
+        {
+          "heading": "Applicable to Investors having large funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 8,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00062",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "❖ In exchange of this portfolio and payment of a \"cash component\",",
+      "token_count_estimate": 17,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Buying ETFs directly from AMC (Bulk deal)",
+        "Applicable to Investors having large funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Buying ETFs directly from AMC (Bulk deal)",
+          "original_level": 1
+        },
+        {
+          "heading": "Applicable to Investors having large funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 9,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 1.0
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00063",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Investor is allotted 10,000 units.\n- This \"in-kind\" exchange of underlying portfolio for units is a unique feature of ETFs.",
+      "token_count_estimate": 32,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "Buying ETFs directly from AMC (Bulk deal)",
+        "Applicable to Investors having large funds:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Buying ETFs directly from AMC (Bulk deal)",
+          "original_level": 1
+        },
+        {
+          "heading": "Applicable to Investors having large funds:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 10,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00064",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Tax on ETF Trades"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Tax on ETF Trades",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00065",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Short-term capital gains are taxed at 15% along with surcharge and other Cesses as applicable.\n- For all long-term capital gains, an amount of up to ₹1 lakh is tax-deductible, and a tax of 10% would be levied on any amount greater than ₹1 lakh without indexation benefits.",
+      "token_count_estimate": 69,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Tax on ETF Trades",
+        "Tax Structure on Capital Gains on Equity ETFs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Tax on ETF Trades",
+          "original_level": 1
+        },
+        {
+          "heading": "Tax Structure on Capital Gains on Equity ETFs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 3,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00066",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- Long-term capital gains tax of 20% plus cess with indexation benefits, if held for more than 36 months.\n- Short-term capital gains tax: As per the income-tax slab rate of the investor.",
+      "token_count_estimate": 47,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Tax on ETF Trades",
+        "Tax Structure on Capital Gains on Gold, Debt and Other ETFs:"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Tax on ETF Trades",
+          "original_level": 1
+        },
+        {
+          "heading": "Tax Structure on Capital Gains on Gold, Debt and Other ETFs:",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 5,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00067",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- If you buy ETFs there is no securities transaction tax (STT), but when you sell then STT is applicable.",
+      "token_count_estimate": 27,
+      "page_start": 24,
+      "page_end": 24,
+      "section_path": [
+        "Tax on ETF Trades",
+        "Securities transaction tax (STT):"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Tax on ETF Trades",
+          "original_level": 1
+        },
+        {
+          "heading": "Securities transaction tax (STT):",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 24,
+          "item_index": 7,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00068",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "logo: EBI",
+      "token_count_estimate": 3,
+      "page_start": 25,
+      "page_end": 25,
+      "section_path": [
+        "Tax on ETF Trades",
+        "Securities transaction tax (STT):"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Tax on ETF Trades",
+          "original_level": 1
+        },
+        {
+          "heading": "Securities transaction tax (STT):",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00069",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "❖ **Underlying Index:** Investors need to first decide on the market in which they wish to invest, i.e. Benchmark Index as a whole or a Specific Sectoral Index Gold/ Silver, etc.\n\n❖ **iNAV:** Before buying or selling decision, check iNAV of ETF units.\n\n❖ **Total Expense Ration (TER):** Different funds tracking the same index can have different expense ratios (annual fee a fund charges to cover its expenses).\n\nicon: pencil drawing a line through numbered keys 1, 2, 3 above an open book\n\n❖ **Tracking Error :** ETFs must closely track the benchmark. An ETF with lower tracking error to its benchmark should be preferred to others.\n\n❖ **Liquidity:** When considering ETFs, other than TER and Tracking Error, liquidity is also very important. One should prefer ETFs with greater liquidity.\n\n❖ **Assets Under Management (AUM)** of an ETF is calculated by multiplying the shares outstanding by the market price per share. ETFs with greater AUM tend to have more liquidity.\n\nlogo: SEBI",
+      "token_count_estimate": 246,
+      "page_start": 25,
+      "page_end": 26,
+      "section_path": [
+        "Points to Ponder before investing"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Points to Ponder before investing",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 25,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 7,
+          "type": "text"
+        },
+        {
+          "page_number": 25,
+          "item_index": 8,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00070",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "list",
+      "content": "- For further information, you may visit the following **web-sites** and **Mobile App**:\n  - [www.sebi.gov.in/](http://www.sebi.gov.in/)\n  - https://investor.sebi.gov.in/\n  - **SaaR̥thi App** logo: App Store logo: Google Play\n- For Grievance Redressal, you may visit following website:\n  - [www.scores.gov.in/](http://www.scores.gov.in/)",
+      "token_count_estimate": 116,
+      "page_start": 26,
+      "page_end": 26,
+      "section_path": [
+        "Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "introduction-to-exchange-traded-funds-etfs:00071",
+      "document_id": "introduction-to-exchange-traded-funds-etfs",
+      "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+      "chunk_type": "prose",
+      "content": "Or, you may call SEBI at following Toll-free Helpline Numbers from *9:00am to 6:00pm* on all days (excluding declared holidays in the state of Maharashtra):\n\nicon: phone **1800 266 7575**\n\nicon: phone **1800 22 7575**\n\n***Helplines are available in 8 Languages***:\nEnglish, Hindi, Bengali, Gujarati, Marathi, Kannada, Telugu and Tamil\n\nlogo: EBI",
+      "token_count_estimate": 88,
+      "page_start": 26,
+      "page_end": 27,
+      "section_path": [
+        "Additional Information"
+      ],
+      "section_path_details": [
+        {
+          "heading": "Additional Information",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 26,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 26,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 27,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 1,
+      "item_index": 5,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 10,
+      "item_index": 1,
+      "issue": "image_without_caption_or_text"
+    },
+    {
+      "page_number": 21,
+      "item_index": 9,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 10,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "header_value_type_mismatch",
+          "details": "col 1 'Intra-day Chart' expects datetime, got 'Buy Price' in row 1"
+        },
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "item_index": 13,
+      "issue": "table_parse_concerns",
+      "details": [
+        {
+          "type": "multi_table_page",
+          "details": "3 tables on page"
+        }
+      ]
+    }
+  ]
+}

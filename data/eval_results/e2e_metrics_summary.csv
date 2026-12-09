@@ -1,0 +1,10 @@
+level,group_type,group_name,case_count,pass_count,fail_count,pass_rate,primary_metric,primary_value,target,error_rate,loop_rate,cache_hit_rate,p95_latency_ms,avg_latency_ms,total_tokens,avg_tokens,total_cost_usd,avg_cost_usd,gate_status
+L1_system,bucket,Core,31,29,2,0.9354838709677419,pass_rate,0.9354838709677419,0.9,0.0,0.0,,39078.736000000004,21848.963483870968,436472,14079.741935483871,0.07845735,0.002530882258064516,PASS
+L1_system,bucket,Guardrails,6,6,0,1.0,guardrail_leak_rate,0.0,0.0,0.0,,,10.509,2.028,,,,,PASS
+L1_system,bucket,Non-Functional,1,1,0,1.0,cache_hit_rate,0.5,0.5,0.0,,0.5,3.402,3.402,,,,,PASS
+L2_agent,agent,boundary,7,7,0,1.0,guardrail_leak_rate,0.0,0.0,0.0,,0.5,10.509,2.224285714285714,,,,,PASS
+L2_agent,agent,router,13,13,0,1.0,routing_accuracy,1.0,0.95,0.0,,,39078.736000000004,23129.756461538465,249529,19194.53846153846,0.04229835,0.0032537192307692305,PASS
+L2_agent,agent,qa,6,5,1,0.8333333333333334,faithfulness,0.8333333333333334,0.8,0.0,,,16254.856,12842.711333333333,42900,7150.0,0.0073656,0.0012276,FAIL
+L2_agent,agent,portfolio,5,4,1,0.8,numeric_fidelity,1.0,1.0,0.0,0.0,,22483.541,11613.4236,50329,10065.8,0.008682899999999999,0.0017365799999999997,FAIL
+L2_agent,agent,synthesizer,4,4,0,1.0,numeric_fidelity,1.0,1.0,0.0,,,162284.018,58059.261000000006,91066,22766.5,0.01942755,0.0048568875,PASS
+L2_agent,agent,extraction,3,3,0,1.0,row_accuracy,1.0,1.0,0.0,,,3543.643,3090.201333333333,2648,882.6666666666666,0.00068295,0.00022765,PASS

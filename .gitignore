@@ -1,0 +1,12 @@
+.env
+src/.env.llamaparse
+data/chroma/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+coverage.xml
+.DS_Store
+*.log
+AGENTS.md

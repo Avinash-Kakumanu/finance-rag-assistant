@@ -1,0 +1,3563 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-iyv6whh2m4xp4nqa1gmpl5npbdx5",
+    "created_at": "2026-11-03T10:08:22.819159Z",
+    "updated_at": "2026-11-03T10:08:28.861094Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "beginners-guide-capital-markets.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 48.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "# __Beginner's Guide to the Capital Markets__\n\n* ❖ Financial Education\n* ❖ An overview of capital market\n* ❖ Products available in capital market\n* ❖ Securities and Exchange Board of India – An Introduction\n* ❖ Securities and Exchange Board of India and investor protection",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "# <u>INTRODUCTION</u>\n\n## **Financial Education**\n\n### **1. Basics**\n\n**a. ** **Importance of financial education** **: As much as skills are required to earn money, it is required in equal measure in spending it wisely. Accordingly, **financial education** provides you the basic life skill to build a secure financial future. Proper financial knowledge can improve your ability to save for your long term goals and prevent you and your family from financial exigencies. It is important to know the following concepts:**\n\n**b. ** **Savings and Investing** **\nSaving is the excess of your income over your expenditure. Generally, savings is in the form of savings bank account and cash. Your money is very safe in a savings account, earning a **small rate** of interest and you can get back your money as and when you need it (high **liquidity**).\n\nWhereas when you are investing, you are setting your money aside for long term goals. It is normal for investments to rise and fall in value over time. However, in the end, prudent investments can earn a lot more than in your savings account.\n\n**c. ** **Budgeting** **\nThe first step in your financial planning is budgeting - a process for tracking, planning and controlling the inflow and outflow of your income. It entails identifying all the sources of income and taking into account all current and future expenses, with an aim to meet your financial goals. The primary aim of a budgeting is to ensure reasonable savings after providing for all expenses.\n\nBenefits of budgeting\n- it puts checks and balances in place in order to prevent overspending at various levels;\n- it takes into account the unexpected need for funds;\n- it disciplines you in matters of earning and spending; and\n- it helps you to maintain same standard of living even after post retirement\n\n**d. ** **Inflation effects on Investments** **\nWhile planning your investment, it is important to take into account the effects of inflation on your investments. Inflation is the rise in prices of goods and services. As the prices of goods and services increase, the value of rupee goes down and you will not be able to purchase as much with those rupees as you could have in the last month or last year.",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "The effect of inflation on investment can be better understood with the following illustration:\n\nSay that your monthly consumption of petrol is 10 litres, costing you ₹ 500 @ ₹ 50 / litre. Further, you meet this expense out of the monthly interest income of ₹ 500, earned from your fixed deposit. If the inflation rate during the year is 10%, then price of petrol per litre would increase from ₹ 50 to ₹ 55 / litre. Accordingly, the next year you will not be able to purchase 10 litres of petrol, now costing ₹ 55 / litre, out your interest income of ₹ 500 from your fixed deposit. Hence your financial plan should aim to earn returns above the rate of inflation.\n\n**e. Risk and Return**\nRisk and return go hand in hand. Risk is loosely defined as the chance of loosing all or part of your money invested. The good news is that investment risk comes with the potential for return – which makes the activity worthwhile.\n\nThe basic thing to remember about risk is that it increases as the potential return increases. Essentially, higher the risk, the higher is the potential return. (Do not forget the two words - \"potential return\". There is no guarantee).\n\n**f. Power of Compounding**\nAs you pursue your financial planning, the most powerful tool for creating wealth safely and surely is the magical 'power of compounding'. If you park your money in an investment with a given return, and then reinvest those earnings as you receive them, your investment grows exponentially over time.\n\nIllustratively, if you set aside a sum of say ₹ 5,000 every month from the age of 25, earning interest at the rate of 10% p.a., in 60 years you will have with you funds worth more than ₹ 1 crore. However, if you start at 40 with the same amount and rate of interest, the fund accumulated will amount to only around ₹ 33 lakh.\n\nHence, it is always advisable to start savings early to enjoy the benefits of power of compounding\n\n**g. Time Value of Money**\nMoney has time value. As the time passes, the value of money decreases. This means that the value of a thousand rupee note you have today is higher than its value five years hence, even if there is no inflation. This is because we prefer consumption today to consumption in future which is uncertain. That is why, if you invest ₹ 1,000 today at 5% per annum, you",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "would receive ₹ 1,050 after a year. Thus, ₹ 1,000 today is equivalent to ₹ 1,050 received after a year or its value one year hence.\n\n## 2. **Products Available:** There are a large variety of financial products available for investment. You need to choose the best product or the best combination of products to meet your preference and objectives. Your choice generally takes a balance view of three factors, namely, Liquidity, Safety and Return depending on the stage of life.\n\n### a. **Savings Related products**\nBank deposits are generally safe because they are partly covered by deposit insurance and banks have high capital requirements. The banks are regulated by the Reserve Bank of India. They offer various types of deposits, depending on the needs of the customer. Bank deposits are preferred more for their liquidity and safety than for their returns.\n\n### b. **Investment Related Products**\n**Company fixed deposits** are fixed deposit scheme offered by (manufacturing) companies. They are similar to bank fixed deposits but entail lesser liquidity and usually carry higher risk and return.\n\nCapital market offers products like equity, debt, hybrid instruments and various mutual fund schemes. Each of this investment class carries different risk-return profile and is covered separately under 'products available in capital markets'.\n\n### c. **Protection Related Products**\n- **Life Insurance** is a contract providing for payment of a sum of money to the person assured or, following him to the person entitled to receive the same, on the happening of a certain event.\n- **Term Life Insurance** Lump sum is paid to the designated beneficiary in case of the death of the insured.\n- **Endowment Policies** Provide for periodic payment of premia and a lump sum amount either in the event of death of the insured or on the date of expiry of the policy, whichever occurs earlier.\n- **Units Linked Insurance Policy (ULIP)** provides a combination of risk cover and investment.\n\nFor more details on insurance products, please refer to the website of the Insurance Regulatory and Development Authority (IRDA), <u>www.irda.org.in</u>\n\n### d. **Pension Products**\n- **New Pension System (NPS):** You can build your retirement corpus during your working days by regularly contributing (the minimum amount being ₹ 6,000 p.a.) to the **NPS** till the age of 60. Your",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "contribution will be invested by the Pension Fund Manager (**PFM**) you choose, in the investment option of your choice:\n\n1. <u>Active Choice</u>\n  - Asset Class E (Equity): Invests in index funds (the maximum allowed is 50%, the balance has to be in Asset Class G & C)\n  - Asset Class G (Government securities): Invests in central and state government bonds\n  - Asset Class C (non government debt): Invests in liquid funds of Asset Management Companies, bank fixed deposits, rated bonds issued by corporates, banks, financial institutions, PSUs, Municipality and Infrastructure entities.\n\n2. <u>Auto Choice</u> (Life cycle fund): Under this option, your contributions will be automatically allocated to the three asset classes in a predefined manner depending on you age, as illustrated in table below.\n\n<table>\n  <thead>\n    <tr>\n      <th>Age</th>\n      <th>Asset Class E</th>\n      <th>Asset Class C</th>\n      <th>Asset Class G</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Up to 35 years</td>\n      <td>50%</td>\n      <td>30%</td>\n      <td>20%</td>\n    </tr>\n<tr>\n      <td>45 years</td>\n      <td>30%</td>\n      <td>20%</td>\n      <td>50%</td>\n    </tr>\n<tr>\n      <td>55 years</td>\n      <td>10%</td>\n      <td>10%</td>\n      <td>80%</td>\n    </tr>\n  </tbody>\n</table>\n\nUpon subscribing, you will be allotted a Permanent pension account number (**PPAN**) and your account will reflect your contributions etc. PPAN will remain constant even if you change the PFM, your location or employer. The returns earned by your contributions would depend on your investment option. Charges are applicable to the NPS account as prescribed by the regulator.\n\nAt the age of 60, a minimum of 40% of the accumulated amount in the account has to be used to buy a pension (annuity) scheme from an insurance company of your choice from whom you will receive monthly pension. The balance of 60% in your account can be withdrawn or be used to buy annuity.\n\nNPS is regulated by Pension Fund Regulatory and Development Authority (PFRDA) and for further details on NPS, please visit PFRDA's website <u>www.pfrda.org.in</u>\n\n- **Annuity / Pension Policies / Funds** are offered by insurance companies and offer guaranteed income either for life or for a certain period without any insurance cover.\n\n**e. Borrowing Related Products**",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "- **Personal Loans** are usually expensive and are generally taken when you have to meet unexpected needs that are beyond your immediate financial means.\n- **Housing Loan** is just another loan with your house as the collateral.\n- **Reverse Mortgage** Senior citizens having house property but no regular income, can mortgage their house to a bank / housing finance company. In return, they receive regular periodical payments up to a maximum of 15 years. The bank will recover this loan by selling off the property upon the demise or leaves the place. Excess amount, if any is paid to the legal heir.\n- **Loan against Securities** preserves investment, apart from taking care of personal needs.\n- **Credit Card Debt** is very expensive and is usually resorted to when all other options including personal loans are exhausted.\n\n***",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "# **An overview of capital market**\n\nGenerally, the personal savings of an entrepreneur along with contributions from friends and relatives are the source of fund to start new or to expand existing business. This may not be feasible in case of large projects as the required contribution from the entrepreneur (promoter) would be very large even after availing term loan; the promoter may not be able to bring his / her share (equity capital). Thus availability of capital can be a major constraint in setting up or expanding business on a large scale\n\nHowever, instead of depending upon a limited pool of savings of a small circle of friends and relatives, the promoter has the option of raising money from the public across the country by selling (issuing) shares of the company. For this purpose, the promoter can invite investment to his or her venture by issuing offer document which gives full details about track record, the company, the nature of the project, the business model, the expected profitability etc.\n\nIf you are comfortable with this proposed venture, you may invest and thus become a shareholder of the company. Through aggregation, even small amounts available with a very large number of individuals translate into usable capital for corporates. Your small savings of, say, even ₹ 5,000 can contribute in setting up, say, a ₹ 5,000 crore Cement or Steel plant. This mechanism by which corporates raise money from public is called the primary markets.\n\nImportantly, when you, as a shareholder, need your money back, you can sell these shares to other or new investors. Such trades do not reduce or alter the company's capital. Stock exchanges bring such sellers and buyers together and facilitate trading. Therefore, companies raising money from public are required to list their shares on the stock exchange. This mechanism of buying and selling shares through stock exchange is known as the secondary markets.\n\nAs a shareholder, you are part owner of the company and entitled to all the benefits of ownership, including dividend (company's profit distributed to owners). Over the years if the company performs well, other investors would like to become owners of this performing company by buying its shares. This increase in demand for shares leads to increase in its price. You then have the option of selling your shares at a higher price than at which you purchased it. You can thus increase your wealth, provided you make the right choice. The reverse is also true!\n\nApart from shares, there are many other financial instruments (**securities**) used for raising capital. Debentures or bonds are debt instruments which pay interest over their life time and are used by corporates to raise medium or long term debt capital. If you prefer fixed income, you may invest in these instruments which may give you higher rate of interest than bank fixed deposit, because of the",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "higher risk. Besides, equity and debt, a combination of these instruments, like convertible debentures, preference shares are also issued to raise capital.\n\nIf you have constraints like time, wherewithal, small amount etc. to invest in the market directly, Mutual Funds (MFs), which are regulated entities, provide an alternative avenue. They collect money from many investors and invest the aggregate amount in the markets in a professional and transparent manner. The returns from these investments net of management fees are available to you as a MF unit holder.\n\nMFs offer various schemes, like those investing only in equity or debt, index funds, gold funds, etc. to cater to risk appetite of various investors. Even with very small amounts, you can invest in MF schemes through monthly systematic investment plans (SIP).\n\nThe institutions, players and mechanism that bring suppliers and users of capital together, is known as capital market. It allows people to do more with their savings by providing variety of assets thereby enhancing the wealth of investors who make the right choice. Simultaneously, it enables entrepreneurs to do more with their ideas and talent, facilitating capital formation.\n\nThus capital market mobilizes savings and channelizes it, through **securities**, into preferred entrepreneurs.\n\nIt is not that the providers of funds meet the user of and exchange funds for securities. It is because the securities offered by the users may not match the preference of the providers of funds. There are a large variety of intermediaries who bring the providers and user of funds together to facilitate the transactions.\n\nThe market is supervised by SEBI. It ensures supply of quality securities and non-manipulated demand for them. It develops best market practices and takes enforcement actions against the miscreants. It essentially maintains discipline in the market so that the participants can undertake transaction safely.\n\n****",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **Products available in capital market**\n\n## 1. **Equity** (instrument of ownership)\n\n**Equity shares** are instruments issued by companies to raise capital and it represents the title to the ownership of a company. You become an owner of a company by subscribing to its equity capital (whereby you will be allotted shares) or by buying its shares from its existing owner(s).\n\nAs a shareholder, you bear the entrepreneurial risk of the business venture and are entitled to benefits of ownership like share in the distributed profit (dividend) etc. The returns earned in equity depend upon the profits made by the company. company's future growth etc.\n\n## 2. **Debt** (loan instruments)\n\n### a. **Corporate debt**\n\n- **Debentures** are instrument issued by companies to raise debt capital. As an investor, you lend you money to the company, in return for its promise to pay you interest at a fixed rate (usually payable half yearly on specific dates) and to repay the loan amount on a specified maturity date say after 5/7/10 years (**redemption**).\n\nNormally specific asset(s) of the company are held (**secured**) in favour of debenture holders. This can be liquidated, if the company is unable to pay the interest or principal amount. Unlike loans, you can buy or sell these instruments in the market.\n\n**Types of debentures** that are offered are as follows:\n- Non convertible debentures (NCD) – Total amount is redeemed by the issuer\n- Partially convertible debentures (PCD) – Part of it is redeemed and the remaining is converted to equity shares as per the specified terms\n- Fully convertible debentures (FCD) – Whole value is converted into equity at a specified price\n\n- **Bonds** are broadly similar to debentures. They are issued by companies, financial institutions, municipalities or government companies and are normally not secured by any assets of the company (**unsecured**).\n\n### **Types of bonds**\n\n**Regular Income Bonds** provide a stable source of income at regular, pre-determined intervals\n\n**Tax-Saving Bonds** offer tax exemption up to a specified amount of investment, depending on the scheme and the Government notification. Examples are:\n- Infrastructure Bonds under Section 88 of the Income Tax Act, 1961",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "- NABARD/ NHAI/REC Bonds under Section 54EC of the Income Tax Act, 1961\n- RBI Tax Relief Bonds\n\n**b. Government debt:**\n- **Government securities (G-Secs)** are instruments issued by Government of India to raise money. G Secs pays interest at fixed rate on specific dates on half-yearly basis. It is available in wide range of maturity, from short dated (one year) to long dated (up to thirty years). Since it is sovereign borrowing, it is free from risk of default (**credit** risk). You can subscribe to these bonds through RBI or buy it in stock exchange.\n\n**c. Money Market instruments** (loan instruments up to one year tenure)\n- **Treasury Bills** (T-bills) are short term instruments issued by the Government for its cash management. It is issued at discount to face value and has maturity ranging from 14 to 365 days. Illustratively, a T-bill issued at Rs. 98.50 matures to Rs. 100 in 91 days, offering an yield of 6.25% p.a.\n\n- **Commercial Papers** (CPs) are short term unsecured instruments issued by the companies for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.\n\n- **Certificate of Deposits** (CDs) are short term unsecured instruments issued by the banks for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.\n\n**3. Hybrid instruments** (combination of ownership and loan instruments)\n- **Preferred Stock / Preference shares** entitle you to receive dividend at a fixed rate. Importantly, this dividend had to be paid to you before dividend can be paid to equity shareholders. In the event of liquidation of the company, your claim to the company's surplus will be higher than that of the equity holders, but however, below the claims of the company's creditors, bondholders / debenture holders.\n\n- **Cumulative Preference Shares:** A type of preference shares on which dividend accumulates if remains unpaid. All arrears of preference dividend have to be paid out before paying dividend on equity shares.\n\n- **Cumulative Convertible Preference Shares:** A type of preference shares where the dividend payable on the same accumulates, if not paid. After a specified date, these shares will be converted into equity capital of the company.",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "- **Participating Preference Shares** gives you the right to participate in profits of the company after the specified fixed dividend is paid. Participation right is linked with the quantum of dividend paid on the equity shares over and above a particular specified level.\n\n## 4. **Mutual Funds**\nMutual funds collect money from many investors and invest this corpus in equity, debt or a combination of both, in a professional and transparent manner. In return for your investment, you receive units of mutual funds which entitle you to the benefit of the collective return earned by the fund, after reduction of management fees.\n\nMutual funds offer different schemes to cater to the needs of the investor are regulated by securities and Exchange board of India (SEBI)\n\n## **Types of Mutual Funds**\nAt the fundamental level, there are three types of mutual funds:\n- Equity funds (stocks)\n- Fixed-income funds (bonds)\n- Money market funds\n\nClassification of mutual funds\n\n**a. By structure**\n- **Open-ended Funds**\n  An open-ended fund does not have a maturity date.\n- **Closed-end Funds**\n  Closed-end funds run for a specific period.\n\n**b. By investment objective**\n- **Growth Funds**\n  A mutual fund scheme investing in equity\n- **Bond / Income Funds**\n  A mutual fund scheme investing primarily in government and corporate debt to provide income on a steady basis.\n- **Balanced Funds**\n  A mutual fund scheme investing in a mix of equity and debt.\n- **Money Market Funds**\n  A mutual fund scheme investing in money market instruments.\n\n**c. Others**\n- **Tax savings schemes (Equity Linked Saving Scheme-ELSS)**\n  Equity funds along with tax benefits to the investors and has a lock in period of three years.\n- **Sector funds**",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "They target at the specific sectors of the economy such as financial, technology, health, etc.\n\n- **Index Funds**\n  This type of mutual fund replicates the performance of a broad market index such as the SENSEX or NIFTY.\n\nThe above mentioned categories of mutual fund schemes are basic in nature and for full details please refer to SEBI's \"Beginner's guide on mutual funds\".\n\n***",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "# **Securities and Exchange Board of India – An Introduction**\n\nThe securities market enables capital formation in the economy and enhances wealth of investors who make the right choices. The investor confidence is the key prerequisite for the emergence of a vibrant and deep capital market. The role of regulator in creating and enhancing investor confidence is, therefore, paramount.\n\nAccordingly, Securities and Exchange Board of India (SEBI) was set up by an Act of Parliament of India in April, 1992 with a mandate to\n- Protect the interest of investors\n- Promote the development of and\n- Regulate the securities market\n\n<u>Market regulation</u>\nSEBI prescribes the conditions for issuer companies to raise capital from the pubic so as to protect the interest of the suppliers of capital (investors). The extensive disclosures prescribed for issuers facilitate informed investment decision making by investors while simultaneously ensuring quality of the issuer. Further, it has prescribed norms for such corporates on 'on going' basis and also during their restructuring (like substantial acquisition, buy back and delisting of shares) to safeguard the interest of investors.\n\nTo ensure fair and high standards of service to investors, SEBI allows only fit and proper entities to operate in the capital markets as intermediaries. In this regard, it has prescribed detailed and uniform norms of their registration. Further, to ensure market integrity, it has prescribed norms for fair market practices including prohibiting fraudulent and unfair trade practices and insider trading. Detailed norms for safeguarding the interest of investors in secondary markets have also been prescribed. SEBI also prescribes conditions for operation of collective investor schemes, including Mutual Funds.\n\n<u>Market development:</u>\nOn an on going basis, SEBI initiates measures to widen and deepen the securities markets by bringing changes in market micro and macrostructure. The major market development measures undertaken by SEBI include shift from the non transparent open out cry system to the transparent screen based on line trading system, elimination of problems of physical certificates by shifting to electronic mode (demat), implementing robust risk management framework in stock market trading etc. In the recent past SEBI has initiated ASBA (application supported by blocked amount) to eliminate problems pertaining to refunds in public issues.\n\nSEBI's major policy decisions are formulated through a consultative process involving expert committees with representation from industry, academia,",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "investors' associations. Further, public comments are invited before implementation of major changes, rendering the whole process participative.\n\n<u>Investor protection:</u>\nThe above mentioned regulatory framework and the market development measures of SEBI are invariably geared towards protecting the interest of investors. Besides, SEBI also has a comprehensive mechanism to facilitate redressal of investor's grievances. Further, in keeping with its belief that an informed investor is a protected investor, SEBI promotes education and awareness of investors. Moreover, mechanisms for dispute redressal (arbitration at stock exchanges) and to compensate investors have also been provided.\n\n<u>Enforcement:</u>\nSEBI ascertains compliance to its norms by carrying out inspections of registered intermediaries, investigations and while processing of documents filed with it, including investors complaints. SEBI is vested with the power of civil court to call for information and records, to issue summons, to inspect and to investigate entities associated with securities markets. If breach of norms is established, SEBI suspends or cancels the license granted to intermediaries. Besides, SEBI issues prohibitive and cease and desist orders against intermediaries and non intermediaries and also imposes monetary penalties through adjudication proceedings.\n\nApart from these civil proceedings, SEBI also launches criminal proceedings against entities for breach of norms. All such orders of SEBI are available in the website <u>www.sebi.gov.in</u>, serving as a warning to potential defaulter.\n\n***",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **Securities and Exchange Board of India and investor protection**\n\nSecurities and Exchange Board of India (SEBI) has been established with the prime mandate to protect the interest of investors in securities. It is also mandated to promote the development of, and to regulate the securities market.\n\nAn investor enjoys investing, if (i) he knows how to invest; (ii) he has full knowledge of the market; (iii) the market is safe and there are no miscreants; and (iv) there are arrangements for redressal in case of grievances. Accordingly, SEBI's investor protection strategy has four elements.\n\nFirst, build the capacity of investors through education and awareness to enable an investor to take informed investment decisions. SEBI endeavours to ensure that the investor learns investing, that is, he obtains and uses information required for investing, evaluates various investment options to suit his specific goals, ascertains his rights and obligations in a particular investment, deals through registered intermediaries, takes necessary precautions, seeks help in case of any grievance, etc. SEBI has been organizing investor education and awareness workshops directly, and through investor associations and market participants, and been encouraging market participants to organize similar programmes. It maintains an updated, comprehensive web site for education of investors. It publishes various kinds of cautions through media. It responds to the queries of investors through telephone, e-mails, letters, and in person for those who visit SEBI office.\n\nSecond, make available every detail relevant for investment in public domain. SEBI has adopted disclosure based regulatory regime. Under this framework, issuers and intermediaries disclose relevant details about themselves, the products, the market and the regulations so that the investor can take informed investment decisions based on such disclosures. SEBI has prescribed and monitors various initial and continuous disclosures.\n\nThird, ensure that the market has systems and practices which make transactions safe. SEBI has taken various measures such as screen based trading system, dematerialization of securities, T+2 rolling settlement, and framed various regulations to regulate intermediaries, issue and trading of securities, corporate restructuring, etc. to protect the interests of investors in securities. It also ensures that only the fit and proper persons are allowed to operate in the market, every participant has incentive to comply with the prescribed standards, and the miscreant are awarded exemplary punishment.\n\nFourth, facilitate redressal of investor grievances. SEBI has a comprehensive mechanism to facilitate redressal of investor grievances against intermediaries and listed companies. It follows up with the companies and intermediaries who do not redress investors' grievances, by sending reminders to them and having meetings with them. It takes appropriate enforcement actions as provided under",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "the law (including launch of adjudication, prosecution proceedings, directions) where progress in redressal of investor grievances is not satisfactory. It has set up a comprehensive arbitration mechanism in stock exchanges and depositories for resolution disputes of the investors. The stock exchanges have investor protection funds to compensate investors when a broker is declared a defaulter. Depository indemnifies investors for loss due to negligence of depository or depository participant.\n\n***",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Beginner's Guide to the Capital Markets**",
+            "bbox": [
+              {
+                "x": 172.58,
+                "y": 70.49,
+                "w": 265.55,
+                "h": 17.61,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 44,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Beginner's Guide to the Capital Markets"
+          },
+          {
+            "type": "list",
+            "md": "* ❖ Financial Education\n* ❖ An overview of capital market\n* ❖ Products available in capital market\n* ❖ Securities and Exchange Board of India – An Introduction\n* ❖ Securities and Exchange Board of India and investor protection",
+            "bbox": [
+              {
+                "x": 199.17,
+                "y": 118.8,
+                "w": 294.67,
+                "h": 178.44,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "❖ Financial Education",
+                "bbox": [
+                  {
+                    "x": 199.17,
+                    "y": 118.8,
+                    "w": 138.11,
+                    "h": 14.77,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 20,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Financial Education"
+              },
+              {
+                "type": "text",
+                "md": "❖ An overview of capital market",
+                "bbox": [
+                  {
+                    "x": 199.17,
+                    "y": 151.27,
+                    "w": 199.37,
+                    "h": 17.21,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 30,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ An overview of capital market"
+              },
+              {
+                "type": "text",
+                "md": "❖ Products available in capital market",
+                "bbox": [
+                  {
+                    "x": 199.17,
+                    "y": 183.74,
+                    "w": 236.78,
+                    "h": 16.9,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 37,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Products available in capital market"
+              },
+              {
+                "type": "text",
+                "md": "❖ Securities and Exchange Board of India – An Introduction",
+                "bbox": [
+                  {
+                    "x": 199.17,
+                    "y": 215.42,
+                    "w": 294.67,
+                    "h": 30.83,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 57,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Securities and Exchange Board of India – An Introduction"
+              },
+              {
+                "type": "text",
+                "md": "❖ Securities and Exchange Board of India and investor protection",
+                "bbox": [
+                  {
+                    "x": 199.17,
+                    "y": 264.53,
+                    "w": 289.28,
+                    "h": 32.71,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 63,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Securities and Exchange Board of India and investor protection"
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# <u>INTRODUCTION</u>",
+            "bbox": [
+              {
+                "x": 260.75,
+                "y": 70.49,
+                "w": 90.45,
+                "h": 12.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "<u>INTRODUCTION</u>"
+          },
+          {
+            "type": "heading",
+            "md": "## **Financial Education**",
+            "bbox": [
+              {
+                "x": 248.47,
+                "y": 98.21,
+                "w": 113.46,
+                "h": 12.71,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Financial Education"
+          },
+          {
+            "type": "heading",
+            "md": "### **1. Basics**",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 125.93,
+                "w": 56.84,
+                "h": 12.59,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "1. Basics"
+          },
+          {
+            "type": "text",
+            "md": "\\*\\*a. \\*\\* **Importance of financial education** **: As much as skills are required to earn money, it is required in equal measure in spending it wisely. Accordingly, **financial education** provides you the basic life skill to build a secure financial future. Proper financial knowledge can improve your ability to save for your long term goals and prevent you and your family from financial exigencies. It is important to know the following concepts:**",
+            "bbox": [
+              {
+                "x": 108.43,
+                "y": 140.18,
+                "w": 413.4,
+                "h": 83.54,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 454,
+                "label": "text"
+              }
+            ],
+            "value": "**a. ** Importance of financial education : As much as skills are required to earn money, it is required in equal measure in spending it wisely. Accordingly, financial education provides you the basic life skill to build a secure financial future. Proper financial knowledge can improve your ability to save for your long term goals and prevent you and your family from financial exigencies. It is important to know the following concepts:"
+          },
+          {
+            "type": "text",
+            "md": "\\*\\*b. \\*\\* **Savings and Investing** \\*\\*\nSaving is the excess of your income over your expenditure. Generally, savings is in the form of savings bank account and cash. Your money is very safe in a savings account, earning a **small rate** of interest and you can get back your money as and when you need it (high **liquidity**).",
+            "bbox": [
+              {
+                "x": 108.7,
+                "y": 239.92,
+                "w": 143.3,
+                "h": 11.44,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "text"
+              },
+              {
+                "x": 126.1,
+                "y": 253.66,
+                "w": 395.47,
+                "h": 52.87,
+                "confidence": 1.0,
+                "start_index": 43,
+                "end_index": 329,
+                "label": "text"
+              }
+            ],
+            "value": "**b. ** Savings and Investing **\nSaving is the excess of your income over your expenditure. Generally, savings is in the form of savings bank account and cash. Your money is very safe in a savings account, earning a small rate of interest and you can get back your money as and when you need it (high liquidity)."
+          },
+          {
+            "type": "text",
+            "md": "Whereas when you are investing, you are setting your money aside for long term goals. It is normal for investments to rise and fall in value over time. However, in the end, prudent investments can earn a lot more than in your savings account.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 319.18,
+                "w": 396.46,
+                "h": 56.34,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 241,
+                "label": "text"
+              }
+            ],
+            "value": "Whereas when you are investing, you are setting your money aside for long term goals. It is normal for investments to rise and fall in value over time. However, in the end, prudent investments can earn a lot more than in your savings account."
+          },
+          {
+            "type": "text",
+            "md": "\\*\\*c. \\*\\* **Budgeting** \\*\\*\nThe first step in your financial planning is budgeting - a process for tracking, planning and controlling the inflow and outflow of your income. It entails identifying all the sources of income and taking into account all current and future expenses, with an aim to meet your financial goals. The primary aim of a budgeting is to ensure reasonable savings after providing for all expenses.",
+            "bbox": [
+              {
+                "x": 108.48,
+                "y": 391.86,
+                "w": 76.17,
+                "h": 11.29,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "text"
+              },
+              {
+                "x": 126.17,
+                "y": 405.56,
+                "w": 395.82,
+                "h": 80.15,
+                "confidence": 1.0,
+                "start_index": 31,
+                "end_index": 419,
+                "label": "text"
+              }
+            ],
+            "value": "**c. ** Budgeting **\nThe first step in your financial planning is budgeting - a process for tracking, planning and controlling the inflow and outflow of your income. It entails identifying all the sources of income and taking into account all current and future expenses, with an aim to meet your financial goals. The primary aim of a budgeting is to ensure reasonable savings after providing for all expenses."
+          },
+          {
+            "type": "text",
+            "md": "Benefits of budgeting",
+            "bbox": [
+              {
+                "x": 126.89,
+                "y": 498.96,
+                "w": 111.18,
+                "h": 14.5,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "text"
+              }
+            ],
+            "value": "Benefits of budgeting"
+          },
+          {
+            "type": "list",
+            "md": "* it puts checks and balances in place in order to prevent overspending at various levels;\n* it takes into account the unexpected need for funds;\n* it disciplines you in matters of earning and spending; and\n* it helps you to maintain same standard of living even after post retirement",
+            "bbox": [
+              {
+                "x": 126.62,
+                "y": 516.86,
+                "w": 394.99,
+                "h": 80.18,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "it puts checks and balances in place in order to prevent overspending at various levels;",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 516.86,
+                    "w": 394.68,
+                    "h": 24.17,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 87,
+                    "label": "text"
+                  }
+                ],
+                "value": "it puts checks and balances in place in order to prevent overspending at various levels;"
+              },
+              {
+                "type": "text",
+                "md": "it takes into account the unexpected need for funds;",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 545.18,
+                    "w": 291.99,
+                    "h": 11.21,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 51,
+                    "label": "text"
+                  }
+                ],
+                "value": "it takes into account the unexpected need for funds;"
+              },
+              {
+                "type": "text",
+                "md": "it disciplines you in matters of earning and spending; and",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 559.76,
+                    "w": 318.97,
+                    "h": 11.36,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 57,
+                    "label": "text"
+                  }
+                ],
+                "value": "it disciplines you in matters of earning and spending; and"
+              },
+              {
+                "type": "text",
+                "md": "it helps you to maintain same standard of living even after post retirement",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 574.4,
+                    "w": 394.99,
+                    "h": 22.64,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 74,
+                    "label": "text"
+                  }
+                ],
+                "value": "it helps you to maintain same standard of living even after post retirement"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "\\*\\*d. \\*\\* **Inflation effects on Investments** \\*\\*\nWhile planning your investment, it is important to take into account the effects of inflation on your investments. Inflation is the rise in prices of goods and services. As the prices of goods and services increase, the value of rupee goes down and you will not be able to purchase as much with those rupees as you could have in the last month or last year.",
+            "bbox": [
+              {
+                "x": 108.42,
+                "y": 615.82,
+                "w": 197.12,
+                "h": 8.88,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 53,
+                "label": "text"
+              },
+              {
+                "x": 126.1,
+                "y": 629.66,
+                "w": 395.58,
+                "h": 66.37,
+                "confidence": 1.0,
+                "start_index": 54,
+                "end_index": 410,
+                "label": "text"
+              }
+            ],
+            "value": "**d. ** Inflation effects on Investments **\nWhile planning your investment, it is important to take into account the effects of inflation on your investments. Inflation is the rise in prices of goods and services. As the prices of goods and services increase, the value of rupee goes down and you will not be able to purchase as much with those rupees as you could have in the last month or last year."
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "text",
+            "md": "The effect of inflation on investment can be better understood with the following illustration:",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 71.28,
+                "w": 396.07,
+                "h": 28.24,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 94,
+                "label": "text"
+              }
+            ],
+            "value": "The effect of inflation on investment can be better understood with the following illustration:"
+          },
+          {
+            "type": "text",
+            "md": "Say that your monthly consumption of petrol is 10 litres, costing you ₹ 500 @ ₹ 50 / litre. Further, you meet this expense out of the monthly interest income of ₹ 500, earned from your fixed deposit. If the inflation rate during the year is 10%, then price of petrol per litre would increase from ₹ 50 to ₹ 55 / litre. Accordingly, the next year you will not be able to purchase 10 litres of petrol, now costing ₹ 55 / litre, out your interest income of ₹ 500 from your fixed deposit. Hence your financial plan should aim to earn returns above the rate of inflation.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 112.46,
+                "w": 396.56,
+                "h": 110.25,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 565,
+                "label": "text"
+              }
+            ],
+            "value": "Say that your monthly consumption of petrol is 10 litres, costing you ₹ 500 @ ₹ 50 / litre. Further, you meet this expense out of the monthly interest income of ₹ 500, earned from your fixed deposit. If the inflation rate during the year is 10%, then price of petrol per litre would increase from ₹ 50 to ₹ 55 / litre. Accordingly, the next year you will not be able to purchase 10 litres of petrol, now costing ₹ 55 / litre, out your interest income of ₹ 500 from your fixed deposit. Hence your financial plan should aim to earn returns above the rate of inflation."
+          },
+          {
+            "type": "text",
+            "md": "**e. Risk and Return**\nRisk and return go hand in hand. Risk is loosely defined as the chance of loosing all or part of your money invested. The good news is that investment risk comes with the potential for return – which makes the activity worthwhile.",
+            "bbox": [
+              {
+                "x": 108.48,
+                "y": 241.5,
+                "w": 108.73,
+                "h": 8.86,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "text"
+              },
+              {
+                "x": 126.43,
+                "y": 255.2,
+                "w": 395.29,
+                "h": 52.69,
+                "confidence": 1.0,
+                "start_index": 23,
+                "end_index": 252,
+                "label": "text"
+              }
+            ],
+            "value": "e. Risk and Return\nRisk and return go hand in hand. Risk is loosely defined as the chance of loosing all or part of your money invested. The good news is that investment risk comes with the potential for return – which makes the activity worthwhile."
+          },
+          {
+            "type": "text",
+            "md": "The basic thing to remember about risk is that it increases as the potential return increases. Essentially, higher the risk, the higher is the potential return. (Do not forget the two words - \"potential return\". There is no guarantee).",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 320.76,
+                "w": 396.08,
+                "h": 56.2,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 234,
+                "label": "text"
+              }
+            ],
+            "value": "The basic thing to remember about risk is that it increases as the potential return increases. Essentially, higher the risk, the higher is the potential return. (Do not forget the two words - \"potential return\". There is no guarantee)."
+          },
+          {
+            "type": "text",
+            "md": "**f. Power of Compounding**\nAs you pursue your financial planning, the most powerful tool for creating wealth safely and surely is the magical 'power of compounding'. If you park your money in an investment with a given return, and then reinvest those earnings as you receive them, your investment grows exponentially over time.",
+            "bbox": [
+              {
+                "x": 108.17,
+                "y": 393.1,
+                "w": 152.47,
+                "h": 11.44,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "text"
+              },
+              {
+                "x": 126.17,
+                "y": 406.94,
+                "w": 395.63,
+                "h": 64.1,
+                "confidence": 1.0,
+                "start_index": 28,
+                "end_index": 327,
+                "label": "text"
+              }
+            ],
+            "value": "f. Power of Compounding\nAs you pursue your financial planning, the most powerful tool for creating wealth safely and surely is the magical 'power of compounding'. If you park your money in an investment with a given return, and then reinvest those earnings as you receive them, your investment grows exponentially over time."
+          },
+          {
+            "type": "text",
+            "md": "Illustratively, if you set aside a sum of say ₹ 5,000 every month from the age of 25, earning interest at the rate of 10% p.a., in 60 years you will have with you funds worth more than ₹ 1 crore. However, if you start at 40 with the same amount and rate of interest, the fund accumulated will amount to only around ₹ 33 lakh.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 486.29,
+                "w": 396.09,
+                "h": 70.66,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 324,
+                "label": "text"
+              }
+            ],
+            "value": "Illustratively, if you set aside a sum of say ₹ 5,000 every month from the age of 25, earning interest at the rate of 10% p.a., in 60 years you will have with you funds worth more than ₹ 1 crore. However, if you start at 40 with the same amount and rate of interest, the fund accumulated will amount to only around ₹ 33 lakh."
+          },
+          {
+            "type": "text",
+            "md": "Hence, it is always advisable to start savings early to enjoy the benefits of power of compounding",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 570.24,
+                "w": 396.33,
+                "h": 28.36,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 97,
+                "label": "text"
+              }
+            ],
+            "value": "Hence, it is always advisable to start savings early to enjoy the benefits of power of compounding"
+          },
+          {
+            "type": "text",
+            "md": "**g. Time Value of Money**\nMoney has time value. As the time passes, the value of money decreases. This means that the value of a thousand rupee note you have today is higher than its value five years hence, even if there is no inflation. This is because we prefer consumption today to consumption in future which is uncertain. That is why, if you invest ₹ 1,000 today at 5% per annum, you",
+            "bbox": [
+              {
+                "x": 108.48,
+                "y": 614.92,
+                "w": 136.71,
+                "h": 11.34,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "text"
+              },
+              {
+                "x": 126.17,
+                "y": 628.64,
+                "w": 395.37,
+                "h": 66.55,
+                "confidence": 1.0,
+                "start_index": 27,
+                "end_index": 388,
+                "label": "text"
+              }
+            ],
+            "value": "g. Time Value of Money\nMoney has time value. As the time passes, the value of money decreases. This means that the value of a thousand rupee note you have today is higher than its value five years hence, even if there is no inflation. This is because we prefer consumption today to consumption in future which is uncertain. That is why, if you invest ₹ 1,000 today at 5% per annum, you"
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "text",
+            "md": "would receive ₹ 1,050 after a year. Thus, ₹ 1,000 today is equivalent to ₹ 1,050 received after a year or its value one year hence.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 71.28,
+                "w": 396.56,
+                "h": 28.47,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 130,
+                "label": "text"
+              }
+            ],
+            "value": "would receive ₹ 1,050 after a year. Thus, ₹ 1,000 today is equivalent to ₹ 1,050 received after a year or its value one year hence."
+          },
+          {
+            "type": "heading",
+            "md": "## 2. **Products Available:** There are a large variety of financial products available for investment. You need to choose the best product or the best combination of products to meet your preference and objectives. Your choice generally takes a balance view of three factors, namely, Liquidity, Safety and Return depending on the stage of life.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 126.72,
+                "w": 432.46,
+                "h": 69.71,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 344,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "2. Products Available: There are a large variety of financial products available for investment. You need to choose the best product or the best combination of products to meet your preference and objectives. Your choice generally takes a balance view of three factors, namely, Liquidity, Safety and Return depending on the stage of life."
+          },
+          {
+            "type": "heading",
+            "md": "### a. **Savings Related products**",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 209.88,
+                "w": 165.88,
+                "h": 14.18,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 34,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "a. Savings Related products"
+          },
+          {
+            "type": "text",
+            "md": "Bank deposits are generally safe because they are partly covered by deposit insurance and banks have high capital requirements. The banks are regulated by the Reserve Bank of India. They offer various types of deposits, depending on the needs of the customer. Bank deposits are preferred more for their liquidity and safety than for their returns.",
+            "bbox": [
+              {
+                "x": 124.85,
+                "y": 223.34,
+                "w": 397.0,
+                "h": 69.55,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 346,
+                "label": "text"
+              }
+            ],
+            "value": "Bank deposits are generally safe because they are partly covered by deposit insurance and banks have high capital requirements. The banks are regulated by the Reserve Bank of India. They offer various types of deposits, depending on the needs of the customer. Bank deposits are preferred more for their liquidity and safety than for their returns."
+          },
+          {
+            "type": "heading",
+            "md": "### b. **Investment Related Products**",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 308.88,
+                "w": 183.82,
+                "h": 12.28,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "b. Investment Related Products"
+          },
+          {
+            "type": "text",
+            "md": "**Company fixed deposits** are fixed deposit scheme offered by (manufacturing) companies. They are similar to bank fixed deposits but entail lesser liquidity and usually carry higher risk and return.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 323.14,
+                "w": 396.39,
+                "h": 41.82,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 198,
+                "label": "text"
+              }
+            ],
+            "value": "Company fixed deposits are fixed deposit scheme offered by (manufacturing) companies. They are similar to bank fixed deposits but entail lesser liquidity and usually carry higher risk and return."
+          },
+          {
+            "type": "text",
+            "md": "Capital market offers products like equity, debt, hybrid instruments and various mutual fund schemes. Each of this investment class carries different risk-return profile and is covered separately under 'products available in capital markets'.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 377.78,
+                "w": 396.09,
+                "h": 56.03,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 241,
+                "label": "text"
+              }
+            ],
+            "value": "Capital market offers products like equity, debt, hybrid instruments and various mutual fund schemes. Each of this investment class carries different risk-return profile and is covered separately under 'products available in capital markets'."
+          },
+          {
+            "type": "heading",
+            "md": "### c. **Protection Related Products**",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 447.48,
+                "w": 179.79,
+                "h": 11.68,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "c. Protection Related Products"
+          },
+          {
+            "type": "list",
+            "md": "* **Life Insurance** is a contract providing for payment of a sum of money to the person assured or, following him to the person entitled to receive the same, on the happening of a certain event.\n* **Term Life Insurance** Lump sum is paid to the designated beneficiary in case of the death of the insured.\n* **Endowment Policies** Provide for periodic payment of premia and a lump sum amount either in the event of death of the insured or on the date of expiry of the policy, whichever occurs earlier.\n* **Units Linked Insurance Policy (ULIP)** provides a combination of risk cover and investment.",
+            "bbox": [
+              {
+                "x": 126.62,
+                "y": 460.94,
+                "w": 395.37,
+                "h": 139.4,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Life Insurance** is a contract providing for payment of a sum of money to the person assured or, following him to the person entitled to receive the same, on the happening of a certain event.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 460.94,
+                    "w": 395.17,
+                    "h": 42.86,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 192,
+                    "label": "text"
+                  }
+                ],
+                "value": "Life Insurance is a contract providing for payment of a sum of money to the person assured or, following him to the person entitled to receive the same, on the happening of a certain event."
+              },
+              {
+                "type": "text",
+                "md": "**Term Life Insurance** Lump sum is paid to the designated beneficiary in case of the death of the insured.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 507.08,
+                    "w": 395.2,
+                    "h": 22.64,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 106,
+                    "label": "text"
+                  }
+                ],
+                "value": "Term Life Insurance Lump sum is paid to the designated beneficiary in case of the death of the insured."
+              },
+              {
+                "type": "text",
+                "md": "**Endowment Policies** Provide for periodic payment of premia and a lump sum amount either in the event of death of the insured or on the date of expiry of the policy, whichever occurs earlier.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 535.46,
+                    "w": 395.08,
+                    "h": 38.89,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 192,
+                    "label": "text"
+                  }
+                ],
+                "value": "Endowment Policies Provide for periodic payment of premia and a lump sum amount either in the event of death of the insured or on the date of expiry of the policy, whichever occurs earlier."
+              },
+              {
+                "type": "text",
+                "md": "**Units Linked Insurance Policy (ULIP)** provides a combination of risk cover and investment.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 577.63,
+                    "w": 395.37,
+                    "h": 22.71,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 92,
+                    "label": "text"
+                  }
+                ],
+                "value": "Units Linked Insurance Policy (ULIP) provides a combination of risk cover and investment."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "For more details on insurance products, please refer to the website of the Insurance Regulatory and Development Authority (IRDA), <u>",
+            "bbox": [
+              {
+                "x": 127.03,
+                "y": 605.24,
+                "w": 394.51,
+                "h": 25.16,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 132,
+                "label": "text"
+              }
+            ],
+            "value": "For more details on insurance products, please refer to the website of the Insurance Regulatory and Development Authority (IRDA), <u>"
+          },
+          {
+            "type": "link",
+            "md": "[www.irda.org.in](http://www.irda.org.in)",
+            "bbox": [
+              {
+                "x": 435.06,
+                "y": 619.16,
+                "w": 81.71,
+                "h": 11.24,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 40,
+                "label": "text"
+              }
+            ],
+            "url": "http://www.irda.org.in",
+            "text": "www.irda.org.in"
+          },
+          {
+            "type": "heading",
+            "md": "### d. **Pension Products**",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 657.36,
+                "w": 120.46,
+                "h": 12.04,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "d. Pension Products"
+          },
+          {
+            "type": "list",
+            "md": "* **New Pension System (NPS):** You can build your retirement corpus during your working days by regularly contributing (the minimum amount being ₹ 6,000 p.a.) to the **NPS** till the age of 60. Your",
+            "bbox": [
+              {
+                "x": 126.62,
+                "y": 674.98,
+                "w": 395.26,
+                "h": 39.12,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**New Pension System (NPS):** You can build your retirement corpus during your working days by regularly contributing (the minimum amount being ₹ 6,000 p.a.) to the **NPS** till the age of 60. Your",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 674.98,
+                    "w": 395.26,
+                    "h": 39.12,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 196,
+                    "label": "text"
+                  }
+                ],
+                "value": "New Pension System (NPS): You can build your retirement corpus during your working days by regularly contributing (the minimum amount being ₹ 6,000 p.a.) to the NPS till the age of 60. Your"
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "text",
+            "md": "contribution will be invested by the Pension Fund Manager (**PFM**) you choose, in the investment option of your choice:",
+            "bbox": [
+              {
+                "x": 143.21,
+                "y": 71.28,
+                "w": 378.08,
+                "h": 28.17,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 119,
+                "label": "text"
+              }
+            ],
+            "value": "contribution will be invested by the Pension Fund Manager (PFM) you choose, in the investment option of your choice:"
+          },
+          {
+            "type": "list",
+            "md": "1. <u>Active Choice</u>",
+            "bbox": [
+              {
+                "x": 145.21,
+                "y": 112.46,
+                "w": 89.67,
+                "h": 12.26,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>Active Choice</u>",
+                "bbox": [
+                  {
+                    "x": 145.21,
+                    "y": 112.46,
+                    "w": 89.67,
+                    "h": 12.26,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 19,
+                    "label": "text"
+                  }
+                ],
+                "value": "<u>Active Choice</u>"
+              }
+            ],
+            "ordered": true
+          },
+          {
+            "type": "list",
+            "md": "* Asset Class E (Equity): Invests in index funds (the maximum allowed is 50%, the balance has to be in Asset Class G & C)\n* Asset Class G (Government securities): Invests in central and state government bonds\n* Asset Class C (non government debt): Invests in liquid funds of Asset Management Companies, bank fixed deposits, rated bonds issued by corporates, banks, financial institutions, PSUs, Municipality and Infrastructure entities.",
+            "bbox": [
+              {
+                "x": 163.01,
+                "y": 125.93,
+                "w": 358.83,
+                "h": 111.52,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Asset Class E (Equity): Invests in index funds (the maximum allowed is 50%, the balance has to be in Asset Class G & C)",
+                "bbox": [
+                  {
+                    "x": 163.01,
+                    "y": 125.93,
+                    "w": 358.16,
+                    "h": 28.65,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 118,
+                    "label": "text"
+                  }
+                ],
+                "value": "Asset Class E (Equity): Invests in index funds (the maximum allowed is 50%, the balance has to be in Asset Class G & C)"
+              },
+              {
+                "type": "text",
+                "md": "Asset Class G (Government securities): Invests in central and state government bonds",
+                "bbox": [
+                  {
+                    "x": 163.01,
+                    "y": 153.65,
+                    "w": 358.3,
+                    "h": 28.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 83,
+                    "label": "text"
+                  }
+                ],
+                "value": "Asset Class G (Government securities): Invests in central and state government bonds"
+              },
+              {
+                "type": "text",
+                "md": "Asset Class C (non government debt): Invests in liquid funds of Asset Management Companies, bank fixed deposits, rated bonds issued by corporates, banks, financial institutions, PSUs, Municipality and Infrastructure entities.",
+                "bbox": [
+                  {
+                    "x": 163.01,
+                    "y": 181.37,
+                    "w": 358.83,
+                    "h": 56.08,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 224,
+                    "label": "text"
+                  }
+                ],
+                "value": "Asset Class C (non government debt): Invests in liquid funds of Asset Management Companies, bank fixed deposits, rated bonds issued by corporates, banks, financial institutions, PSUs, Municipality and Infrastructure entities."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "list",
+            "md": "2. <u>Auto Choice</u> (Life cycle fund): Under this option, your contributions will be automatically allocated to the three asset classes in a predefined manner depending on you age, as illustrated in table below.",
+            "bbox": [
+              {
+                "x": 143.21,
+                "y": 250.27,
+                "w": 378.46,
+                "h": 53.79,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>Auto Choice</u> (Life cycle fund): Under this option, your contributions will be automatically allocated to the three asset classes in a predefined manner depending on you age, as illustrated in table below.",
+                "bbox": [
+                  {
+                    "x": 143.21,
+                    "y": 250.27,
+                    "w": 378.46,
+                    "h": 53.79,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 209,
+                    "label": "text"
+                  }
+                ],
+                "value": "<u>Auto Choice</u> (Life cycle fund): Under this option, your contributions will be automatically allocated to the three asset classes in a predefined manner depending on you age, as illustrated in table below."
+              }
+            ],
+            "ordered": true
+          },
+          {
+            "type": "table",
+            "md": "| Age            | Asset Class E | Asset Class C | Asset Class G |\n| -------------- | ------------- | ------------- | ------------- |\n| Up to 35 years | 50%           | 30%           | 20%           |\n| 45 years       | 30%           | 20%           | 50%           |\n| 55 years       | 10%           | 10%           | 80%           |",
+            "bbox": [
+              {
+                "x": 162.79,
+                "y": 319.97,
+                "w": 365.98,
+                "h": 58.61,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 333,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Age",
+                "Asset Class E",
+                "Asset Class C",
+                "Asset Class G"
+              ],
+              [
+                "Up to 35 years",
+                "50%",
+                "30%",
+                "20%"
+              ],
+              [
+                "45 years",
+                "30%",
+                "20%",
+                "50%"
+              ],
+              [
+                "55 years",
+                "10%",
+                "10%",
+                "80%"
+              ]
+            ],
+            "html": "<table>\n  <thead>\n    <tr>\n      <th>Age</th>\n      <th>Asset Class E</th>\n      <th>Asset Class C</th>\n      <th>Asset Class G</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Up to 35 years</td>\n      <td>50%</td>\n      <td>30%</td>\n      <td>20%</td>\n    </tr>\n<tr>\n      <td>45 years</td>\n      <td>30%</td>\n      <td>20%</td>\n      <td>50%</td>\n    </tr>\n<tr>\n      <td>55 years</td>\n      <td>10%</td>\n      <td>10%</td>\n      <td>80%</td>\n    </tr>\n  </tbody>\n</table>",
+            "csv": "\"Age\",\"Asset Class E\",\"Asset Class C\",\"Asset Class G\"\n\"Up to 35 years\",\"50%\",\"30%\",\"20%\"\n\"45 years\",\"30%\",\"20%\",\"50%\"\n\"55 years\",\"10%\",\"10%\",\"80%\""
+          },
+          {
+            "type": "text",
+            "md": "Upon subscribing, you will be allotted a Permanent pension account number (**PPAN**) and your account will reflect your contributions etc. PPAN will remain constant even if you change the PFM, your location or employer. The returns earned by your contributions would depend on your investment option. Charges are applicable to the NPS account as prescribed by the regulator.",
+            "bbox": [
+              {
+                "x": 143.21,
+                "y": 391.25,
+                "w": 378.47,
+                "h": 83.33,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 373,
+                "label": "text"
+              }
+            ],
+            "value": "Upon subscribing, you will be allotted a Permanent pension account number (PPAN) and your account will reflect your contributions etc. PPAN will remain constant even if you change the PFM, your location or employer. The returns earned by your contributions would depend on your investment option. Charges are applicable to the NPS account as prescribed by the regulator."
+          },
+          {
+            "type": "text",
+            "md": "At the age of 60, a minimum of 40% of the accumulated amount in the account has to be used to buy a pension (annuity) scheme from an insurance company of your choice from whom you will receive monthly pension. The balance of 60% in your account can be withdrawn or be used to buy annuity.",
+            "bbox": [
+              {
+                "x": 143.21,
+                "y": 487.87,
+                "w": 378.65,
+                "h": 69.44,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 287,
+                "label": "text"
+              }
+            ],
+            "value": "At the age of 60, a minimum of 40% of the accumulated amount in the account has to be used to buy a pension (annuity) scheme from an insurance company of your choice from whom you will receive monthly pension. The balance of 60% in your account can be withdrawn or be used to buy annuity."
+          },
+          {
+            "type": "text",
+            "md": "NPS is regulated by Pension Fund Regulatory and Development Authority (PFRDA) and for further details on NPS, please visit PFRDA's website <u>",
+            "bbox": [
+              {
+                "x": 144.17,
+                "y": 573.52,
+                "w": 377.56,
+                "h": 39.06,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 141,
+                "label": "text"
+              }
+            ],
+            "value": "NPS is regulated by Pension Fund Regulatory and Development Authority (PFRDA) and for further details on NPS, please visit PFRDA's website <u>"
+          },
+          {
+            "type": "link",
+            "md": "[www.pfrda.org.in](http://www.pfrda.org.in)",
+            "bbox": [
+              {
+                "x": 246.3,
+                "y": 601.16,
+                "w": 89.77,
+                "h": 11.42,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "text"
+              }
+            ],
+            "url": "http://www.pfrda.org.in",
+            "text": "www.pfrda.org.in"
+          },
+          {
+            "type": "list",
+            "md": "* **Annuity / Pension Policies / Funds** are offered by insurance companies and offer guaranteed income either for life or for a certain period without any insurance cover.",
+            "bbox": [
+              {
+                "x": 126.62,
+                "y": 629.56,
+                "w": 394.82,
+                "h": 38.93,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Annuity / Pension Policies / Funds** are offered by insurance companies and offer guaranteed income either for life or for a certain period without any insurance cover.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 629.56,
+                    "w": 394.82,
+                    "h": 38.93,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 169,
+                    "label": "text"
+                  }
+                ],
+                "value": "Annuity / Pension Policies / Funds are offered by insurance companies and offer guaranteed income either for life or for a certain period without any insurance cover."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**e. Borrowing Related Products**",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 695.38,
+                "w": 180.5,
+                "h": 14.61,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 32,
+                "label": "text"
+              }
+            ],
+            "value": "e. Borrowing Related Products"
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "list",
+            "md": "* **Personal Loans** are usually expensive and are generally taken when you have to meet unexpected needs that are beyond your immediate financial means.\n* **Housing Loan** is just another loan with your house as the collateral.\n* **Reverse Mortgage** Senior citizens having house property but no regular income, can mortgage their house to a bank / housing finance company. In return, they receive regular periodical payments up to a maximum of 15 years. The bank will recover this loan by selling off the property upon the demise or leaves the place. Excess amount, if any is paid to the legal heir.\n* **Loan against Securities** preserves investment, apart from taking care of personal needs.\n* **Credit Card Debt** is very expensive and is usually resorted to when all other options including personal loans are exhausted.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 71.28,
+                "w": 396.23,
+                "h": 197.86,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Personal Loans** are usually expensive and are generally taken when you have to meet unexpected needs that are beyond your immediate financial means.",
+                "bbox": [
+                  {
+                    "x": 125.46,
+                    "y": 71.28,
+                    "w": 396.06,
+                    "h": 40.36,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 150,
+                    "label": "text"
+                  }
+                ],
+                "value": "Personal Loans are usually expensive and are generally taken when you have to meet unexpected needs that are beyond your immediate financial means."
+              },
+              {
+                "type": "text",
+                "md": "**Housing Loan** is just another loan with your house as the collateral.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 117.42,
+                    "w": 379.5,
+                    "h": 10.84,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 71,
+                    "label": "text"
+                  }
+                ],
+                "value": "Housing Loan is just another loan with your house as the collateral."
+              },
+              {
+                "type": "text",
+                "md": "**Reverse Mortgage** Senior citizens having house property but no regular income, can mortgage their house to a bank / housing finance company. In return, they receive regular periodical payments up to a maximum of 15 years. The bank will recover this loan by selling off the property upon the demise or leaves the place. Excess amount, if any is paid to the legal heir.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 131.92,
+                    "w": 395.07,
+                    "h": 80.4,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 369,
+                    "label": "text"
+                  }
+                ],
+                "value": "Reverse Mortgage Senior citizens having house property but no regular income, can mortgage their house to a bank / housing finance company. In return, they receive regular periodical payments up to a maximum of 15 years. The bank will recover this loan by selling off the property upon the demise or leaves the place. Excess amount, if any is paid to the legal heir."
+              },
+              {
+                "type": "text",
+                "md": "**Loan against Securities** preserves investment, apart from taking care of personal needs.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 215.5,
+                    "w": 394.85,
+                    "h": 25.11,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 90,
+                    "label": "text"
+                  }
+                ],
+                "value": "Loan against Securities preserves investment, apart from taking care of personal needs."
+              },
+              {
+                "type": "text",
+                "md": "**Credit Card Debt** is very expensive and is usually resorted to when all other options including personal loans are exhausted.",
+                "bbox": [
+                  {
+                    "x": 126.62,
+                    "y": 243.94,
+                    "w": 394.56,
+                    "h": 25.2,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 127,
+                    "label": "text"
+                  }
+                ],
+                "value": "Credit Card Debt is very expensive and is usually resorted to when all other options including personal loans are exhausted."
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **An overview of capital market**",
+            "bbox": [
+              {
+                "x": 221.52,
+                "y": 71.28,
+                "w": 168.99,
+                "h": 14.35,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 34,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "An overview of capital market"
+          },
+          {
+            "type": "text",
+            "md": "Generally, the personal savings of an entrepreneur along with contributions from friends and relatives are the source of fund to start new or to expand existing business. This may not be feasible in case of large projects as the required contribution from the entrepreneur (promoter) would be very large even after availing term loan; the promoter may not be able to bring his / her share (equity capital). Thus availability of capital can be a major constraint in setting up or expanding business on a large scale",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 98.21,
+                "w": 432.61,
+                "h": 97.91,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 513,
+                "label": "text"
+              }
+            ],
+            "value": "Generally, the personal savings of an entrepreneur along with contributions from friends and relatives are the source of fund to start new or to expand existing business. This may not be feasible in case of large projects as the required contribution from the entrepreneur (promoter) would be very large even after availing term loan; the promoter may not be able to bring his / her share (equity capital). Thus availability of capital can be a major constraint in setting up or expanding business on a large scale"
+          },
+          {
+            "type": "text",
+            "md": "However, instead of depending upon a limited pool of savings of a small circle of friends and relatives, the promoter has the option of raising money from the public across the country by selling (issuing) shares of the company. For this purpose, the promoter can invite investment to his or her venture by issuing offer document which gives full details about track record, the company, the nature of the project, the business model, the expected profitability etc.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 209.09,
+                "w": 432.55,
+                "h": 83.56,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 465,
+                "label": "text"
+              }
+            ],
+            "value": "However, instead of depending upon a limited pool of savings of a small circle of friends and relatives, the promoter has the option of raising money from the public across the country by selling (issuing) shares of the company. For this purpose, the promoter can invite investment to his or her venture by issuing offer document which gives full details about track record, the company, the nature of the project, the business model, the expected profitability etc."
+          },
+          {
+            "type": "text",
+            "md": "If you are comfortable with this proposed venture, you may invest and thus become a shareholder of the company. Through aggregation, even small amounts available with a very large number of individuals translate into usable capital for corporates. Your small savings of, say, even ₹ 5,000 can contribute in setting up, say, a ₹ 5,000 crore Cement or Steel plant. This mechanism by which corporates raise money from public is called the primary markets.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 305.71,
+                "w": 432.17,
+                "h": 84.08,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 451,
+                "label": "text"
+              }
+            ],
+            "value": "If you are comfortable with this proposed venture, you may invest and thus become a shareholder of the company. Through aggregation, even small amounts available with a very large number of individuals translate into usable capital for corporates. Your small savings of, say, even ₹ 5,000 can contribute in setting up, say, a ₹ 5,000 crore Cement or Steel plant. This mechanism by which corporates raise money from public is called the primary markets."
+          },
+          {
+            "type": "text",
+            "md": "Importantly, when you, as a shareholder, need your money back, you can sell these shares to other or new investors. Such trades do not reduce or alter the company's capital. Stock exchanges bring such sellers and buyers together and facilitate trading. Therefore, companies raising money from public are required to list their shares on the stock exchange. This mechanism of buying and selling shares through stock exchange is known as the secondary markets.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 403.13,
+                "w": 432.18,
+                "h": 83.33,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 457,
+                "label": "text"
+              }
+            ],
+            "value": "Importantly, when you, as a shareholder, need your money back, you can sell these shares to other or new investors. Such trades do not reduce or alter the company's capital. Stock exchanges bring such sellers and buyers together and facilitate trading. Therefore, companies raising money from public are required to list their shares on the stock exchange. This mechanism of buying and selling shares through stock exchange is known as the secondary markets."
+          },
+          {
+            "type": "text",
+            "md": "As a shareholder, you are part owner of the company and entitled to all the benefits of ownership, including dividend (company's profit distributed to owners). Over the years if the company performs well, other investors would like to become owners of this performing company by buying its shares. This increase in demand for shares leads to increase in its price. You then have the option of selling your shares at a higher price than at which you purchased it. You can thus increase your wealth, provided you make the right choice. The reverse is also true!",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 499.75,
+                "w": 432.43,
+                "h": 108.45,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 558,
+                "label": "text"
+              }
+            ],
+            "value": "As a shareholder, you are part owner of the company and entitled to all the benefits of ownership, including dividend (company's profit distributed to owners). Over the years if the company performs well, other investors would like to become owners of this performing company by buying its shares. This increase in demand for shares leads to increase in its price. You then have the option of selling your shares at a higher price than at which you purchased it. You can thus increase your wealth, provided you make the right choice. The reverse is also true!"
+          },
+          {
+            "type": "text",
+            "md": "Apart from shares, there are many other financial instruments (**securities**) used for raising capital. Debentures or bonds are debt instruments which pay interest over their life time and are used by corporates to raise medium or long term debt capital. If you prefer fixed income, you may invest in these instruments which may give you higher rate of interest than bank fixed deposit, because of the",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 624.1,
+                "w": 432.41,
+                "h": 69.36,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 401,
+                "label": "text"
+              }
+            ],
+            "value": "Apart from shares, there are many other financial instruments (securities) used for raising capital. Debentures or bonds are debt instruments which pay interest over their life time and are used by corporates to raise medium or long term debt capital. If you prefer fixed income, you may invest in these instruments which may give you higher rate of interest than bank fixed deposit, because of the"
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "text",
+            "md": "higher risk. Besides, equity and debt, a combination of these instruments, like convertible debentures, preference shares are also issued to raise capital.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 70.49,
+                "w": 432.2,
+                "h": 28.88,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 154,
+                "label": "text"
+              }
+            ],
+            "value": "higher risk. Besides, equity and debt, a combination of these instruments, like convertible debentures, preference shares are also issued to raise capital."
+          },
+          {
+            "type": "text",
+            "md": "If you have constraints like time, wherewithal, small amount etc. to invest in the market directly, Mutual Funds (MFs), which are regulated entities, provide an alternative avenue. They collect money from many investors and invest the aggregate amount in the markets in a professional and transparent manner. The returns from these investments net of management fees are available to you as a MF unit holder.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 112.46,
+                "w": 432.33,
+                "h": 81.2,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 407,
+                "label": "text"
+              }
+            ],
+            "value": "If you have constraints like time, wherewithal, small amount etc. to invest in the market directly, Mutual Funds (MFs), which are regulated entities, provide an alternative avenue. They collect money from many investors and invest the aggregate amount in the markets in a professional and transparent manner. The returns from these investments net of management fees are available to you as a MF unit holder."
+          },
+          {
+            "type": "text",
+            "md": "MFs offer various schemes, like those investing only in equity or debt, index funds, gold funds, etc. to cater to risk appetite of various investors. Even with very small amounts, you can invest in MF schemes through monthly systematic investment plans (SIP).",
+            "bbox": [
+              {
+                "x": 88.74,
+                "y": 209.09,
+                "w": 433.12,
+                "h": 55.89,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 258,
+                "label": "text"
+              }
+            ],
+            "value": "MFs offer various schemes, like those investing only in equity or debt, index funds, gold funds, etc. to cater to risk appetite of various investors. Even with very small amounts, you can invest in MF schemes through monthly systematic investment plans (SIP)."
+          },
+          {
+            "type": "text",
+            "md": "The institutions, players and mechanism that bring suppliers and users of capital together, is known as capital market. It allows people to do more with their savings by providing variety of assets thereby enhancing the wealth of investors who make the right choice. Simultaneously, it enables entrepreneurs to do more with their ideas and talent, facilitating capital formation.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 277.99,
+                "w": 432.6,
+                "h": 69.93,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 378,
+                "label": "text"
+              }
+            ],
+            "value": "The institutions, players and mechanism that bring suppliers and users of capital together, is known as capital market. It allows people to do more with their savings by providing variety of assets thereby enhancing the wealth of investors who make the right choice. Simultaneously, it enables entrepreneurs to do more with their ideas and talent, facilitating capital formation."
+          },
+          {
+            "type": "text",
+            "md": "Thus capital market mobilizes savings and channelizes it, through **securities**, into preferred entrepreneurs.",
+            "bbox": [
+              {
+                "x": 88.74,
+                "y": 361.15,
+                "w": 432.24,
+                "h": 28.02,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 110,
+                "label": "text"
+              }
+            ],
+            "value": "Thus capital market mobilizes savings and channelizes it, through securities, into preferred entrepreneurs."
+          },
+          {
+            "type": "text",
+            "md": "It is not that the providers of funds meet the user of and exchange funds for securities. It is because the securities offered by the users may not match the preference of the providers of funds. There are a large variety of intermediaries who bring the providers and user of funds together to facilitate the transactions.",
+            "bbox": [
+              {
+                "x": 88.74,
+                "y": 402.34,
+                "w": 433.22,
+                "h": 55.92,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 321,
+                "label": "text"
+              }
+            ],
+            "value": "It is not that the providers of funds meet the user of and exchange funds for securities. It is because the securities offered by the users may not match the preference of the providers of funds. There are a large variety of intermediaries who bring the providers and user of funds together to facilitate the transactions."
+          },
+          {
+            "type": "text",
+            "md": "The market is supervised by SEBI. It ensures supply of quality securities and non-manipulated demand for them. It develops best market practices and takes enforcement actions against the miscreants. It essentially maintains discipline in the market so that the participants can undertake transaction safely.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 471.24,
+                "w": 432.2,
+                "h": 55.95,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 306,
+                "label": "text"
+              }
+            ],
+            "value": "The market is supervised by SEBI. It ensures supply of quality securities and non-manipulated demand for them. It develops best market practices and takes enforcement actions against the miscreants. It essentially maintains discipline in the market so that the participants can undertake transaction safely."
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Products available in capital market**",
+            "bbox": [
+              {
+                "x": 203.18,
+                "y": 71.28,
+                "w": 204.53,
+                "h": 14.35,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Products available in capital market"
+          },
+          {
+            "type": "heading",
+            "md": "## 1. **Equity** (instrument of ownership)",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 98.21,
+                "w": 193.17,
+                "h": 15.05,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "1. Equity (instrument of ownership)"
+          },
+          {
+            "type": "text",
+            "md": "**Equity shares** are instruments issued by companies to raise capital and it represents the title to the ownership of a company. You become an owner of a company by subscribing to its equity capital (whereby you will be allotted shares) or by buying its shares from its existing owner(s).",
+            "bbox": [
+              {
+                "x": 108.38,
+                "y": 112.46,
+                "w": 413.39,
+                "h": 56.06,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 288,
+                "label": "text"
+              }
+            ],
+            "value": "Equity shares are instruments issued by companies to raise capital and it represents the title to the ownership of a company. You become an owner of a company by subscribing to its equity capital (whereby you will be allotted shares) or by buying its shares from its existing owner(s)."
+          },
+          {
+            "type": "text",
+            "md": "As a shareholder, you bear the entrepreneurial risk of the business venture and are entitled to benefits of ownership like share in the distributed profit (dividend) etc. The returns earned in equity depend upon the profits made by the company. company's future growth etc.",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 181.37,
+                "w": 414.69,
+                "h": 56.15,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 272,
+                "label": "text"
+              }
+            ],
+            "value": "As a shareholder, you bear the entrepreneurial risk of the business venture and are entitled to benefits of ownership like share in the distributed profit (dividend) etc. The returns earned in equity depend upon the profits made by the company. company's future growth etc."
+          },
+          {
+            "type": "heading",
+            "md": "## 2. **Debt** (loan instruments)",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 251.06,
+                "w": 145.05,
+                "h": 13.91,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 32,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "2. Debt (loan instruments)"
+          },
+          {
+            "type": "heading",
+            "md": "### a. **Corporate debt**",
+            "bbox": [
+              {
+                "x": 108.35,
+                "y": 264.53,
+                "w": 103.34,
+                "h": 14.31,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "a. Corporate debt"
+          },
+          {
+            "type": "list",
+            "md": "* **Debentures** are instrument issued by companies to raise debt capital. As an investor, you lend you money to the company, in return for its promise to pay you interest at a fixed rate (usually payable half yearly on specific dates) and to repay the loan amount on a specified maturity date say after 5/7/10 years (**redemption**).",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 282.32,
+                "w": 413.36,
+                "h": 66.31,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Debentures** are instrument issued by companies to raise debt capital. As an investor, you lend you money to the company, in return for its promise to pay you interest at a fixed rate (usually payable half yearly on specific dates) and to repay the loan amount on a specified maturity date say after 5/7/10 years (**redemption**).",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 282.32,
+                    "w": 413.36,
+                    "h": 66.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 331,
+                    "label": "text"
+                  }
+                ],
+                "value": "Debentures are instrument issued by companies to raise debt capital. As an investor, you lend you money to the company, in return for its promise to pay you interest at a fixed rate (usually payable half yearly on specific dates) and to repay the loan amount on a specified maturity date say after 5/7/10 years (redemption)."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Normally specific asset(s) of the company are held (**secured**) in favour of debenture holders. This can be liquidated, if the company is unable to pay the interest or principal amount. Unlike loans, you can buy or sell these instruments in the market.",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 361.94,
+                "w": 396.36,
+                "h": 53.3,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 252,
+                "label": "text"
+              }
+            ],
+            "value": "Normally specific asset(s) of the company are held (secured) in favour of debenture holders. This can be liquidated, if the company is unable to pay the interest or principal amount. Unlike loans, you can buy or sell these instruments in the market."
+          },
+          {
+            "type": "text",
+            "md": "**Types of debentures** that are offered are as follows:",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 434.02,
+                "w": 282.74,
+                "h": 14.21,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 55,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "Types of debentures that are offered are as follows:"
+          },
+          {
+            "type": "list",
+            "md": "* Non convertible debentures (NCD) – Total amount is redeemed by the issuer\n\n* Partially convertible debentures (PCD) – Part of it is redeemed and the remaining is converted to equity shares as per the specified terms\n\n* Fully convertible debentures (FCD) – Whole value is converted into equity at a specified price\n\n* **Bonds** are broadly similar to debentures. They are issued by companies, financial institutions, municipalities or government companies and are normally not secured by any assets of the company (**unsecured**).",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 447.48,
+                "w": 412.92,
+                "h": 139.53,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Non convertible debentures (NCD) – Total amount is redeemed by the issuer",
+                "bbox": [
+                  {
+                    "x": 125.46,
+                    "y": 447.48,
+                    "w": 395.96,
+                    "h": 25.96,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 72,
+                    "label": "text"
+                  }
+                ],
+                "value": "Non convertible debentures (NCD) – Total amount is redeemed by the issuer"
+              },
+              {
+                "type": "text",
+                "md": "Partially convertible debentures (PCD) – Part of it is redeemed and the remaining is converted to equity shares as per the specified terms",
+                "bbox": [
+                  {
+                    "x": 125.46,
+                    "y": 475.2,
+                    "w": 396.08,
+                    "h": 28.3,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 137,
+                    "label": "text"
+                  }
+                ],
+                "value": "Partially convertible debentures (PCD) – Part of it is redeemed and the remaining is converted to equity shares as per the specified terms"
+              },
+              {
+                "type": "text",
+                "md": "Fully convertible debentures (FCD) – Whole value is converted into equity at a specified price",
+                "bbox": [
+                  {
+                    "x": 125.46,
+                    "y": 502.92,
+                    "w": 396.05,
+                    "h": 28.11,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 93,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fully convertible debentures (FCD) – Whole value is converted into equity at a specified price"
+              },
+              {
+                "type": "text",
+                "md": "**Bonds** are broadly similar to debentures. They are issued by companies, financial institutions, municipalities or government companies and are normally not secured by any assets of the company (**unsecured**).",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 548.3,
+                    "w": 412.92,
+                    "h": 38.71,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 211,
+                    "label": "text"
+                  }
+                ],
+                "value": "Bonds are broadly similar to debentures. They are issued by companies, financial institutions, municipalities or government companies and are normally not secured by any assets of the company (unsecured)."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "### **Types of bonds**",
+            "bbox": [
+              {
+                "x": 126.17,
+                "y": 606.4,
+                "w": 88.07,
+                "h": 11.27,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 21,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "Types of bonds"
+          },
+          {
+            "type": "text",
+            "md": "**Regular Income Bonds** provide a stable source of income at regular, pre-determined intervals",
+            "bbox": [
+              {
+                "x": 126.42,
+                "y": 620.12,
+                "w": 390.06,
+                "h": 22.7,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 94,
+                "label": "text"
+              }
+            ],
+            "value": "Regular Income Bonds provide a stable source of income at regular, pre-determined intervals"
+          },
+          {
+            "type": "text",
+            "md": "**Tax-Saving Bonds** offer tax exemption up to a specified amount of investment, depending on the scheme and the Government notification. Examples are:",
+            "bbox": [
+              {
+                "x": 125.46,
+                "y": 647.86,
+                "w": 396.25,
+                "h": 41.67,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 150,
+                "label": "text"
+              }
+            ],
+            "value": "Tax-Saving Bonds offer tax exemption up to a specified amount of investment, depending on the scheme and the Government notification. Examples are:"
+          },
+          {
+            "type": "list",
+            "md": "* Infrastructure Bonds under Section 88 of the Income Tax Act, 1961",
+            "bbox": [
+              {
+                "x": 135.42,
+                "y": 689.04,
+                "w": 370.82,
+                "h": 13.57,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Infrastructure Bonds under Section 88 of the Income Tax Act, 1961",
+                "bbox": [
+                  {
+                    "x": 135.42,
+                    "y": 689.04,
+                    "w": 370.82,
+                    "h": 13.57,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 64,
+                    "label": "text"
+                  }
+                ],
+                "value": "Infrastructure Bonds under Section 88 of the Income Tax Act, 1961"
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "list",
+            "md": "* NABARD/ NHAI/REC Bonds under Section 54EC of the Income Tax Act, 1961\n* RBI Tax Relief Bonds",
+            "bbox": [
+              {
+                "x": 135.42,
+                "y": 70.49,
+                "w": 386.41,
+                "h": 40.37,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "NABARD/ NHAI/REC Bonds under Section 54EC of the Income Tax Act, 1961",
+                "bbox": [
+                  {
+                    "x": 135.42,
+                    "y": 70.49,
+                    "w": 386.41,
+                    "h": 28.16,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 68,
+                    "label": "text"
+                  }
+                ],
+                "value": "NABARD/ NHAI/REC Bonds under Section 54EC of the Income Tax Act, 1961"
+              },
+              {
+                "type": "text",
+                "md": "RBI Tax Relief Bonds",
+                "bbox": [
+                  {
+                    "x": 135.42,
+                    "y": 99.0,
+                    "w": 131.82,
+                    "h": 11.86,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 19,
+                    "label": "text"
+                  }
+                ],
+                "value": "RBI Tax Relief Bonds"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**b. Government debt:**",
+            "bbox": [
+              {
+                "x": 108.73,
+                "y": 126.72,
+                "w": 119.55,
+                "h": 11.8,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "text"
+              }
+            ],
+            "value": "b. Government debt:"
+          },
+          {
+            "type": "list",
+            "md": "* **Government securities (G-Secs)** are instruments issued by Government of India to raise money. G Secs pays interest at fixed rate on specific dates on half-yearly basis. It is available in wide range of maturity, from short dated (one year) to long dated (up to thirty years). Since it is sovereign borrowing, it is free from risk of default (**credit** risk). You can subscribe to these bonds through RBI or buy it in stock exchange.",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 140.18,
+                "w": 413.22,
+                "h": 84.32,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Government securities (G-Secs)** are instruments issued by Government of India to raise money. G Secs pays interest at fixed rate on specific dates on half-yearly basis. It is available in wide range of maturity, from short dated (one year) to long dated (up to thirty years). Since it is sovereign borrowing, it is free from risk of default (**credit** risk). You can subscribe to these bonds through RBI or buy it in stock exchange.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 140.18,
+                    "w": 413.22,
+                    "h": 84.32,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 435,
+                    "label": "text"
+                  }
+                ],
+                "value": "Government securities (G-Secs) are instruments issued by Government of India to raise money. G Secs pays interest at fixed rate on specific dates on half-yearly basis. It is available in wide range of maturity, from short dated (one year) to long dated (up to thirty years). Since it is sovereign borrowing, it is free from risk of default (credit risk). You can subscribe to these bonds through RBI or buy it in stock exchange."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**c. Money Market instruments** (loan instruments up to one year tenure)",
+            "bbox": [
+              {
+                "x": 108.41,
+                "y": 237.6,
+                "w": 386.7,
+                "h": 14.43,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 71,
+                "label": "text"
+              }
+            ],
+            "value": "c. Money Market instruments (loan instruments up to one year tenure)"
+          },
+          {
+            "type": "list",
+            "md": "* **Treasury Bills** (T-bills) are short term instruments issued by the Government for its cash management. It is issued at discount to face value and has maturity ranging from 14 to 365 days. Illustratively, a T-bill issued at Rs. 98.50 matures to Rs. 100 in 91 days, offering an yield of 6.25% p.a.\n\n* **Commercial Papers** (CPs) are short term unsecured instruments issued by the companies for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.\n\n* **Certificate of Deposits** (CDs) are short term unsecured instruments issued by the banks for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 255.32,
+                "w": 413.08,
+                "h": 178.58,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Treasury Bills** (T-bills) are short term instruments issued by the Government for its cash management. It is issued at discount to face value and has maturity ranging from 14 to 365 days. Illustratively, a T-bill issued at Rs. 98.50 matures to Rs. 100 in 91 days, offering an yield of 6.25% p.a.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 255.32,
+                    "w": 413.08,
+                    "h": 66.47,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 297,
+                    "label": "text"
+                  }
+                ],
+                "value": "Treasury Bills (T-bills) are short term instruments issued by the Government for its cash management. It is issued at discount to face value and has maturity ranging from 14 to 365 days. Illustratively, a T-bill issued at Rs. 98.50 matures to Rs. 100 in 91 days, offering an yield of 6.25% p.a."
+              },
+              {
+                "type": "text",
+                "md": "**Commercial Papers** (CPs) are short term unsecured instruments issued by the companies for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 338.92,
+                    "w": 412.98,
+                    "h": 39.0,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 199,
+                    "label": "text"
+                  }
+                ],
+                "value": "Commercial Papers (CPs) are short term unsecured instruments issued by the companies for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days."
+              },
+              {
+                "type": "text",
+                "md": "**Certificate of Deposits** (CDs) are short term unsecured instruments issued by the banks for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 394.9,
+                    "w": 412.99,
+                    "h": 39.0,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 201,
+                    "label": "text"
+                  }
+                ],
+                "value": "Certificate of Deposits (CDs) are short term unsecured instruments issued by the banks for their cash management. It is issued at discount to face value and has maturity ranging from 90 to 365 days."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**3. Hybrid instruments** (combination of ownership and loan instruments)",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 460.94,
+                "w": 391.68,
+                "h": 14.3,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 72,
+                "label": "text"
+              }
+            ],
+            "value": "3. Hybrid instruments (combination of ownership and loan instruments)"
+          },
+          {
+            "type": "list",
+            "md": "* **Preferred Stock / Preference shares** entitle you to receive dividend at a fixed rate. Importantly, this dividend had to be paid to you before dividend can be paid to equity shareholders. In the event of liquidation of the company, your claim to the company's surplus will be higher than that of the equity holders, but however, below the claims of the company's creditors, bondholders / debenture holders.\n\n* **Cumulative Preference Shares:** A type of preference shares on which dividend accumulates if remains unpaid. All arrears of preference dividend have to be paid out before paying dividend on equity shares.\n\n* **Cumulative Convertible Preference Shares:** A type of preference shares where the dividend payable on the same accumulates, if not paid. After a specified date, these shares will be converted into equity capital of the company.",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 478.48,
+                "w": 413.16,
+                "h": 206.15,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Preferred Stock / Preference shares** entitle you to receive dividend at a fixed rate. Importantly, this dividend had to be paid to you before dividend can be paid to equity shareholders. In the event of liquidation of the company, your claim to the company's surplus will be higher than that of the equity holders, but however, below the claims of the company's creditors, bondholders / debenture holders.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 478.48,
+                    "w": 413.16,
+                    "h": 79.59,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 407,
+                    "label": "text"
+                  }
+                ],
+                "value": "Preferred Stock / Preference shares entitle you to receive dividend at a fixed rate. Importantly, this dividend had to be paid to you before dividend can be paid to equity shareholders. In the event of liquidation of the company, your claim to the company's surplus will be higher than that of the equity holders, but however, below the claims of the company's creditors, bondholders / debenture holders."
+              },
+              {
+                "type": "text",
+                "md": "**Cumulative Preference Shares:** A type of preference shares on which dividend accumulates if remains unpaid. All arrears of preference dividend have to be paid out before paying dividend on equity shares.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 575.92,
+                    "w": 412.68,
+                    "h": 39.0,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 205,
+                    "label": "text"
+                  }
+                ],
+                "value": "Cumulative Preference Shares: A type of preference shares on which dividend accumulates if remains unpaid. All arrears of preference dividend have to be paid out before paying dividend on equity shares."
+              },
+              {
+                "type": "text",
+                "md": "**Cumulative Convertible Preference Shares:** A type of preference shares where the dividend payable on the same accumulates, if not paid. After a specified date, these shares will be converted into equity capital of the company.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 631.9,
+                    "w": 413.0,
+                    "h": 52.73,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 228,
+                    "label": "text"
+                  }
+                ],
+                "value": "Cumulative Convertible Preference Shares: A type of preference shares where the dividend payable on the same accumulates, if not paid. After a specified date, these shares will be converted into equity capital of the company."
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "list",
+            "md": "* **Participating Preference Shares** gives you the right to participate in profits of the company after the specified fixed dividend is paid. Participation right is linked with the quantum of dividend paid on the equity shares over and above a particular specified level.",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 71.28,
+                "w": 413.19,
+                "h": 56.47,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Participating Preference Shares** gives you the right to participate in profits of the company after the specified fixed dividend is paid. Participation right is linked with the quantum of dividend paid on the equity shares over and above a particular specified level.",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 71.28,
+                    "w": 413.19,
+                    "h": 56.47,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 269,
+                    "label": "text"
+                  }
+                ],
+                "value": "Participating Preference Shares gives you the right to participate in profits of the company after the specified fixed dividend is paid. Participation right is linked with the quantum of dividend paid on the equity shares over and above a particular specified level."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## 4. **Mutual Funds**",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 140.98,
+                "w": 96.19,
+                "h": 12.11,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 21,
+                "label": "text"
+              }
+            ],
+            "level": 2,
+            "value": "4. Mutual Funds"
+          },
+          {
+            "type": "text",
+            "md": "Mutual funds collect money from many investors and invest this corpus in equity, debt or a combination of both, in a professional and transparent manner. In return for your investment, you receive units of mutual funds which entitle you to the benefit of the collective return earned by the fund, after reduction of management fees.",
+            "bbox": [
+              {
+                "x": 108.48,
+                "y": 154.44,
+                "w": 413.56,
+                "h": 70.07,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 331,
+                "label": "text"
+              }
+            ],
+            "value": "Mutual funds collect money from many investors and invest this corpus in equity, debt or a combination of both, in a professional and transparent manner. In return for your investment, you receive units of mutual funds which entitle you to the benefit of the collective return earned by the fund, after reduction of management fees."
+          },
+          {
+            "type": "text",
+            "md": "Mutual funds offer different schemes to cater to the needs of the investor are regulated by securities and Exchange board of India (SEBI)",
+            "bbox": [
+              {
+                "x": 108.88,
+                "y": 237.6,
+                "w": 412.66,
+                "h": 28.3,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 136,
+                "label": "text"
+              }
+            ],
+            "value": "Mutual funds offer different schemes to cater to the needs of the investor are regulated by securities and Exchange board of India (SEBI)"
+          },
+          {
+            "type": "heading",
+            "md": "## **Types of Mutual Funds**",
+            "bbox": [
+              {
+                "x": 108.17,
+                "y": 285.12,
+                "w": 130.11,
+                "h": 14.37,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Types of Mutual Funds"
+          },
+          {
+            "type": "text",
+            "md": "At the fundamental level, there are three types of mutual funds:",
+            "bbox": [
+              {
+                "x": 108.17,
+                "y": 298.58,
+                "w": 334.92,
+                "h": 14.65,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 63,
+                "label": "text"
+              }
+            ],
+            "value": "At the fundamental level, there are three types of mutual funds:"
+          },
+          {
+            "type": "list",
+            "md": "* Equity funds (stocks)\n* Fixed-income funds (bonds)\n* Money market funds",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 312.84,
+                "w": 168.3,
+                "h": 41.79,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Equity funds (stocks)",
+                "bbox": [
+                  {
+                    "x": 108.57,
+                    "y": 312.84,
+                    "w": 128.27,
+                    "h": 14.19,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 20,
+                    "label": "text"
+                  }
+                ],
+                "value": "Equity funds (stocks)"
+              },
+              {
+                "type": "text",
+                "md": "Fixed-income funds (bonds)",
+                "bbox": [
+                  {
+                    "x": 108.57,
+                    "y": 326.3,
+                    "w": 166.83,
+                    "h": 14.45,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fixed-income funds (bonds)"
+              },
+              {
+                "type": "text",
+                "md": "Money market funds",
+                "bbox": [
+                  {
+                    "x": 107.1,
+                    "y": 340.56,
+                    "w": 127.25,
+                    "h": 14.07,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 17,
+                    "label": "text"
+                  }
+                ],
+                "value": "Money market funds"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Classification of mutual funds",
+            "bbox": [
+              {
+                "x": 107.1,
+                "y": 367.49,
+                "w": 156.58,
+                "h": 12.41,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "text"
+              }
+            ],
+            "value": "Classification of mutual funds"
+          },
+          {
+            "type": "text",
+            "md": "**a. By structure**",
+            "bbox": [
+              {
+                "x": 108.35,
+                "y": 398.72,
+                "w": 88.0,
+                "h": 11.17,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "text"
+              }
+            ],
+            "value": "a. By structure"
+          },
+          {
+            "type": "list",
+            "md": "* **Open-ended Funds**\n  An open-ended fund does not have a maturity date.\n* **Closed-end Funds**\n  Closed-end funds run for a specific period.",
+            "bbox": [
+              {
+                "x": 180.17,
+                "y": 413.36,
+                "w": 270.73,
+                "h": 53.21,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Open-ended Funds**\nAn open-ended fund does not have a maturity date.",
+                "bbox": [
+                  {
+                    "x": 180.53,
+                    "y": 413.36,
+                    "w": 108.31,
+                    "h": 11.09,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 20,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 426.92,
+                    "w": 270.73,
+                    "h": 11.29,
+                    "confidence": 1.0,
+                    "start_index": 21,
+                    "end_index": 69,
+                    "label": "text"
+                  }
+                ],
+                "value": "Open-ended Funds\nAn open-ended fund does not have a maturity date."
+              },
+              {
+                "type": "text",
+                "md": "**Closed-end Funds**\nClosed-end funds run for a specific period.",
+                "bbox": [
+                  {
+                    "x": 180.53,
+                    "y": 441.52,
+                    "w": 103.71,
+                    "h": 9.06,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 20,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.53,
+                    "y": 455.26,
+                    "w": 220.0,
+                    "h": 11.31,
+                    "confidence": 1.0,
+                    "start_index": 21,
+                    "end_index": 63,
+                    "label": "text"
+                  }
+                ],
+                "value": "Closed-end Funds\nClosed-end funds run for a specific period."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**b. By investment objective**",
+            "bbox": [
+              {
+                "x": 108.73,
+                "y": 465.7,
+                "w": 154.31,
+                "h": 14.82,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "text"
+              }
+            ],
+            "value": "b. By investment objective"
+          },
+          {
+            "type": "list",
+            "md": "* **Growth Funds**\n  A mutual fund scheme investing in equity\n* **Bond / Income Funds**\n  A mutual fund scheme investing primarily in government and corporate debt to provide income on a steady basis.\n* **Balanced Funds**\n  A mutual fund scheme investing in a mix of equity and debt.\n* **Money Market Funds**\n  A mutual fund scheme investing in money market instruments.",
+            "bbox": [
+              {
+                "x": 180.17,
+                "y": 483.98,
+                "w": 341.12,
+                "h": 123.98,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Growth Funds**\nA mutual fund scheme investing in equity",
+                "bbox": [
+                  {
+                    "x": 180.53,
+                    "y": 483.98,
+                    "w": 80.35,
+                    "h": 8.83,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 16,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 497.54,
+                    "w": 217.8,
+                    "h": 11.36,
+                    "confidence": 1.0,
+                    "start_index": 17,
+                    "end_index": 56,
+                    "label": "text"
+                  }
+                ],
+                "value": "Growth Funds\nA mutual fund scheme investing in equity"
+              },
+              {
+                "type": "text",
+                "md": "**Bond / Income Funds**\nA mutual fund scheme investing primarily in government and corporate debt to provide income on a steady basis.",
+                "bbox": [
+                  {
+                    "x": 180.91,
+                    "y": 512.14,
+                    "w": 120.72,
+                    "h": 9.06,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 23,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 525.98,
+                    "w": 341.12,
+                    "h": 25.09,
+                    "confidence": 1.0,
+                    "start_index": 24,
+                    "end_index": 133,
+                    "label": "text"
+                  }
+                ],
+                "value": "Bond / Income Funds\nA mutual fund scheme investing primarily in government and corporate debt to provide income on a steady basis."
+              },
+              {
+                "type": "text",
+                "md": "**Balanced Funds**\nA mutual fund scheme investing in a mix of equity and debt.",
+                "bbox": [
+                  {
+                    "x": 180.91,
+                    "y": 554.6,
+                    "w": 91.31,
+                    "h": 8.77,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 18,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 568.16,
+                    "w": 314.05,
+                    "h": 11.36,
+                    "confidence": 1.0,
+                    "start_index": 19,
+                    "end_index": 77,
+                    "label": "text"
+                  }
+                ],
+                "value": "Balanced Funds\nA mutual fund scheme investing in a mix of equity and debt."
+              },
+              {
+                "type": "text",
+                "md": "**Money Market Funds**\nA mutual fund scheme investing in money market instruments.",
+                "bbox": [
+                  {
+                    "x": 180.83,
+                    "y": 582.98,
+                    "w": 118.09,
+                    "h": 11.17,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 596.6,
+                    "w": 328.62,
+                    "h": 11.36,
+                    "confidence": 1.0,
+                    "start_index": 23,
+                    "end_index": 81,
+                    "label": "text"
+                  }
+                ],
+                "value": "Money Market Funds\nA mutual fund scheme investing in money market instruments."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "**c. Others**",
+            "bbox": [
+              {
+                "x": 108.41,
+                "y": 607.46,
+                "w": 55.85,
+                "h": 11.95,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "text"
+              }
+            ],
+            "value": "c. Others"
+          },
+          {
+            "type": "list",
+            "md": "* **Tax savings schemes (Equity Linked Saving Scheme-ELSS)**\n  Equity funds along with tax benefits to the investors and has a lock in period of three years.\n* **Sector funds**",
+            "bbox": [
+              {
+                "x": 162.62,
+                "y": 625.0,
+                "w": 359.01,
+                "h": 66.96,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Tax savings schemes (Equity Linked Saving Scheme-ELSS)**\nEquity funds along with tax benefits to the investors and has a lock in period of three years.",
+                "bbox": [
+                  {
+                    "x": 180.17,
+                    "y": 625.0,
+                    "w": 334.6,
+                    "h": 25.07,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 58,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.8,
+                    "y": 652.58,
+                    "w": 340.83,
+                    "h": 25.09,
+                    "confidence": 1.0,
+                    "start_index": 59,
+                    "end_index": 152,
+                    "label": "text"
+                  }
+                ],
+                "value": "Tax savings schemes (Equity Linked Saving Scheme-ELSS)\nEquity funds along with tax benefits to the investors and has a lock in period of three years."
+              },
+              {
+                "type": "text",
+                "md": "**Sector funds**",
+                "bbox": [
+                  {
+                    "x": 162.62,
+                    "y": 680.98,
+                    "w": 90.31,
+                    "h": 10.98,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  }
+                ],
+                "value": "Sector funds"
+              }
+            ],
+            "ordered": false
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "text",
+            "md": "They target at the specific sectors of the economy such as financial, technology, health, etc.",
+            "bbox": [
+              {
+                "x": 179.32,
+                "y": 70.49,
+                "w": 342.23,
+                "h": 29.03,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 93,
+                "label": "text"
+              }
+            ],
+            "value": "They target at the specific sectors of the economy such as financial, technology, health, etc."
+          },
+          {
+            "type": "list",
+            "md": "* **Index Funds**\n  This type of mutual fund replicates the performance of a broad market index such as the SENSEX or NIFTY.",
+            "bbox": [
+              {
+                "x": 180.17,
+                "y": 102.98,
+                "w": 341.13,
+                "h": 36.32,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Index Funds**\nThis type of mutual fund replicates the performance of a broad market index such as the SENSEX or NIFTY.",
+                "bbox": [
+                  {
+                    "x": 180.77,
+                    "y": 102.98,
+                    "w": 69.42,
+                    "h": 8.77,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  },
+                  {
+                    "x": 180.17,
+                    "y": 116.54,
+                    "w": 341.13,
+                    "h": 22.76,
+                    "confidence": 1.0,
+                    "start_index": 16,
+                    "end_index": 119,
+                    "label": "text"
+                  }
+                ],
+                "value": "Index Funds\nThis type of mutual fund replicates the performance of a broad market index such as the SENSEX or NIFTY."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "The above mentioned categories of mutual fund schemes are basic in nature and for full details please refer to SEBI's \"Beginner's guide on mutual funds\".",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 154.44,
+                "w": 431.94,
+                "h": 28.67,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 152,
+                "label": "text"
+              }
+            ],
+            "value": "The above mentioned categories of mutual fund schemes are basic in nature and for full details please refer to SEBI's \"Beginner's guide on mutual funds\"."
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Securities and Exchange Board of India – An Introduction**",
+            "bbox": [
+              {
+                "x": 140.76,
+                "y": 70.49,
+                "w": 328.82,
+                "h": 15.26,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 61,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Securities and Exchange Board of India – An Introduction"
+          },
+          {
+            "type": "text",
+            "md": "The securities market enables capital formation in the economy and enhances wealth of investors who make the right choices. The investor confidence is the key prerequisite for the emergence of a vibrant and deep capital market. The role of regulator in creating and enhancing investor confidence is, therefore, paramount.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 98.21,
+                "w": 432.2,
+                "h": 70.16,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 320,
+                "label": "text"
+              }
+            ],
+            "value": "The securities market enables capital formation in the economy and enhances wealth of investors who make the right choices. The investor confidence is the key prerequisite for the emergence of a vibrant and deep capital market. The role of regulator in creating and enhancing investor confidence is, therefore, paramount."
+          },
+          {
+            "type": "text",
+            "md": "Accordingly, Securities and Exchange Board of India (SEBI) was set up by an Act of Parliament of India in April, 1992 with a mandate to",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 184.66,
+                "w": 431.86,
+                "h": 25.11,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 134,
+                "label": "text"
+              }
+            ],
+            "value": "Accordingly, Securities and Exchange Board of India (SEBI) was set up by an Act of Parliament of India in April, 1992 with a mandate to"
+          },
+          {
+            "type": "list",
+            "md": "* Protect the interest of investors\n* Promote the development of and\n* Regulate the securities market",
+            "bbox": [
+              {
+                "x": 108.62,
+                "y": 213.2,
+                "w": 190.78,
+                "h": 40.58,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Protect the interest of investors",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 213.2,
+                    "w": 182.4,
+                    "h": 8.9,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 32,
+                    "label": "text"
+                  }
+                ],
+                "value": "Protect the interest of investors"
+              },
+              {
+                "type": "text",
+                "md": "Promote the development of and",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 227.78,
+                    "w": 190.78,
+                    "h": 11.21,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 29,
+                    "label": "text"
+                  }
+                ],
+                "value": "Promote the development of and"
+              },
+              {
+                "type": "text",
+                "md": "Regulate the securities market",
+                "bbox": [
+                  {
+                    "x": 108.62,
+                    "y": 242.54,
+                    "w": 179.27,
+                    "h": 11.24,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 29,
+                    "label": "text"
+                  }
+                ],
+                "value": "Regulate the securities market"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "<u>Market regulation</u>\nSEBI prescribes the conditions for issuer companies to raise capital from the pubic so as to protect the interest of the suppliers of capital (investors). The extensive disclosures prescribed for issuers facilitate informed investment decision making by investors while simultaneously ensuring quality of the issuer. Further, it has prescribed norms for such corporates on 'on going' basis and also during their restructuring (like substantial acquisition, buy back and delisting of shares) to safeguard the interest of investors.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 266.9,
+                "w": 432.33,
+                "h": 111.02,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 554,
+                "label": "text"
+              }
+            ],
+            "value": "<u>Market regulation</u>\nSEBI prescribes the conditions for issuer companies to raise capital from the pubic so as to protect the interest of the suppliers of capital (investors). The extensive disclosures prescribed for issuers facilitate informed investment decision making by investors while simultaneously ensuring quality of the issuer. Further, it has prescribed norms for such corporates on 'on going' basis and also during their restructuring (like substantial acquisition, buy back and delisting of shares) to safeguard the interest of investors."
+          },
+          {
+            "type": "text",
+            "md": "To ensure fair and high standards of service to investors, SEBI allows only fit and proper entities to operate in the capital markets as intermediaries. In this regard, it has prescribed detailed and uniform norms of their registration. Further, to ensure market integrity, it has prescribed norms for fair market practices including prohibiting fraudulent and unfair trade practices and insider trading. Detailed norms for safeguarding the interest of investors in secondary markets have also been prescribed. SEBI also prescribes conditions for operation of collective investor schemes, including Mutual Funds.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 391.25,
+                "w": 432.47,
+                "h": 110.87,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 611,
+                "label": "text"
+              }
+            ],
+            "value": "To ensure fair and high standards of service to investors, SEBI allows only fit and proper entities to operate in the capital markets as intermediaries. In this regard, it has prescribed detailed and uniform norms of their registration. Further, to ensure market integrity, it has prescribed norms for fair market practices including prohibiting fraudulent and unfair trade practices and insider trading. Detailed norms for safeguarding the interest of investors in secondary markets have also been prescribed. SEBI also prescribes conditions for operation of collective investor schemes, including Mutual Funds."
+          },
+          {
+            "type": "text",
+            "md": "<u>Market development:</u>\nOn an on going basis, SEBI initiates measures to widen and deepen the securities markets by bringing changes in market micro and macrostructure. The major market development measures undertaken by SEBI include shift from the non transparent open out cry system to the transparent screen based on line trading system, elimination of problems of physical certificates by shifting to electronic mode (demat), implementing robust risk management framework in stock market trading etc. In the recent past SEBI has initiated ASBA (application supported by blocked amount) to eliminate problems pertaining to refunds in public issues.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 515.59,
+                "w": 432.2,
+                "h": 138.18,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 653,
+                "label": "text"
+              }
+            ],
+            "value": "<u>Market development:</u>\nOn an on going basis, SEBI initiates measures to widen and deepen the securities markets by bringing changes in market micro and macrostructure. The major market development measures undertaken by SEBI include shift from the non transparent open out cry system to the transparent screen based on line trading system, elimination of problems of physical certificates by shifting to electronic mode (demat), implementing robust risk management framework in stock market trading etc. In the recent past SEBI has initiated ASBA (application supported by blocked amount) to eliminate problems pertaining to refunds in public issues."
+          },
+          {
+            "type": "text",
+            "md": "SEBI's major policy decisions are formulated through a consultative process involving expert committees with representation from industry, academia,",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 666.86,
+                "w": 435.48,
+                "h": 28.46,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 147,
+                "label": "text"
+              }
+            ],
+            "value": "SEBI's major policy decisions are formulated through a consultative process involving expert committees with representation from industry, academia,"
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "text",
+            "md": "investors' associations. Further, public comments are invited before implementation of major changes, rendering the whole process participative.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 70.49,
+                "w": 432.14,
+                "h": 29.03,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 143,
+                "label": "text"
+              }
+            ],
+            "value": "investors' associations. Further, public comments are invited before implementation of major changes, rendering the whole process participative."
+          },
+          {
+            "type": "text",
+            "md": "<u>Investor protection:</u>\nThe above mentioned regulatory framework and the market development measures of SEBI are invariably geared towards protecting the interest of investors. Besides, SEBI also has a comprehensive mechanism to facilitate redressal of investor's grievances. Further, in keeping with its belief that an informed investor is a protected investor, SEBI promotes education and awareness of investors. Moreover, mechanisms for dispute redressal (arbitration at stock exchanges) and to compensate investors have also been provided.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 112.46,
+                "w": 432.46,
+                "h": 111.26,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 546,
+                "label": "text"
+              }
+            ],
+            "value": "<u>Investor protection:</u>\nThe above mentioned regulatory framework and the market development measures of SEBI are invariably geared towards protecting the interest of investors. Besides, SEBI also has a comprehensive mechanism to facilitate redressal of investor's grievances. Further, in keeping with its belief that an informed investor is a protected investor, SEBI promotes education and awareness of investors. Moreover, mechanisms for dispute redressal (arbitration at stock exchanges) and to compensate investors have also been provided."
+          },
+          {
+            "type": "text",
+            "md": "<u>Enforcement:</u>\nSEBI ascertains compliance to its norms by carrying out inspections of registered intermediaries, investigations and while processing of documents filed with it, including investors complaints. SEBI is vested with the power of civil court to call for information and records, to issue summons, to inspect and to investigate entities associated with securities markets. If breach of norms is established, SEBI suspends or cancels the license granted to intermediaries. Besides, SEBI issues prohibitive and cease and desist orders against intermediaries and non intermediaries and also imposes monetary penalties through adjudication proceedings.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 236.81,
+                "w": 432.19,
+                "h": 138.71,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 663,
+                "label": "text"
+              }
+            ],
+            "value": "<u>Enforcement:</u>\nSEBI ascertains compliance to its norms by carrying out inspections of registered intermediaries, investigations and while processing of documents filed with it, including investors complaints. SEBI is vested with the power of civil court to call for information and records, to issue summons, to inspect and to investigate entities associated with securities markets. If breach of norms is established, SEBI suspends or cancels the license granted to intermediaries. Besides, SEBI issues prohibitive and cease and desist orders against intermediaries and non intermediaries and also imposes monetary penalties through adjudication proceedings."
+          },
+          {
+            "type": "text",
+            "md": "Apart from these civil proceedings, SEBI also launches criminal proceedings against entities for breach of norms. All such orders of SEBI are available in the website <u>",
+            "bbox": [
+              {
+                "x": 90.17,
+                "y": 391.66,
+                "w": 431.32,
+                "h": 39.06,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 169,
+                "label": "text"
+              }
+            ],
+            "value": "Apart from these civil proceedings, SEBI also launches criminal proceedings against entities for breach of norms. All such orders of SEBI are available in the website <u>"
+          },
+          {
+            "type": "link",
+            "md": "[www.sebi.gov.in](http://www.sebi.gov.in)",
+            "bbox": [
+              {
+                "x": 139.58,
+                "y": 419.3,
+                "w": 84.16,
+                "h": 11.42,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 40,
+                "label": "text"
+              }
+            ],
+            "url": "http://www.sebi.gov.in",
+            "text": "www.sebi.gov.in"
+          },
+          {
+            "type": "text",
+            "md": "</u>, serving as a warning to potential defaulter.",
+            "bbox": [
+              {
+                "x": 235.77,
+                "y": 419.36,
+                "w": 222.83,
+                "h": 11.36,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "</u>, serving as a warning to potential defaulter."
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Securities and Exchange Board of India and investor protection**",
+            "bbox": [
+              {
+                "x": 134.09,
+                "y": 70.49,
+                "w": 361.48,
+                "h": 15.26,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 67,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Securities and Exchange Board of India and investor protection"
+          },
+          {
+            "type": "text",
+            "md": "Securities and Exchange Board of India (SEBI) has been established with the prime mandate to protect the interest of investors in securities. It is also mandated to promote the development of, and to regulate the securities market.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 98.21,
+                "w": 432.28,
+                "h": 42.71,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 230,
+                "label": "text"
+              }
+            ],
+            "value": "Securities and Exchange Board of India (SEBI) has been established with the prime mandate to protect the interest of investors in securities. It is also mandated to promote the development of, and to regulate the securities market."
+          },
+          {
+            "type": "text",
+            "md": "An investor enjoys investing, if (i) he knows how to invest; (ii) he has full knowledge of the market; (iii) the market is safe and there are no miscreants; and (iv) there are arrangements for redressal in case of grievances. Accordingly, SEBI's investor protection strategy has four elements.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 154.44,
+                "w": 431.87,
+                "h": 55.49,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 292,
+                "label": "text"
+              }
+            ],
+            "value": "An investor enjoys investing, if (i) he knows how to invest; (ii) he has full knowledge of the market; (iii) the market is safe and there are no miscreants; and (iv) there are arrangements for redressal in case of grievances. Accordingly, SEBI's investor protection strategy has four elements."
+          },
+          {
+            "type": "text",
+            "md": "First, build the capacity of investors through education and awareness to enable an investor to take informed investment decisions. SEBI endeavours to ensure that the investor learns investing, that is, he obtains and uses information required for investing, evaluates various investment options to suit his specific goals, ascertains his rights and obligations in a particular investment, deals through registered intermediaries, takes necessary precautions, seeks help in case of any grievance, etc. SEBI has been organizing investor education and awareness workshops directly, and through investor associations and market participants, and been encouraging market participants to organize similar programmes. It maintains an updated, comprehensive web site for education of investors. It publishes various kinds of cautions through media. It responds to the queries of investors through telephone, e-mails, letters, and in person for those who visit SEBI office.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 223.34,
+                "w": 432.59,
+                "h": 177.38,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 964,
+                "label": "text"
+              }
+            ],
+            "value": "First, build the capacity of investors through education and awareness to enable an investor to take informed investment decisions. SEBI endeavours to ensure that the investor learns investing, that is, he obtains and uses information required for investing, evaluates various investment options to suit his specific goals, ascertains his rights and obligations in a particular investment, deals through registered intermediaries, takes necessary precautions, seeks help in case of any grievance, etc. SEBI has been organizing investor education and awareness workshops directly, and through investor associations and market participants, and been encouraging market participants to organize similar programmes. It maintains an updated, comprehensive web site for education of investors. It publishes various kinds of cautions through media. It responds to the queries of investors through telephone, e-mails, letters, and in person for those who visit SEBI office."
+          },
+          {
+            "type": "text",
+            "md": "Second, make available every detail relevant for investment in public domain. SEBI has adopted disclosure based regulatory regime. Under this framework, issuers and intermediaries disclose relevant details about themselves, the products, the market and the regulations so that the investor can take informed investment decisions based on such disclosures. SEBI has prescribed and monitors various initial and continuous disclosures.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 416.59,
+                "w": 432.15,
+                "h": 80.61,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 431,
+                "label": "text"
+              }
+            ],
+            "value": "Second, make available every detail relevant for investment in public domain. SEBI has adopted disclosure based regulatory regime. Under this framework, issuers and intermediaries disclose relevant details about themselves, the products, the market and the regulations so that the investor can take informed investment decisions based on such disclosures. SEBI has prescribed and monitors various initial and continuous disclosures."
+          },
+          {
+            "type": "text",
+            "md": "Third, ensure that the market has systems and practices which make transactions safe. SEBI has taken various measures such as screen based trading system, dematerialization of securities, T+2 rolling settlement, and framed various regulations to regulate intermediaries, issue and trading of securities, corporate restructuring, etc. to protect the interests of investors in securities. It also ensures that only the fit and proper persons are allowed to operate in the market, every participant has incentive to comply with the prescribed standards, and the miscreant are awarded exemplary punishment.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 512.42,
+                "w": 432.44,
+                "h": 111.37,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 601,
+                "label": "text"
+              }
+            ],
+            "value": "Third, ensure that the market has systems and practices which make transactions safe. SEBI has taken various measures such as screen based trading system, dematerialization of securities, T+2 rolling settlement, and framed various regulations to regulate intermediaries, issue and trading of securities, corporate restructuring, etc. to protect the interests of investors in securities. It also ensures that only the fit and proper persons are allowed to operate in the market, every participant has incentive to comply with the prescribed standards, and the miscreant are awarded exemplary punishment."
+          },
+          {
+            "type": "text",
+            "md": "Fourth, facilitate redressal of investor grievances. SEBI has a comprehensive mechanism to facilitate redressal of investor grievances against intermediaries and listed companies. It follows up with the companies and intermediaries who do not redress investors' grievances, by sending reminders to them and having meetings with them. It takes appropriate enforcement actions as provided under",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 640.0,
+                "w": 432.51,
+                "h": 66.66,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 391,
+                "label": "text"
+              }
+            ],
+            "value": "Fourth, facilitate redressal of investor grievances. SEBI has a comprehensive mechanism to facilitate redressal of investor grievances against intermediaries and listed companies. It follows up with the companies and intermediaries who do not redress investors' grievances, by sending reminders to them and having meetings with them. It takes appropriate enforcement actions as provided under"
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "text",
+            "md": "the law (including launch of adjudication, prosecution proceedings, directions) where progress in redressal of investor grievances is not satisfactory. It has set up a comprehensive arbitration mechanism in stock exchanges and depositories for resolution disputes of the investors. The stock exchanges have investor protection funds to compensate investors when a broker is declared a defaulter. Depository indemnifies investors for loss due to negligence of depository or depository participant.",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 71.28,
+                "w": 432.52,
+                "h": 97.17,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 495,
+                "label": "text"
+              }
+            ],
+            "value": "the law (including launch of adjudication, prosecution proceedings, directions) where progress in redressal of investor grievances is not satisfactory. It has set up a comprehensive arbitration mechanism in stock exchanges and depositories for resolution disputes of the investors. The stock exchanges have investor protection funds to compensate investors when a broker is declared a defaulter. Depository indemnifies investors for loss due to negligence of depository or depository participant."
+          }
+        ],
+        "page_width": 612.0,
+        "page_height": 792.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 1.0,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-11-03T10:08:22.816443Z",
+      "throttled_at": "2026-11-03T10:08:23.016082Z",
+      "running_at": "2026-11-03T10:08:23.219820Z",
+      "completed_at": "2026-11-03T10:08:28.863441Z",
+      "failed_at": null,
+      "cancelled_at": null
+    },
+    "latency": {
+      "decode_ms": 1686,
+      "agent_ms": 1879,
+      "output_ms": 326,
+      "page_throttle_wall_ms": 0,
+      "page_throttle_sum_ms": 0,
+      "page_throttle_max_ms": 0,
+      "page_throttle_waits": 1,
+      "job_throttle_ms": 0,
+      "total_ms": 5882
+    },
+    "quarantine": null,
+    "pdf-pages": 16,
+    "pdf-real-pages": 16,
+    "pdf-rawTextLength": 31943,
+    "pdf-mdLength": 29598,
+    "pdf-time": 2707,
+    "pdf-ocrTime": 0,
+    "pdf-image-convertTime": 0,
+    "pdf-pdfToHTMLTime": 0,
+    "pdf-llmTime": 1238,
+    "pdf-inputTokens": 85296,
+    "pdf-outputTokens": 6405,
+    "pdf-image-ocr-count": 0,
+    "pdf-image-ocr-failed-count": 0,
+    "pdf-image-ocr-success-count": 16,
+    "pdf-image-ocr-empty-count": 16,
+    "pdf-image-ocr-hadText-count": 0,
+    "pdf-image-ocr-pixels": 126617600,
+    "pdf-multimodal-time": 0,
+    "pdf-multimodal-pdf2Image": 0,
+    "pdf-high-res-ocr": 16
+  },
+  "raw_parameters": null,
+  "debug": null
+}

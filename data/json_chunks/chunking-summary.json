@@ -1,0 +1,202 @@
+[
+  {
+    "document_id": "beginners-guide-capital-markets",
+    "source_pdf": "beginners-guide-capital-markets.pdf",
+    "pages": 16,
+    "chunks": 55,
+    "qa_flags": 0,
+    "output": "beginners-guide-capital-markets-chunks.json"
+  },
+  {
+    "document_id": "corporate-actions-dividends-bonus-splits",
+    "source_pdf": "corporate-actions-dividends-bonus-splits.pdf",
+    "pages": 19,
+    "chunks": 39,
+    "qa_flags": 2,
+    "output": "corporate-actions-dividends-bonus-splits-chunks.json"
+  },
+  {
+    "document_id": "depository-services",
+    "source_pdf": "depository-services.pdf",
+    "pages": 40,
+    "chunks": 120,
+    "qa_flags": 20,
+    "output": "depository-services-chunks.json"
+  },
+  {
+    "document_id": "fame-fourth-edition",
+    "source_pdf": "fame-fourth-edition.pdf",
+    "pages": 60,
+    "chunks": 151,
+    "qa_flags": 42,
+    "output": "fame-fourth-edition-chunks.json"
+  },
+  {
+    "document_id": "financial-education-booklet-english",
+    "source_pdf": "financial-education-booklet-english.pdf",
+    "pages": 70,
+    "chunks": 322,
+    "qa_flags": 55,
+    "output": "financial-education-booklet-english-chunks.json"
+  },
+  {
+    "document_id": "financial-planning-guide-english",
+    "source_pdf": "financial-planning-guide-english.pdf",
+    "pages": 55,
+    "chunks": 173,
+    "qa_flags": 17,
+    "output": "financial-planning-guide-english-chunks.json"
+  },
+  {
+    "document_id": "how-to-buy-and-sell-shares",
+    "source_pdf": "how-to-buy-and-sell-shares.pdf",
+    "pages": 79,
+    "chunks": 267,
+    "qa_flags": 26,
+    "output": "how-to-buy-and-sell-shares-chunks.json"
+  },
+  {
+    "document_id": "how-to-invest-in-ipo",
+    "source_pdf": "how-to-invest-in-ipo.pdf",
+    "pages": 51,
+    "chunks": 121,
+    "qa_flags": 28,
+    "output": "how-to-invest-in-ipo-chunks.json"
+  },
+  {
+    "document_id": "how-to-invest-in-rights-issue",
+    "source_pdf": "how-to-invest-in-rights-issue.pdf",
+    "pages": 38,
+    "chunks": 110,
+    "qa_flags": 24,
+    "output": "how-to-invest-in-rights-issue-chunks.json"
+  },
+  {
+    "document_id": "introduction-to-exchange-traded-funds-etfs",
+    "source_pdf": "introduction-to-exchange-traded-funds-etfs.pdf",
+    "pages": 27,
+    "chunks": 71,
+    "qa_flags": 5,
+    "output": "introduction-to-exchange-traded-funds-etfs-chunks.json"
+  },
+  {
+    "document_id": "introduction-to-mutual-funds-investing",
+    "source_pdf": "introduction-to-mutual-funds-investing.pdf",
+    "pages": 25,
+    "chunks": 62,
+    "qa_flags": 1,
+    "output": "introduction-to-mutual-funds-investing-chunks.json"
+  },
+  {
+    "document_id": "introduction-to-securities-markets",
+    "source_pdf": "introduction-to-securities-markets.pdf",
+    "pages": 56,
+    "chunks": 149,
+    "qa_flags": 5,
+    "output": "introduction-to-securities-markets-chunks.json"
+  },
+  {
+    "document_id": "kyc-trading-and-demat-account-opening",
+    "source_pdf": "kyc-trading-and-demat-account-opening.pdf",
+    "pages": 56,
+    "chunks": 167,
+    "qa_flags": 16,
+    "output": "kyc-trading-and-demat-account-opening-chunks.json"
+  },
+  {
+    "document_id": "mutual-funds-for-advanced",
+    "source_pdf": "mutual-funds-for-advanced.pdf",
+    "pages": 21,
+    "chunks": 40,
+    "qa_flags": 0,
+    "output": "mutual-funds-for-advanced-chunks.json"
+  },
+  {
+    "document_id": "mutual-funds-for-beginners",
+    "source_pdf": "mutual-funds-for-beginners.pdf",
+    "pages": 23,
+    "chunks": 43,
+    "qa_flags": 1,
+    "output": "mutual-funds-for-beginners-chunks.json"
+  },
+  {
+    "document_id": "mutual-funds-for-intermediate",
+    "source_pdf": "mutual-funds-for-intermediate.pdf",
+    "pages": 24,
+    "chunks": 40,
+    "qa_flags": 7,
+    "output": "mutual-funds-for-intermediate-chunks.json"
+  },
+  {
+    "document_id": "parichay-introduction-financial-literacy-english",
+    "source_pdf": "parichay-introduction-financial-literacy-english.pdf",
+    "pages": 37,
+    "chunks": 103,
+    "qa_flags": 29,
+    "output": "parichay-introduction-financial-literacy-english-chunks.json"
+  },
+  {
+    "document_id": "parichay-school-students-english",
+    "source_pdf": "parichay-school-students-english.pdf",
+    "pages": 37,
+    "chunks": 111,
+    "qa_flags": 32,
+    "output": "parichay-school-students-english-chunks.json"
+  },
+  {
+    "document_id": "pragati-basics-capital-markets-english-2025",
+    "source_pdf": "pragati-basics-capital-markets-english-2025.pdf",
+    "pages": 53,
+    "chunks": 144,
+    "qa_flags": 27,
+    "output": "pragati-basics-capital-markets-english-2025-chunks.json"
+  },
+  {
+    "document_id": "pragati-basics-capital-markets-english",
+    "source_pdf": "pragati-basics-capital-markets-english.pdf",
+    "pages": 53,
+    "chunks": 139,
+    "qa_flags": 33,
+    "output": "pragati-basics-capital-markets-english-chunks.json"
+  },
+  {
+    "document_id": "pratham-introduction-financial-planning-english",
+    "source_pdf": "pratham-introduction-financial-planning-english.pdf",
+    "pages": 36,
+    "chunks": 93,
+    "qa_flags": 22,
+    "output": "pratham-introduction-financial-planning-english-chunks.json"
+  },
+  {
+    "document_id": "safeguarding-against-securities-market-frauds",
+    "source_pdf": "safeguarding-against-securities-market-frauds.pdf",
+    "pages": 24,
+    "chunks": 111,
+    "qa_flags": 5,
+    "output": "safeguarding-against-securities-market-frauds-chunks.json"
+  },
+  {
+    "document_id": "samriddhi-active-investing-english-2025",
+    "source_pdf": "samriddhi-active-investing-english-2025.pdf",
+    "pages": 44,
+    "chunks": 95,
+    "qa_flags": 32,
+    "output": "samriddhi-active-investing-english-2025-chunks.json"
+  },
+  {
+    "document_id": "samriddhi-active-investing-english",
+    "source_pdf": "samriddhi-active-investing-english.pdf",
+    "pages": 44,
+    "chunks": 92,
+    "qa_flags": 23,
+    "output": "samriddhi-active-investing-english-chunks.json"
+  },
+  {
+    "document_id": "sebi-complaints-redressal-system-scores",
+    "source_pdf": "sebi-complaints-redressal-system-scores.pdf",
+    "pages": 24,
+    "chunks": 68,
+    "qa_flags": 1,
+    "output": "sebi-complaints-redressal-system-scores-chunks.json"
+  }
+]

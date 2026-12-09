@@ -1,0 +1,1527 @@
+{
+  "schema_version": "1.1",
+  "chunking": {
+    "method": "heading-aware, type-aware shared pipeline with conservative heading levels",
+    "target_tokens": 400,
+    "max_tokens": 500,
+    "token_count_method": "approximate",
+    "token_count_note": "Approximate character/word estimate; select the production embedding model tokenizer before indexing.",
+    "overlap": 0
+  },
+  "document": {
+    "document_id": "mutual-funds-for-beginners",
+    "source_pdf": "mutual-funds-for-beginners.pdf",
+    "source_job_id": "pjb-p9xk841yt1rvd66wnwe34vomjb2m",
+    "source_page_count": 23,
+    "source_status": "COMPLETED"
+  },
+  "chunk_count": 43,
+  "chunks": [
+    {
+      "chunk_id": "mutual-funds-for-beginners:00001",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": [],
+      "section_path_details": [],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 1,
+          "item_index": 0,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00002",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "flow_chart: Overcoming common money mistakes diagram",
+      "token_count_estimate": 13,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "OVERCOMING COMMON MONEY MISTAKES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "OVERCOMING COMMON MONEY MISTAKES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.919
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00003",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "code",
+      "content": "```mermaid\nflowchart LR\n    A[\"Evaluate risk taking ability\"]\n    B[\"Identify needs and goals\"]\n    C[\"Know your financial situation\"]\n    D[\"Your ability to give time\"]\n    E[\"Invest in what you understand\"]\n    A --> D\n    B --> E\n    C --> E\n```",
+      "token_count_estimate": 71,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "OVERCOMING COMMON MONEY MISTAKES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "OVERCOMING COMMON MONEY MISTAKES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "code"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 2,
+          "type": "code"
+        }
+      ],
+      "warnings": [],
+      "language": "mermaid"
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00004",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 2,
+      "page_end": 2,
+      "section_path": [
+        "OVERCOMING COMMON MONEY MISTAKES"
+      ],
+      "section_path_details": [
+        {
+          "heading": "OVERCOMING COMMON MONEY MISTAKES",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 2,
+          "item_index": 3,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00005",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: Inflation illustration with rising arrow and icons for food, fuel, and currency\n\n**Inflation**\n\nicon: Tax money bag illustration\n\n**Taxes**\n\nlogo: SBI",
+      "token_count_estimate": 39,
+      "page_start": 3,
+      "page_end": 3,
+      "section_path": [
+        "WHY YOU SHOULD INVEST YOUR MONEY?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "WHY YOU SHOULD INVEST YOUR MONEY?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 3,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 3,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00006",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- **Do asset allocation**\n- **Diversify your investments across financial products**",
+      "token_count_estimate": 21,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "SOME SMART INVESTING TIPS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SOME SMART INVESTING TIPS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00007",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 4,
+      "page_end": 4,
+      "section_path": [
+        "SOME SMART INVESTING TIPS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SOME SMART INVESTING TIPS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 4,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00008",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- **Equity**\n- **Debt**",
+      "token_count_estimate": 12,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "BASICS OF FINANCIAL INVESTMENTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "BASICS OF FINANCIAL INVESTMENTS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00009",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 5,
+      "page_end": 5,
+      "section_path": [
+        "BASICS OF FINANCIAL INVESTMENTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "BASICS OF FINANCIAL INVESTMENTS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 5,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00010",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "table",
+      "content": "| You own this                 | You owe this                                                   | Protection       |\n| ---------------------------- | -------------------------------------------------------------- | ---------------- |\n| Equity                       | Debt or fixed income                                           | Life insurance   |\n| Real estate                  | Government bonds                                               | Health insurance |\n| Gold                         | Small savings schemes like PPF, Senior Citizen Savings Schemes | Motor insurance  |\n| Equity oriented mutual funds | Debt oriented mutual funds                                     | Other insurance  |",
+      "token_count_estimate": 176,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "BASICS OF FINANCIAL INVESTMENTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "BASICS OF FINANCIAL INVESTMENTS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "table"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 0,
+          "type": "table"
+        }
+      ],
+      "warnings": [],
+      "table_rows": [
+        [
+          "You own this",
+          "You owe this",
+          "Protection"
+        ],
+        [
+          "Equity",
+          "Debt or fixed income",
+          "Life insurance"
+        ],
+        [
+          "Real estate",
+          "Government bonds",
+          "Health insurance"
+        ],
+        [
+          "Gold",
+          "Small savings schemes like PPF, Senior Citizen Savings Schemes",
+          "Motor insurance"
+        ],
+        [
+          "Equity oriented mutual funds",
+          "Debt oriented mutual funds",
+          "Other insurance"
+        ]
+      ],
+      "table_part": 1,
+      "table_parts": 1,
+      "confidence_estimate": 0.9
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00011",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 6,
+      "page_end": 6,
+      "section_path": [
+        "BASICS OF FINANCIAL INVESTMENTS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "BASICS OF FINANCIAL INVESTMENTS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 6,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00012",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "**Invest across asset classes**\n\n**Professionals and experts manage your money**\n\n**Transparent**\n\n**Convenient and flexible**\n\n**Low cost**\n\n**Liquidity**\n\nlogo: SBI",
+      "token_count_estimate": 44,
+      "page_start": 7,
+      "page_end": 7,
+      "section_path": [
+        "WHY LOOK AT MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "WHY LOOK AT MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 7,
+          "item_index": 1,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 2,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 3,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 4,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 5,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 6,
+          "type": "text"
+        },
+        {
+          "page_number": 7,
+          "item_index": 7,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00013",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 8,
+      "page_end": 8,
+      "section_path": [
+        "MORE ABOUT MUTUAL FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "MORE ABOUT MUTUAL FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 8,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00014",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- **Equity funds**\n- **Debt funds**",
+      "token_count_estimate": 14,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "TYPE BASED ON ASSETS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TYPE BASED ON ASSETS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00015",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 9,
+      "page_end": 9,
+      "section_path": [
+        "TYPE BASED ON ASSETS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TYPE BASED ON ASSETS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 9,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00016",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- **Open end**\n- **Close end**",
+      "token_count_estimate": 14,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "TYPE BASED ON STRUCTURE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TYPE BASED ON STRUCTURE",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00017",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 10,
+      "page_end": 10,
+      "section_path": [
+        "TYPE BASED ON STRUCTURE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TYPE BASED ON STRUCTURE",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 10,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00018",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 11,
+      "page_end": 11,
+      "section_path": [
+        "TYPE BASED ON FUND MANAGEMENT STYLE"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TYPE BASED ON FUND MANAGEMENT STYLE",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 11,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00019",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Fund manager has a flexibility to choose where to invest\n- Fund manager can alter the composition of portfolio as and when necessary\n- Actively managed funds constantly seek investments opportunities to try to achieve better-than-average returns",
+      "token_count_estimate": 62,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "ACTIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ACTIVE FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00020",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 12,
+      "page_end": 12,
+      "section_path": [
+        "ACTIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ACTIVE FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 12,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00021",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Passively managed funds buy into the shares that comprise a specific index\n- The weightage of each asset in the portfolio is the same as the weightage assigned to it in that index\n- The performance of such a fund is largely determined by the markets\n- Two kinds of passive funds – index funds and ETFs",
+      "token_count_estimate": 76,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "PASSIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "PASSIVE FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00022",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 13,
+      "page_end": 13,
+      "section_path": [
+        "PASSIVE FUNDS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "PASSIVE FUNDS",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 13,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00023",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Concept of NFO\n- Interests of mutual funds to make money for you\n- Who can run a mutual fund business?",
+      "token_count_estimate": 26,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "HOW DO MUTUAL FUNDS WORK?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HOW DO MUTUAL FUNDS WORK?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00024",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 14,
+      "page_end": 14,
+      "section_path": [
+        "HOW DO MUTUAL FUNDS WORK?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "HOW DO MUTUAL FUNDS WORK?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 14,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00025",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Can a mutual fund run away with your money?\n- Will you get guaranteed returns?\n- What are market risks?",
+      "token_count_estimate": 27,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "ARE MUTUAL FUNDS SAFE?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ARE MUTUAL FUNDS SAFE?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00026",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 15,
+      "page_end": 15,
+      "section_path": [
+        "ARE MUTUAL FUNDS SAFE?"
+      ],
+      "section_path_details": [
+        {
+          "heading": "ARE MUTUAL FUNDS SAFE?",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 15,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00027",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 16,
+      "page_end": 16,
+      "section_path": [
+        "DIRECT OR REGULAR PLAN"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DIRECT OR REGULAR PLAN",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 16,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00028",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Offer higher returns compared to regular plans",
+      "token_count_estimate": 12,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "DIRECT PLAN",
+        "PROS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DIRECT PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "PROS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00029",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- No access to expert advice\n- No help in completing investment formalities\n- You will have to monitor it",
+      "token_count_estimate": 27,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "DIRECT PLAN",
+        "CONS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DIRECT PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "CONS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00030",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 17,
+      "page_end": 17,
+      "section_path": [
+        "DIRECT PLAN",
+        "CONS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "DIRECT PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "CONS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 17,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00031",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Handholding by distributors\n- One touch point for all mutual fund investments\n- Regular monitoring and review of mutual fund portfolio",
+      "token_count_estimate": 34,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "REGULAR PLAN",
+        "PROS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "REGULAR PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "PROS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00032",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Lower returns as compared to direct plans",
+      "token_count_estimate": 11,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "REGULAR PLAN",
+        "CONS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "REGULAR PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "CONS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00033",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 18,
+      "page_end": 18,
+      "section_path": [
+        "REGULAR PLAN",
+        "CONS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "REGULAR PLAN",
+          "original_level": 1
+        },
+        {
+          "heading": "CONS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 18,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00034",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 19,
+      "page_end": 19,
+      "section_path": [
+        "SIPs or LUMPSUM"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SIPs or LUMPSUM",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 19,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00035",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Convenient for salaried individual\n- Start with small amount\n- Offer flexibility\n- No need to worry about timing\n- Rupee cost averaging",
+      "token_count_estimate": 35,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "SIPs",
+        "BENEFITS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SIPs",
+          "original_level": 1
+        },
+        {
+          "heading": "BENEFITS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00036",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Penalty if SIP fails",
+      "token_count_estimate": 6,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "SIPs",
+        "DRAWBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SIPs",
+          "original_level": 1
+        },
+        {
+          "heading": "DRAWBACK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00037",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 20,
+      "page_end": 20,
+      "section_path": [
+        "SIPs",
+        "DRAWBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "SIPs",
+          "original_level": 1
+        },
+        {
+          "heading": "DRAWBACK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 20,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00038",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Convenient for investors with irregular income flow\n- Flexibility in investment",
+      "token_count_estimate": 21,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "LUMPSUM",
+        "BENEFITS"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LUMPSUM",
+          "original_level": 1
+        },
+        {
+          "heading": "BENEFITS",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 2,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00039",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Exposed to risk of buying at a single go",
+      "token_count_estimate": 11,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "LUMPSUM",
+        "DRAWBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LUMPSUM",
+          "original_level": 1
+        },
+        {
+          "heading": "DRAWBACK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 4,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00040",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 21,
+      "page_end": 21,
+      "section_path": [
+        "LUMPSUM",
+        "DRAWBACK"
+      ],
+      "section_path_details": [
+        {
+          "heading": "LUMPSUM",
+          "original_level": 1
+        },
+        {
+          "heading": "DRAWBACK",
+          "original_level": 2
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 21,
+          "item_index": 5,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00041",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "list",
+      "content": "- Beware of making common mistakes like not evaluating your risk taking ability or not identifying your goals\n- You should invest in an instrument which can deliver better inflation and tax adjusted returns\n- Don’t forget to do asset allocation and diversification\n- Mutual funds invest across asset classes with benefits like professional fund management and transparency\n- Direct plans are good for investors who have knowledge and time\n- Regular plans are ideal for people who need hand holding\n- SIPs allow you to invest in mutual funds periodically",
+      "token_count_estimate": 139,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "TO SUM UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TO SUM UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "list"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 1,
+          "type": "list"
+        }
+      ],
+      "warnings": [],
+      "ordered": false,
+      "list_part": 1,
+      "list_parts": 1
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00042",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SEBI",
+      "token_count_estimate": 3,
+      "page_start": 22,
+      "page_end": 22,
+      "section_path": [
+        "TO SUM UP"
+      ],
+      "section_path_details": [
+        {
+          "heading": "TO SUM UP",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 22,
+          "item_index": 2,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    },
+    {
+      "chunk_id": "mutual-funds-for-beginners:00043",
+      "document_id": "mutual-funds-for-beginners",
+      "source_pdf": "mutual-funds-for-beginners.pdf",
+      "chunk_type": "prose",
+      "content": "logo: SBI",
+      "token_count_estimate": 3,
+      "page_start": 23,
+      "page_end": 23,
+      "section_path": [
+        "THANK YOU"
+      ],
+      "section_path_details": [
+        {
+          "heading": "THANK YOU",
+          "original_level": 1
+        }
+      ],
+      "element_types": [
+        "text"
+      ],
+      "element_refs": [
+        {
+          "page_number": 23,
+          "item_index": 1,
+          "type": "text"
+        }
+      ],
+      "warnings": [],
+      "confidence_estimate": 0.5
+    }
+  ],
+  "qa_flags": [
+    {
+      "page_number": 1,
+      "item_index": 2,
+      "issue": "image_without_caption_or_text"
+    }
+  ]
+}

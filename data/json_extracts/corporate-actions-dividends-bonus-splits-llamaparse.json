@@ -1,0 +1,4550 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-qb56q9fs9wshjos1czbvbufdje95",
+    "created_at": "2026-12-07T20:36:58.056539Z",
+    "updated_at": "2026-12-07T20:37:01.045633Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "corporate-actions-dividends-bonus-splits.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 57.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "logo: SEBI\n\nभारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India\n\nlogo: SEBI\n\n----\n\nphoto: SEBI headquarters building with Indian flag\n\n# **Introduction to**\n# **Corporate**\n# **Actions**\n# **[Bonus, Stock Split**\n# **and Dividends]**",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **1**",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "logo: SEBI\n\n# Disclaimer\n\n- ❖ Information contained in this presentation is as on February 28, 2025.\n- ❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market.\n- ❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n- ❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n- ❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>**feedback@sebi.gov.in**</u> .",
+        "footer": "<u>***<u>https://investor.sebi.gov.in</u>***",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "# **Flow of Presentation**\n\nlogo: SEBI\n\n- Bonus Shares – An Overview\n- Dividend – An Overview\n- Stock Split vs Bonus Issue\n- Dividend – Important Dates\n- Impact of Bonus Issue/ Stock Split/ Dividend on Price of Share\n- Recourse in case of Non-Receipt of Bonus Shares/ Dividend\n- Sample of RTA Details on Company Website\n- Sample of Investor Complaints Contact in Listed Company",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **3**",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "# **Bonus Issue - Overview**\n\nlogo: SEBI\n\n- Issued in a certain proportion **<u>only to the existing shareholders.</u>**\n- Eg : 2:1 bonus shares:\n  - If you already own 1 share, you get 2 additional new shares.\n  - Total holding of shares is now 3 shares instead of 1 share.\n- No need to pay any money for these shares.\n\n## **<u>Who pays for the Bonus shares?</u>**\n\n- Cash lying in free reserves and surplus of the Company ➔ Moved to Capital.\n- Addition of fresh Capital ➔ fresh equity shares are issued to eligible equity shareholders in a specific ratio.\n- New shares are issued at the existing Face Value of equity shares of the Company.\n- Face value remains the same post bonus issue.",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **4**",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "# **Effect of Bonus Issue**\n\nlogo: SEBI\n\n```mermaid\nflowchart TB\n    C[\"Effects of Bonus Issue\"]\n    A[\"Increases number of outstanding equity shares\"]\n    B[\"Reduces share price in proportion to number of bonus shares issued.\"]\n    D[\"Reduces free reserves and surplus of the Company.\"]\n    E[\"Creates implicit value per equity share\"]\n    F[\"Increases liquidity in equity shares on the stock exchanges\"]\n    G[\"Reduces per share ratios (for e.g: EPS, Book Value per share, etc.)\"]\n    C --- A\n    C --- B\n    C --- D\n    C --- E\n    C --- F\n    C --- G\n```",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 5",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "# **Dividend - Overview**\n\nlogo: SEBI\n\n- **Dividend** = Distribution of certain portion of Company’s profits to its shareholders.\n- Dividend pay out ratio = <u>Dividends Paid</u> / Net Earnings\n- Net-Profits which aren’t distributed as Dividend =\n\n  Put in the Free reserves and surplus of the Company.\n- **Interim dividend** : Given during the year is authorised by the Board of the Company.\n- **Final dividend** : Recommended by Board of the Company.\n  Approved by its shareholders in the Annual General Meeting (AGM).",
+        "footer": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 6",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "# **Stock Split vs Bonus Shares**\n\nlogo: SEBI\n\n<table><thead><tr><th>Basis</th><th>Stock Split</th><th>Bonus Issue</th></tr></thead><tbody><tr><td>Meaning</td><td>- Already owned shares split into smaller shares.</td><td>- Free additional shares given to existing shareholders based on no. of shares owned.</td></tr><tr><td>Reason</td><td>- To improve Liquidity by breaking it into smaller size.</td><td>- To distribute gains of accumulated earnings without paying cash to the shareholders.</td></tr><tr><td>Face Value (FV)</td><td>- Reduces in proportion of split ratio.</td><td>- Remains same.</td></tr><tr><td>Share Capital &#x26; Reserves</td><td>- No impact.</td><td>- Reserves reduced.<br />- Money moved to Share capital as new shares are issued.</td></tr><tr><td>Impact on future Dividend</td><td>- Reduces in proportion to split ratio.</td><td>- Remains same.</td></tr><tr><td>Beneficiaries</td><td>- Shareholders (as on Record Date).</td><td>- Shareholders (as on Record Date).</td></tr><tr><td>Example</td><td>Stock Split = 1:10<br />➔ Every already owned share is split into 10 new shares of new FV of 1/10 of original FV.</td><td>Bonus issue = 2:1<br />➔ Shareholder gets 2 free shares for every 1 share already owned.<br />➔ So finally he has 1+2 =3 shares of same FV as before.</td></tr></tbody></table>",
+        "footer": "<u>***<u>https://investor.sebi.gov.in</u>***",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "# **Dividend – Important Dates**\n\nlogo: SEBI\n\n<table><thead><tr><th>DATE</th><th>MEANING</th></tr></thead><tbody><tr><td>Declaration Date</td><td>- Date of approval of Dividend Rate (per share) by Board of Directors of Company.</td></tr><tr><td>Record Date</td><td>- Proposed by Board of Directors to determine name of the eligible shareholders for dividend. - All eligible shareholders with their names in the list at the end of Record Date will be eligible to receive dividends. - Minimum gap of 5 clear working days needed between Declaration Date and Record Date. - Shares credited in Demat account two days after the actual purchase on Stock Exchange platform. - To be eligible for receiving dividend: Investors to have shares in the Demat account by record date.</td></tr></tbody></table>",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 8",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **Dividend – Important Dates**\n\nlogo: SEBI\n\n<table><thead><tr><th>DATE</th><th>MEANING</th></tr></thead><tbody><tr><td>Cum Dividend Date</td><td>- Last Date to buy shares in order to be eligible to receive dividend. - One-day prior to Ex-Dividend Date.</td></tr><tr><td>Ex-Dividend Date</td><td>- On this day the price of the equity share of the Company gets adjusted for the dividend pay out. - Stock exchanges determine and notify this date. - One working day prior to the Record Date</td></tr><tr><td>Payment Date/ Issue Date</td><td>- Payment of dividend to be completed within 30 days of its approval. - Eligible shareholders receive the dividend amount before this date.</td></tr></tbody></table>",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 9",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "# **Bonus Issue: Impact on Price of Share**\n\nlogo: SEBI\n\n----\n\n➢ **Post Bonus Market Price of Equity Share** = **<u>Pre Bonus Market Price of Share</u>** **Post Bonus Number of Shares (Adjustment Factor)**\n\nwhere\n\n➢ Bonus Ratio (A:B) {A bonus shares for every B Shares held}\n\n➢ Adjustment Factor = (A+B) / B\n\nEg: Market Price of One Equity Share (a) = Rs.15/-\n\nBonus Ratio (b) = 2 : 1\n\nAdjustment Factor (c) = 3 {(2+1)/1}\n\nPost Split Market Price (a/c, i.e. 15/3) = Rs.5/- per share",
+        "footer": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 10",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "# **Stock Split: Impact on Price of Share**\n\nlogo: SEBI\n\n----\n\n⮚ Post Split Market Price of Equity Share = <u>Pre Split Market Price of Share</u> Resultant Final Number of Shares (Adjustment Factor)\n\nwhere\n\n⮚ Split Ratio (A:B) {A shares for every B Shares held}\n\n⮚ Adjustment Factor = A/B\n\nEg: Market Price of One Equity Share (a) = Rs.15/-\n\nStock Split (b) = From Face Value of Rs.10/- to Rs.5/-\n\nSplit Ratio (10/5, from “b” above) = 2 : 1\n\nAdjustment Factor (c) = 2\n\nPost Split Market Price (a/c, i.e. 15/2) = Rs.7.50/- per share",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **11**",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "# **Dividend: Impact on Price of Share**\n\nlogo: SEBI\n\n## **Payment of Dividend**\n\n- Reduces of Market Price of Share by dividend (w.e.f ex-record date)\n- Post Dividend Market Price of Share = Pre Dividend Price – Dividend Amount\n\nEg: Market Price of One Equity Share (a) = Rs.10/-  \nDividend declared per Share (b) = Rs.2/-\n\n**Ex-Dividend Market Price per equity share (a – b) = Rs.8/- (10-2)**",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **12**",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "logo: SEBI\n\n# **Recourse in case of Non-Receipt of Bonus Shares/ Dividends**\n\n➤ Issue with Non-receipt of Bonus Shares/ Dividend ➔ Immediately contact **<u>RTA and Company.</u>**\n\n➤ **<u>Important Contact Details:</u>**\n\n<table><thead><tr><th colspan=\"2\">CONTACT DETAILS</th></tr></thead><tbody><tr><td>RTA</td><td>- Company Website.<br />- SEBI website on link:<br /><u>https://www.sebi.gov.in/sebiweb/other/OtherAction.do?d oRecognisedFpi=yes&#x26;intmld=10</u>.</td></tr><tr><td>Designated Person in Company</td><td>- Investor Relations/ Investor Services Section of Company Website.</td></tr></tbody></table>\n\n➤ Non-Satisfactory Resolution by RTA -> File a complaint against RTA on:\n\n- SEBI SCORES (<u>https://scores.sebi.gov.in/</u>).\n- SMART ODR (<u>https://smartodr.in/</u>)",
+        "footer": "<u>***<u>https://investor.sebi.gov.in</u>***",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "# **Sample of RTA Details on Company Website**\n\nlogo: SEBI\n\n----\n\n## **Registrars & Share Transfer Agent and Debenture Trustees**\n\n### **Registrar & Share Transfer Agent (RTA)**\n\nThe details of Bank’s Registrar & Share Transfer Agent (RTA) is as under:-\n\n[Redacted]\n\n[Redacted]\n\nFax: [Redacted]\n\nEmail: [Redacted]",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **14**",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **Sample of Investor Complaints Contact in Listed Company**\n\nlogo: SEBI\n\n----\n\n## **Investors Services Department**\n\nThe Company Secretary\n\nMumbai 400 051\n\nTel: [Redacted]\n\nE-Mail: [Redacted]\n\n(Exclusive Email ID designated for investors' complaints pursuant to Regulation 46(j) of SEBI (LODR) Regulations, 2015)\n\n----",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **15**",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "# SEBI Investor Certification Exam\n\nlogo: SEBI\n**भारतीय प्रतिभूति और विनिमय बोर्ड**\n**Securities and Exchange Board of India**\n\nlogo: NISM\n**National Institute of Securities Markets**\nA Capacity Building Initiative of SEBI\n\nTEST YOUR KNOWLEDGE WITH\n\n# SEBI-Investor Certification Exam\n\nThe registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead\n\nphoto: person getting certificate\n\n## Think you know the basics of securities market?\n\n### **Benefits:**\n\nicon: computer Test your knowledge of securities Markets and investment.\n\nicon: computer Test yor knowledge about investment process and associated risks\n\nicon: computer Test your attitude and behaviour towards Investment\n\nicon: phone **+91 8080806476**\n\nicon: email **certification@nism.ac.in**\n\n### **FREE ONLINE CERTIFICATION EXAM**\n\n- To test your Knowledge about securities market\n\nicon: free study material **Free Study Material**\n\nicon: no exam fee **No Exam Fee**\n\ncode: SCAN FOR REGISTRATION **SCAN FOR REGISTRATION**\n\nlogo: SEBI हर निवेशक की ताकत\nHar Investor Ki Taaqat\n\ncode: SCAN TO VISIT SEBI Investor Website **SCAN TO VISIT**\n**SEBI Investor Website**\n**<u>Https://Investor.Sebi.Gov.In</u>**",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 16",
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "markdown": "# SEBI Saa<sub>र</sub>thi App\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\nUNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saa<sub>र</sub>thi App**\n\nicon: user profile icon\n\nUser-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.\n\nicon: video player icon\n\nResources and Educational Videos designed to increase investor awareness.\n\nicon: megaphone icon\n\nUnbiased, Objective and Trusted Source of Investment Awareness\n\nicon: magnifying glass icon\n\nReliable and essential insights into the securities market.\n\nicon: clock icon\n\nVital for young investors, who are at the beginning of their financial journey\n\nicon: calculator icon\n\nAccess a range of Financial Tools and Calculators,\n\nicon: health check icon\n\nDo your Financial Health Check-up,\n\nlogo: SEBI Saa<sub>र</sub>thi Investor Education\n\ncode: SEBI Saa<sub>र</sub>thi app download QR code\n\nlogo: SEBI Saa<sub>र</sub>thi app download QR code with App Store and Google Play badges\n\nscreenshot: SEBI Saa<sub>र</sub>thi app home screen showing Money Matters, SIP Calculator, and investment guides\n\n*Empower yourself in the world of investing*",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | 17",
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "markdown": "# **New SEBI Investor Website**\n\nlogo: SEBI\n\nlogo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat\n\n<u>**https://investor.sebi.gov.in**</u>\n\nicon: hand holding a coin with dollar sign\n\nDive into Money Matters to grasp Personal Finance concepts.\n\nicon: stack of books\n\nEducational Resources, related to investments , including securities market\n\nicon: calculator\n\nAccess a range of Financial Tools and Calculators.\n\nicon: heart with dollar sign and heartbeat line\n\nEvaluate your Financial Health with the easy check.\n\nicon: downward arrow\n\n**Join on a journey of informed decision-making and confident participation in the securities market.**\n\n## UNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE\n\n*Empower yourself in the world of investing*\n\nscreenshot: SEBI investor website on a computer monitor\n\nicon: QR code for visiting the SEBI investor website\n\n**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**\n\nscreenshot: Laptop, smartphone and tablet showing the SEBI investor website",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **18**",
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "markdown": "logo: SEBI\n\n----\n\n# **Thank You**",
+        "footer": "<u>***https://investor.sebi.gov.in***</u> | **19**",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 31.98,
+                "y": 16.2,
+                "w": 336.18,
+                "h": 43.2,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India",
+            "bbox": [
+              {
+                "x": 119.68,
+                "y": 40.71,
+                "w": 250.33,
+                "h": 19.02,
+                "confidence": 0.655,
+                "start_index": 0,
+                "end_index": 70,
+                "label": "text"
+              }
+            ],
+            "value": "भारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 32.76,
+                "y": 16.2,
+                "w": 83.46,
+                "h": 42.66,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "photo: SEBI headquarters building with Indian flag",
+            "bbox": [
+              {
+                "x": 47.58,
+                "y": 92.88,
+                "w": 349.44,
+                "h": 378.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "image"
+              }
+            ],
+            "value": "photo: SEBI headquarters building with Indian flag"
+          },
+          {
+            "type": "heading",
+            "md": "# **Introduction to**",
+            "bbox": [
+              {
+                "x": 442.96,
+                "y": 135.5,
+                "w": 278.0,
+                "h": 29.49,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Introduction to"
+          },
+          {
+            "type": "heading",
+            "md": "# **Corporate**",
+            "bbox": [
+              {
+                "x": 487.66,
+                "y": 183.02,
+                "w": 187.89,
+                "h": 37.68,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Corporate"
+          },
+          {
+            "type": "heading",
+            "md": "# **Actions**",
+            "bbox": [
+              {
+                "x": 508.9,
+                "y": 231.48,
+                "w": 144.22,
+                "h": 29.51,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Actions"
+          },
+          {
+            "type": "heading",
+            "md": "# **[Bonus, Stock Split**",
+            "bbox": [
+              {
+                "x": 436.97,
+                "y": 278.13,
+                "w": 308.47,
+                "h": 33.95,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "[Bonus, Stock Split"
+          },
+          {
+            "type": "heading",
+            "md": "# **and Dividends]**",
+            "bbox": [
+              {
+                "x": 453.32,
+                "y": 321.74,
+                "w": 238.63,
+                "h": 33.14,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "and Dividends]"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **1**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 504.72,
+                "w": 707.63,
+                "h": 16.31
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **1**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 743.62,
+                    "y": 504.72,
+                    "w": 3.88,
+                    "h": 6.33,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 48,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 1"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# Disclaimer",
+            "bbox": [
+              {
+                "x": 27.3,
+                "y": 27.54,
+                "w": 163.02,
+                "h": 27.36,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 11,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Disclaimer"
+          },
+          {
+            "type": "list",
+            "md": "* ❖ Information contained in this presentation is as on February 28, 2025.\n* ❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market.\n* ❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.\n* ❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.\n* ❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>**<feedback@sebi.gov.in>**</u> .",
+            "bbox": [
+              {
+                "x": 39.78,
+                "y": 97.37,
+                "w": 719.16,
+                "h": 302.18,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "❖ Information contained in this presentation is as on February 28, 2025.",
+                "bbox": [
+                  {
+                    "x": 39.78,
+                    "y": 97.37,
+                    "w": 680.16,
+                    "h": 21.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 71,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Information contained in this presentation is as on February 28, 2025."
+              },
+              {
+                "type": "text",
+                "md": "❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market.",
+                "bbox": [
+                  {
+                    "x": 39.78,
+                    "y": 144.19,
+                    "w": 719.16,
+                    "h": 45.35,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 124,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ The information contained in this presentation is only for Educational and Awareness Purposes related to securities market."
+              },
+              {
+                "type": "text",
+                "md": "❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations.",
+                "bbox": [
+                  {
+                    "x": 39.78,
+                    "y": 214.51,
+                    "w": 719.16,
+                    "h": 45.23,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 127,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ This presentation is only for Educational and Investor Awareness Programs and shall not be used for any legal interpretations."
+              },
+              {
+                "type": "text",
+                "md": "❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material.",
+                "bbox": [
+                  {
+                    "x": 39.78,
+                    "y": 284.85,
+                    "w": 719.16,
+                    "h": 45.09,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 140,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ SEBI or Stock Exchanges or Depositories shall not be responsible for any damage or loss to any one of any manner from use of this material."
+              },
+              {
+                "type": "text",
+                "md": "❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>**<feedback@sebi.gov.in>**</u> .",
+                "bbox": [
+                  {
+                    "x": 39.78,
+                    "y": 355.2,
+                    "w": 716.92,
+                    "h": 44.35,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 100,
+                    "label": "text"
+                  }
+                ],
+                "value": "❖ Suggestions or feedbacks, if any, may please be sent by mail to <u>feedback@sebi.gov.in</u> ."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 507.65,
+                "w": 175.26,
+                "h": 13.38
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u><u>https://investor.sebi.gov.in</u>"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Flow of Presentation**",
+            "bbox": [
+              {
+                "x": 23.73,
+                "y": 21.6,
+                "w": 271.36,
+                "h": 21.78,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Flow of Presentation"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "list",
+            "md": "* Bonus Shares – An Overview\n* Dividend – An Overview\n* Stock Split vs Bonus Issue\n* Dividend – Important Dates\n* Impact of Bonus Issue/ Stock Split/ Dividend on Price of Share\n* Recourse in case of Non-Receipt of Bonus Shares/ Dividend\n* Sample of RTA Details on Company Website\n* Sample of Investor Complaints Contact in Listed Company",
+            "bbox": [
+              {
+                "x": 48.0,
+                "y": 95.11,
+                "w": 702.1,
+                "h": 323.39,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Bonus Shares – An Overview",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 95.11,
+                    "w": 352.55,
+                    "h": 18.14,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "Bonus Shares – An Overview"
+              },
+              {
+                "type": "text",
+                "md": "Dividend – An Overview",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 137.88,
+                    "w": 295.25,
+                    "h": 18.12,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dividend – An Overview"
+              },
+              {
+                "type": "text",
+                "md": "Stock Split vs Bonus Issue",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 180.7,
+                    "w": 322.31,
+                    "h": 22.66,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "Stock Split vs Bonus Issue"
+              },
+              {
+                "type": "text",
+                "md": "Dividend – Important Dates",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 223.65,
+                    "w": 330.46,
+                    "h": 22.57,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dividend – Important Dates"
+              },
+              {
+                "type": "text",
+                "md": "Impact of Bonus Issue/ Stock Split/ Dividend on Price of Share",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 266.3,
+                    "w": 702.1,
+                    "h": 22.64,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 61,
+                    "label": "text"
+                  }
+                ],
+                "value": "Impact of Bonus Issue/ Stock Split/ Dividend on Price of Share"
+              },
+              {
+                "type": "text",
+                "md": "Recourse in case of Non-Receipt of Bonus Shares/ Dividend",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 309.17,
+                    "w": 681.98,
+                    "h": 22.64,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 56,
+                    "label": "text"
+                  }
+                ],
+                "value": "Recourse in case of Non-Receipt of Bonus Shares/ Dividend"
+              },
+              {
+                "type": "text",
+                "md": "Sample of RTA Details on Company Website",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 352.01,
+                    "w": 514.51,
+                    "h": 22.8,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Sample of RTA Details on Company Website"
+              },
+              {
+                "type": "text",
+                "md": "Sample of Investor Complaints Contact in Listed Company",
+                "bbox": [
+                  {
+                    "x": 48.0,
+                    "y": 394.71,
+                    "w": 661.84,
+                    "h": 23.79,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 54,
+                    "label": "text"
+                  }
+                ],
+                "value": "Sample of Investor Complaints Contact in Listed Company"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **3**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 504.11,
+                "w": 712.26,
+                "h": 16.92
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **3**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.92,
+                    "y": 504.11,
+                    "w": 4.21,
+                    "h": 6.52,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 48,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 3"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Bonus Issue - Overview**",
+            "bbox": [
+              {
+                "x": 23.73,
+                "y": 21.6,
+                "w": 313.85,
+                "h": 21.91,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Bonus Issue - Overview"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "list",
+            "md": "* Issued in a certain proportion **<u>only to the existing shareholders.</u>**\n* Eg : 2:1 bonus shares:\n  * If you already own 1 share, you get 2 additional new shares.\n  * Total holding of shares is now 3 shares instead of 1 share.\n* No need to pay any money for these shares.",
+            "bbox": [
+              {
+                "x": 29.54,
+                "y": 82.18,
+                "w": 695.86,
+                "h": 151.0,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Issued in a certain proportion **<u>only to the existing shareholders.</u>**",
+                "bbox": [
+                  {
+                    "x": 29.71,
+                    "y": 82.18,
+                    "w": 603.65,
+                    "h": 19.04,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 75,
+                    "label": "text"
+                  }
+                ],
+                "value": "Issued in a certain proportion <u>only to the existing shareholders.</u>"
+              },
+              {
+                "type": "text",
+                "md": "Eg : 2:1 bonus shares:",
+                "bbox": [
+                  {
+                    "x": 29.54,
+                    "y": 117.72,
+                    "w": 216.16,
+                    "h": 19.12,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "Eg : 2:1 bonus shares:"
+              },
+              {
+                "type": "list",
+                "md": "* If you already own 1 share, you get 2 additional new shares.\n* Total holding of shares is now 3 shares instead of 1 share.",
+                "bbox": [
+                  {
+                    "x": 171.53,
+                    "y": 141.48,
+                    "w": 553.87,
+                    "h": 55.82,
+                    "confidence": 1.0,
+                    "label": "list"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "text",
+                    "md": "If you already own 1 share, you get 2 additional new shares.",
+                    "bbox": [
+                      {
+                        "x": 173.57,
+                        "y": 141.48,
+                        "w": 551.83,
+                        "h": 19.82,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 59,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "If you already own 1 share, you get 2 additional new shares."
+                  },
+                  {
+                    "type": "text",
+                    "md": "Total holding of shares is now 3 shares instead of 1 share.",
+                    "bbox": [
+                      {
+                        "x": 171.53,
+                        "y": 177.66,
+                        "w": 534.37,
+                        "h": 19.64,
+                        "confidence": 1.0,
+                        "start_index": 0,
+                        "end_index": 58,
+                        "label": "text"
+                      }
+                    ],
+                    "value": "Total holding of shares is now 3 shares instead of 1 share."
+                  }
+                ],
+                "ordered": false
+              },
+              {
+                "type": "text",
+                "md": "No need to pay any money for these shares.",
+                "bbox": [
+                  {
+                    "x": 29.71,
+                    "y": 214.2,
+                    "w": 412.55,
+                    "h": 18.98,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 41,
+                    "label": "text"
+                  }
+                ],
+                "value": "No need to pay any money for these shares."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **<u>Who pays for the Bonus shares?</u>**",
+            "bbox": [
+              {
+                "x": 29.71,
+                "y": 267.03,
+                "w": 332.3,
+                "h": 18.98,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "<u>Who pays for the Bonus shares?</u>"
+          },
+          {
+            "type": "list",
+            "md": "* Cash lying in free reserves and surplus of the Company ➔ Moved to Capital.\n* Addition of fresh Capital ➔ fresh equity shares are issued to eligible equity shareholders in a specific ratio.\n* New shares are issued at the existing Face Value of equity shares of the Company.\n* Face value remains the same post bonus issue.",
+            "bbox": [
+              {
+                "x": 27.3,
+                "y": 312.57,
+                "w": 731.49,
+                "h": 174.95,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Cash lying in free reserves and surplus of the Company ➔ Moved to Capital.",
+                "bbox": [
+                  {
+                    "x": 49.85,
+                    "y": 312.57,
+                    "w": 697.45,
+                    "h": 19.16,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 73,
+                    "label": "text"
+                  }
+                ],
+                "value": "Cash lying in free reserves and surplus of the Company ➔ Moved to Capital."
+              },
+              {
+                "type": "text",
+                "md": "Addition of fresh Capital ➔ fresh equity shares are issued to eligible equity shareholders in a specific ratio.",
+                "bbox": [
+                  {
+                    "x": 49.85,
+                    "y": 348.59,
+                    "w": 708.94,
+                    "h": 42.9,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 110,
+                    "label": "text"
+                  }
+                ],
+                "value": "Addition of fresh Capital ➔ fresh equity shares are issued to eligible equity shareholders in a specific ratio."
+              },
+              {
+                "type": "text",
+                "md": "New shares are issued at the existing Face Value of equity shares of the Company.",
+                "bbox": [
+                  {
+                    "x": 27.3,
+                    "y": 408.65,
+                    "w": 730.94,
+                    "h": 42.98,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 80,
+                    "label": "text"
+                  }
+                ],
+                "value": "New shares are issued at the existing Face Value of equity shares of the Company."
+              },
+              {
+                "type": "text",
+                "md": "Face value remains the same post bonus issue.",
+                "bbox": [
+                  {
+                    "x": 29.71,
+                    "y": 468.67,
+                    "w": 442.97,
+                    "h": 18.85,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 44,
+                    "label": "text"
+                  }
+                ],
+                "value": "Face value remains the same post bonus issue."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **4**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 504.19,
+                "w": 712.48,
+                "h": 16.84
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **4**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.68,
+                    "y": 504.19,
+                    "w": 4.67,
+                    "h": 6.36,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 48,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 4"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Effect of Bonus Issue**",
+            "bbox": [
+              {
+                "x": 22.53,
+                "y": 21.6,
+                "w": 283.51,
+                "h": 21.78,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Effect of Bonus Issue"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "code",
+            "md": "```mermaid\nflowchart TB\n    C[\"Effects of Bonus Issue\"]\n    A[\"Increases number of outstanding equity shares\"]\n    B[\"Reduces share price in proportion to number of bonus shares issued.\"]\n    D[\"Reduces free reserves and surplus of the Company.\"]\n    E[\"Creates implicit value per equity share\"]\n    F[\"Increases liquidity in equity shares on the stock exchanges\"]\n    G[\"Reduces per share ratios (for e.g: EPS, Book Value per share, etc.)\"]\n    C --- A\n    C --- B\n    C --- D\n    C --- E\n    C --- F\n    C --- G\n```",
+            "bbox": [
+              {
+                "x": 166.14,
+                "y": 81.0,
+                "w": 434.46,
+                "h": 411.48,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 516,
+                "label": "image"
+              }
+            ],
+            "value": "flowchart TB\n    C[\"Effects of Bonus Issue\"]\n    A[\"Increases number of outstanding equity shares\"]\n    B[\"Reduces share price in proportion to number of bonus shares issued.\"]\n    D[\"Reduces free reserves and surplus of the Company.\"]\n    E[\"Creates implicit value per equity share\"]\n    F[\"Increases liquidity in equity shares on the stock exchanges\"]\n    G[\"Reduces per share ratios (for e.g: EPS, Book Value per share, etc.)\"]\n    C --- A\n    C --- B\n    C --- D\n    C --- E\n    C --- F\n    C --- G",
+            "language": "mermaid"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 5",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.9,
+                "w": 712.52,
+                "h": 17.13
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 5",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.58,
+                    "y": 503.9,
+                    "w": 4.81,
+                    "h": 7.05,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 44,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 5"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Dividend - Overview**",
+            "bbox": [
+              {
+                "x": 21.33,
+                "y": 21.06,
+                "w": 265.33,
+                "h": 22.45,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Dividend - Overview"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 45.36,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "list",
+            "md": "* **Dividend** = Distribution of certain portion of Company’s profits to its shareholders.\n* Dividend pay out ratio = <u>Dividends Paid</u> / Net Earnings\n* Net-Profits which aren’t distributed as Dividend =\n\n  Put in the Free reserves and surplus of the Company.\n* **Interim dividend** : Given during the year is authorised by the Board of the Company.\n* **Final dividend** : Recommended by Board of the Company.\n  Approved by its shareholders in the Annual General Meeting (AGM).",
+            "bbox": [
+              {
+                "x": 38.22,
+                "y": 94.03,
+                "w": 693.29,
+                "h": 355.32,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Dividend** = Distribution of certain portion of Company’s profits to its shareholders.",
+                "bbox": [
+                  {
+                    "x": 38.22,
+                    "y": 94.03,
+                    "w": 693.29,
+                    "h": 39.14,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 87,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dividend = Distribution of certain portion of Company’s profits to its shareholders."
+              },
+              {
+                "type": "text",
+                "md": "Dividend pay out ratio = <u>Dividends Paid</u> / Net Earnings",
+                "bbox": [
+                  {
+                    "x": 40.64,
+                    "y": 166.18,
+                    "w": 376.66,
+                    "h": 43.1,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 60,
+                    "label": "text"
+                  }
+                ],
+                "value": "Dividend pay out ratio = <u>Dividends Paid</u> / Net Earnings"
+              },
+              {
+                "type": "text",
+                "md": "Net-Profits which aren’t distributed as Dividend =",
+                "bbox": [
+                  {
+                    "x": 40.64,
+                    "y": 238.2,
+                    "w": 457.5,
+                    "h": 14.99,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 49,
+                    "label": "text"
+                  }
+                ],
+                "value": "Net-Profits which aren’t distributed as Dividend ="
+              },
+              {
+                "type": "text",
+                "md": "Put in the Free reserves and surplus of the Company.",
+                "bbox": [
+                  {
+                    "x": 112.67,
+                    "y": 285.12,
+                    "w": 469.21,
+                    "h": 20.06,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 51,
+                    "label": "text"
+                  }
+                ],
+                "value": "Put in the Free reserves and surplus of the Company."
+              },
+              {
+                "type": "text",
+                "md": "**Interim dividend** : Given during the year is authorised by the Board of the Company.",
+                "bbox": [
+                  {
+                    "x": 38.22,
+                    "y": 334.17,
+                    "w": 693.24,
+                    "h": 43.04,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 86,
+                    "label": "text"
+                  }
+                ],
+                "value": "Interim dividend : Given during the year is authorised by the Board of the Company."
+              },
+              {
+                "type": "text",
+                "md": "**Final dividend** : Recommended by Board of the Company.\nApproved by its shareholders in the Annual General Meeting (AGM).",
+                "bbox": [
+                  {
+                    "x": 38.22,
+                    "y": 406.19,
+                    "w": 679.38,
+                    "h": 43.16,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 122,
+                    "label": "text"
+                  }
+                ],
+                "value": "Final dividend : Recommended by Board of the Company.\nApproved by its shareholders in the Annual General Meeting (AGM)."
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 6",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 712.56,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 6",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 50,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.64,
+                    "y": 503.75,
+                    "w": 4.79,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 51,
+                    "end_index": 51,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u><u>https://investor.sebi.gov.in</u></u> | 6"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Stock Split vs Bonus Shares**",
+            "bbox": [
+              {
+                "x": 20.29,
+                "y": 21.6,
+                "w": 377.42,
+                "h": 27.18,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 32,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Stock Split vs Bonus Shares"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "table",
+            "md": "| Basis                     | Stock Split                                                                                                      | Bonus Issue                                                                                                                                         |\n| ------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Meaning                   | - Already owned shares split into smaller shares.                                                                | - Free additional shares given to existing shareholders based on no. of shares owned.                                                               |\n| Reason                    | - To improve Liquidity by breaking it into smaller size.                                                         | - To distribute gains of accumulated earnings without paying cash to the shareholders.                                                              |\n| Face Value (FV)           | - Reduces in proportion of split ratio.                                                                          | - Remains same.                                                                                                                                     |\n| Share Capital & Reserves  | - No impact.                                                                                                     | - Reserves reduced.<br/>- Money moved to Share capital as new shares are issued.                                                                    |\n| Impact on future Dividend | - Reduces in proportion to split ratio.                                                                          | - Remains same.                                                                                                                                     |\n| Beneficiaries             | - Shareholders (as on Record Date).                                                                              | - Shareholders (as on Record Date).                                                                                                                 |\n| Example                   | Stock Split = 1:10<br/>➔ Every already owned share is split into 10 new shares of new FV of 1/10 of original FV. | Bonus issue = 2:1<br/>➔ Shareholder gets 2 free shares for every 1 share already owned.<br/>➔ So finally he has 1+2 =3 shares of same FV as before. |",
+            "bbox": [
+              {
+                "x": 17.94,
+                "y": 73.98,
+                "w": 743.34,
+                "h": 410.94,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 2653,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "Basis",
+                "Stock Split",
+                "Bonus Issue"
+              ],
+              [
+                "Meaning",
+                "- Already owned shares split into smaller shares.",
+                "- Free additional shares given to existing shareholders based on no. of shares owned."
+              ],
+              [
+                "Reason",
+                "- To improve Liquidity by breaking it into smaller size.",
+                "- To distribute gains of accumulated earnings without paying cash to the shareholders."
+              ],
+              [
+                "Face Value (FV)",
+                "- Reduces in proportion of split ratio.",
+                "- Remains same."
+              ],
+              [
+                "Share Capital & Reserves",
+                "- No impact.",
+                "- Reserves reduced.<br/>- Money moved to Share capital as new shares are issued."
+              ],
+              [
+                "Impact on future Dividend",
+                "- Reduces in proportion to split ratio.",
+                "- Remains same."
+              ],
+              [
+                "Beneficiaries",
+                "- Shareholders (as on Record Date).",
+                "- Shareholders (as on Record Date)."
+              ],
+              [
+                "Example",
+                "Stock Split = 1:10<br/>➔ Every already owned share is split into 10 new shares of new FV of 1/10 of original FV.",
+                "Bonus issue = 2:1<br/>➔ Shareholder gets 2 free shares for every 1 share already owned.<br/>➔ So finally he has 1+2 =3 shares of same FV as before."
+              ]
+            ],
+            "html": "<table><thead><tr><th>Basis</th><th>Stock Split</th><th>Bonus Issue</th></tr></thead><tbody><tr><td>Meaning</td><td>- Already owned shares split into smaller shares.</td><td>- Free additional shares given to existing shareholders based on no. of shares owned.</td></tr><tr><td>Reason</td><td>- To improve Liquidity by breaking it into smaller size.</td><td>- To distribute gains of accumulated earnings without paying cash to the shareholders.</td></tr><tr><td>Face Value (FV)</td><td>- Reduces in proportion of split ratio.</td><td>- Remains same.</td></tr><tr><td>Share Capital &#x26; Reserves</td><td>- No impact.</td><td>- Reserves reduced.<br />- Money moved to Share capital as new shares are issued.</td></tr><tr><td>Impact on future Dividend</td><td>- Reduces in proportion to split ratio.</td><td>- Remains same.</td></tr><tr><td>Beneficiaries</td><td>- Shareholders (as on Record Date).</td><td>- Shareholders (as on Record Date).</td></tr><tr><td>Example</td><td>Stock Split = 1:10<br />➔ Every already owned share is split into 10 new shares of new FV of 1/10 of original FV.</td><td>Bonus issue = 2:1<br />➔ Shareholder gets 2 free shares for every 1 share already owned.<br />➔ So finally he has 1+2 =3 shares of same FV as before.</td></tr></tbody></table>",
+            "csv": "\"Basis\",\"Stock Split\",\"Bonus Issue\"\n\"Meaning\",\"- Already owned shares split into smaller shares.\",\"- Free additional shares given to existing shareholders based on no. of shares owned.\"\n\"Reason\",\"- To improve Liquidity by breaking it into smaller size.\",\"- To distribute gains of accumulated earnings without paying cash to the shareholders.\"\n\"Face Value (FV)\",\"- Reduces in proportion of split ratio.\",\"- Remains same.\"\n\"Share Capital & Reserves\",\"- No impact.\",\"- Reserves reduced.<br/>- Money moved to Share capital as new shares are issued.\"\n\"Impact on future Dividend\",\"- Reduces in proportion to split ratio.\",\"- Remains same.\"\n\"Beneficiaries\",\"- Shareholders (as on Record Date).\",\"- Shareholders (as on Record Date).\"\n\"Example\",\"Stock Split = 1:10<br/>➔ Every already owned share is split into 10 new shares of new FV of 1/10 of original FV.\",\"Bonus issue = 2:1<br/>➔ Shareholder gets 2 free shares for every 1 share already owned.<br/>➔ So finally he has 1+2 =3 shares of same FV as before.\""
+          },
+          {
+            "type": "footer",
+            "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 507.65,
+                "w": 175.26,
+                "h": 13.38
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u><u>https://investor.sebi.gov.in</u>"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Dividend – Important Dates**",
+            "bbox": [
+              {
+                "x": 22.53,
+                "y": 21.6,
+                "w": 359.3,
+                "h": 27.54,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Dividend – Important Dates"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "table",
+            "md": "| DATE             | MEANING                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |\n| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Declaration Date | - Date of approval of Dividend Rate (per share) by Board of Directors of Company.                                                                                                                                                                                                                                                                                                                                                                                                                                       |\n| Record Date      | - Proposed by Board of Directors to determine name of the eligible shareholders for dividend. - All eligible shareholders with their names in the list at the end of Record Date will be eligible to receive dividends. - Minimum gap of 5 clear working days needed between Declaration Date and Record Date. - Shares credited in Demat account two days after the actual purchase on Stock Exchange platform. - To be eligible for receiving dividend: Investors to have shares in the Demat account by record date. |",
+            "bbox": [
+              {
+                "x": 37.44,
+                "y": 83.7,
+                "w": 704.34,
+                "h": 401.76,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 2106,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "DATE",
+                "MEANING"
+              ],
+              [
+                "Declaration Date",
+                "- Date of approval of Dividend Rate (per share) by Board of Directors of Company."
+              ],
+              [
+                "Record Date",
+                "- Proposed by Board of Directors to determine name of the eligible shareholders for dividend. - All eligible shareholders with their names in the list at the end of Record Date will be eligible to receive dividends. - Minimum gap of 5 clear working days needed between Declaration Date and Record Date. - Shares credited in Demat account two days after the actual purchase on Stock Exchange platform. - To be eligible for receiving dividend: Investors to have shares in the Demat account by record date."
+              ]
+            ],
+            "html": "<table><thead><tr><th>DATE</th><th>MEANING</th></tr></thead><tbody><tr><td>Declaration Date</td><td>- Date of approval of Dividend Rate (per share) by Board of Directors of Company.</td></tr><tr><td>Record Date</td><td>- Proposed by Board of Directors to determine name of the eligible shareholders for dividend. - All eligible shareholders with their names in the list at the end of Record Date will be eligible to receive dividends. - Minimum gap of 5 clear working days needed between Declaration Date and Record Date. - Shares credited in Demat account two days after the actual purchase on Stock Exchange platform. - To be eligible for receiving dividend: Investors to have shares in the Demat account by record date.</td></tr></tbody></table>",
+            "csv": "\"DATE\",\"MEANING\"\n\"Declaration Date\",\"- Date of approval of Dividend Rate (per share) by Board of Directors of Company.\"\n\"Record Date\",\"- Proposed by Board of Directors to determine name of the eligible shareholders for dividend. - All eligible shareholders with their names in the list at the end of Record Date will be eligible to receive dividends. - Minimum gap of 5 clear working days needed between Declaration Date and Record Date. - Shares credited in Demat account two days after the actual purchase on Stock Exchange platform. - To be eligible for receiving dividend: Investors to have shares in the Demat account by record date.\"",
+            "parse_concerns": [
+              {
+                "type": "header_value_type_mismatch",
+                "details": "col 0 'DATE' expects datetime, got 'Declaration Date' in row 1"
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 8",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 712.55,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 8",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.64,
+                    "y": 503.75,
+                    "w": 4.78,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 44,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 8"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Dividend – Important Dates**",
+            "bbox": [
+              {
+                "x": 20.13,
+                "y": 21.6,
+                "w": 359.3,
+                "h": 28.08,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Dividend – Important Dates"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "table",
+            "md": "| DATE                     | MEANING                                                                                                                                                                                         |\n| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Cum Dividend Date        | - Last Date to buy shares in order to be eligible to receive dividend. - One-day prior to Ex-Dividend Date.                                                                                     |\n| Ex-Dividend Date         | - On this day the price of the equity share of the Company gets adjusted for the dividend pay out. - Stock exchanges determine and notify this date. - One working day prior to the Record Date |\n| Payment Date/ Issue Date | - Payment of dividend to be completed within 30 days of its approval. - Eligible shareholders receive the dividend amount before this date.                                                     |",
+            "bbox": [
+              {
+                "x": 37.44,
+                "y": 71.82,
+                "w": 704.34,
+                "h": 417.42,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 1113,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "DATE",
+                "MEANING"
+              ],
+              [
+                "Cum Dividend Date",
+                "- Last Date to buy shares in order to be eligible to receive dividend. - One-day prior to Ex-Dividend Date."
+              ],
+              [
+                "Ex-Dividend Date",
+                "- On this day the price of the equity share of the Company gets adjusted for the dividend pay out. - Stock exchanges determine and notify this date. - One working day prior to the Record Date"
+              ],
+              [
+                "Payment Date/ Issue Date",
+                "- Payment of dividend to be completed within 30 days of its approval. - Eligible shareholders receive the dividend amount before this date."
+              ]
+            ],
+            "html": "<table><thead><tr><th>DATE</th><th>MEANING</th></tr></thead><tbody><tr><td>Cum Dividend Date</td><td>- Last Date to buy shares in order to be eligible to receive dividend. - One-day prior to Ex-Dividend Date.</td></tr><tr><td>Ex-Dividend Date</td><td>- On this day the price of the equity share of the Company gets adjusted for the dividend pay out. - Stock exchanges determine and notify this date. - One working day prior to the Record Date</td></tr><tr><td>Payment Date/ Issue Date</td><td>- Payment of dividend to be completed within 30 days of its approval. - Eligible shareholders receive the dividend amount before this date.</td></tr></tbody></table>",
+            "csv": "\"DATE\",\"MEANING\"\n\"Cum Dividend Date\",\"- Last Date to buy shares in order to be eligible to receive dividend. - One-day prior to Ex-Dividend Date.\"\n\"Ex-Dividend Date\",\"- On this day the price of the equity share of the Company gets adjusted for the dividend pay out. - Stock exchanges determine and notify this date. - One working day prior to the Record Date\"\n\"Payment Date/ Issue Date\",\"- Payment of dividend to be completed within 30 days of its approval. - Eligible shareholders receive the dividend amount before this date.\"",
+            "parse_concerns": [
+              {
+                "type": "header_value_type_mismatch",
+                "details": "col 0 'DATE' expects datetime, got 'Cum Dividend Date' in row 1"
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 9",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 712.52,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 9",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 747.68,
+                    "y": 503.75,
+                    "w": 4.71,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 44,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 9"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Bonus Issue: Impact on Price of Share**",
+            "bbox": [
+              {
+                "x": 21.92,
+                "y": 24.08,
+                "w": 311.84,
+                "h": 144.15,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Bonus Issue: Impact on Price of Share"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 670.8,
+                "y": 11.34,
+                "w": 85.02,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "➢ **Post Bonus Market Price of Equity Share** = **<u>Pre Bonus Market Price of Share</u>** **Post Bonus Number of Shares (Adjustment Factor)**",
+            "bbox": [
+              {
+                "x": 335.57,
+                "y": 129.53,
+                "w": 411.2,
+                "h": 38.27,
+                "confidence": 0.93,
+                "start_index": 0,
+                "end_index": 141,
+                "label": "text"
+              }
+            ],
+            "value": "➢ Post Bonus Market Price of Equity Share = <u>Pre Bonus Market Price of Share</u> Post Bonus Number of Shares (Adjustment Factor)"
+          },
+          {
+            "type": "text",
+            "md": "where",
+            "bbox": [
+              {
+                "x": 374.89,
+                "y": 215.46,
+                "w": 47.56,
+                "h": 14.02,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 4,
+                "label": "text"
+              }
+            ],
+            "value": "where"
+          },
+          {
+            "type": "text",
+            "md": "➢ Bonus Ratio (A:B) {A bonus shares for every B Shares held}",
+            "bbox": [
+              {
+                "x": 150.14,
+                "y": 237.55,
+                "w": 499.6,
+                "h": 17.87,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 59,
+                "label": "text"
+              }
+            ],
+            "value": "➢ Bonus Ratio (A:B) {A bonus shares for every B Shares held}"
+          },
+          {
+            "type": "text",
+            "md": "➢ Adjustment Factor = (A+B) / B",
+            "bbox": [
+              {
+                "x": 269.09,
+                "y": 280.74,
+                "w": 260.34,
+                "h": 17.88,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "text"
+              }
+            ],
+            "value": "➢ Adjustment Factor = (A+B) / B"
+          },
+          {
+            "type": "text",
+            "md": "Eg: Market Price of One Equity Share (a) = Rs.15/-",
+            "bbox": [
+              {
+                "x": 55.04,
+                "y": 377.21,
+                "w": 467.22,
+                "h": 17.22,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "code"
+              }
+            ],
+            "value": "Eg: Market Price of One Equity Share (a) = Rs.15/-"
+          },
+          {
+            "type": "text",
+            "md": "Bonus Ratio (b) = 2 : 1",
+            "bbox": [
+              {
+                "x": 89.87,
+                "y": 398.89,
+                "w": 119.63,
+                "h": 16.9,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "code"
+              },
+              {
+                "x": 484.16,
+                "y": 399.43,
+                "w": 30.95,
+                "h": 12.65,
+                "confidence": 0.906,
+                "start_index": 18,
+                "end_index": 22,
+                "label": "code"
+              }
+            ],
+            "value": "Bonus Ratio (b) = 2 : 1"
+          },
+          {
+            "type": "text",
+            "md": "Adjustment Factor (c) = 3 {(2+1)/1}",
+            "bbox": [
+              {
+                "x": 87.71,
+                "y": 420.49,
+                "w": 168.12,
+                "h": 16.96,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 23,
+                "label": "code"
+              },
+              {
+                "x": 500.25,
+                "y": 421.03,
+                "w": 8.78,
+                "h": 12.98,
+                "confidence": 0.938,
+                "start_index": 24,
+                "end_index": 27,
+                "label": "code"
+              },
+              {
+                "x": 572.9,
+                "y": 420.41,
+                "w": 46.0,
+                "h": 16.97,
+                "confidence": 0.938,
+                "start_index": 28,
+                "end_index": 34,
+                "label": "code"
+              }
+            ],
+            "value": "Adjustment Factor (c) = 3 {(2+1)/1}"
+          },
+          {
+            "type": "text",
+            "md": "Post Split Market Price (a/c, i.e. 15/3) = Rs.5/- per share",
+            "bbox": [
+              {
+                "x": 90.09,
+                "y": 442.0,
+                "w": 519.26,
+                "h": 17.0,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 58,
+                "label": "code"
+              }
+            ],
+            "value": "Post Split Market Price (a/c, i.e. 15/3) = Rs.5/- per share"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 10",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.32,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***<u>https://investor.sebi.gov.in</u>***</u> | 10",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 50,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.68,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 51,
+                    "end_index": 52,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u><u>https://investor.sebi.gov.in</u></u> | 10"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Stock Split: Impact on Price of Share**",
+            "bbox": [
+              {
+                "x": 22.69,
+                "y": 21.06,
+                "w": 487.93,
+                "h": 27.72,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Stock Split: Impact on Price of Share"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "⮚ Post Split Market Price of Equity Share = <u>Pre Split Market Price of Share</u> Resultant Final Number of Shares (Adjustment Factor)",
+            "bbox": [
+              {
+                "x": 50.87,
+                "y": 137.5,
+                "w": 179.68,
+                "h": 38.71,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "text"
+              },
+              {
+                "x": 316.36,
+                "y": 137.5,
+                "w": 428.65,
+                "h": 38.64,
+                "confidence": 1.0,
+                "start_index": 47,
+                "end_index": 134,
+                "label": "text"
+              }
+            ],
+            "value": "⮚ Post Split Market Price of Equity Share = <u>Pre Split Market Price of Share</u> Resultant Final Number of Shares (Adjustment Factor)"
+          },
+          {
+            "type": "text",
+            "md": "where",
+            "bbox": [
+              {
+                "x": 365.22,
+                "y": 224.23,
+                "w": 47.58,
+                "h": 13.19,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 4,
+                "label": "text"
+              }
+            ],
+            "value": "where"
+          },
+          {
+            "type": "text",
+            "md": "⮚ Split Ratio (A:B) {A shares for every B Shares held}",
+            "bbox": [
+              {
+                "x": 173.16,
+                "y": 245.52,
+                "w": 430.56,
+                "h": 18.0,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 53,
+                "label": "text"
+              }
+            ],
+            "value": "⮚ Split Ratio (A:B) {A shares for every B Shares held}"
+          },
+          {
+            "type": "text",
+            "md": "⮚ Adjustment Factor = A/B",
+            "bbox": [
+              {
+                "x": 282.21,
+                "y": 288.72,
+                "w": 214.83,
+                "h": 17.04,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 24,
+                "label": "text"
+              }
+            ],
+            "value": "⮚ Adjustment Factor = A/B"
+          },
+          {
+            "type": "text",
+            "md": "Eg: Market Price of One Equity Share (a) = Rs.15/-",
+            "bbox": [
+              {
+                "x": 55.04,
+                "y": 377.21,
+                "w": 321.39,
+                "h": 17.22,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "code"
+              },
+              {
+                "x": 552.24,
+                "y": 377.21,
+                "w": 39.84,
+                "h": 13.59,
+                "confidence": 1.0,
+                "start_index": 43,
+                "end_index": 49,
+                "label": "code"
+              }
+            ],
+            "value": "Eg: Market Price of One Equity Share (a) = Rs.15/-"
+          },
+          {
+            "type": "text",
+            "md": "Stock Split (b) = From Face Value of Rs.10/- to Rs.5/-",
+            "bbox": [
+              {
+                "x": 89.42,
+                "y": 398.81,
+                "w": 107.1,
+                "h": 16.98,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "code"
+              },
+              {
+                "x": 432.25,
+                "y": 398.81,
+                "w": 275.52,
+                "h": 13.59,
+                "confidence": 1.0,
+                "start_index": 18,
+                "end_index": 53,
+                "label": "code"
+              }
+            ],
+            "value": "Stock Split (b) = From Face Value of Rs.10/- to Rs.5/-"
+          },
+          {
+            "type": "text",
+            "md": "Split Ratio (10/5, from “b” above) = 2 : 1",
+            "bbox": [
+              {
+                "x": 89.35,
+                "y": 420.38,
+                "w": 250.87,
+                "h": 17.06,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 36,
+                "label": "code"
+              },
+              {
+                "x": 559.38,
+                "y": 421.03,
+                "w": 31.01,
+                "h": 12.65,
+                "confidence": 1.0,
+                "start_index": 37,
+                "end_index": 41,
+                "label": "code"
+              }
+            ],
+            "value": "Split Ratio (10/5, from “b” above) = 2 : 1"
+          },
+          {
+            "type": "text",
+            "md": "Adjustment Factor (c) = 2",
+            "bbox": [
+              {
+                "x": 87.71,
+                "y": 442.07,
+                "w": 168.12,
+                "h": 16.98,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 23,
+                "label": "code"
+              },
+              {
+                "x": 570.01,
+                "y": 442.61,
+                "w": 8.67,
+                "h": 12.67,
+                "confidence": 0.875,
+                "start_index": 24,
+                "end_index": 24,
+                "label": "code"
+              }
+            ],
+            "value": "Adjustment Factor (c) = 2"
+          },
+          {
+            "type": "text",
+            "md": "Post Split Market Price (a/c, i.e. 15/2) = Rs.7.50/- per share",
+            "bbox": [
+              {
+                "x": 90.08,
+                "y": 463.64,
+                "w": 291.13,
+                "h": 16.97,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 42,
+                "label": "code"
+              },
+              {
+                "x": 502.39,
+                "y": 463.64,
+                "w": 151.95,
+                "h": 16.97,
+                "confidence": 1.0,
+                "start_index": 43,
+                "end_index": 61,
+                "label": "code"
+              }
+            ],
+            "value": "Post Split Market Price (a/c, i.e. 15/2) = Rs.7.50/- per share"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **11**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 713.74,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **11**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 8.1,
+                    "h": 7.02,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 11"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Dividend: Impact on Price of Share**",
+            "bbox": [
+              {
+                "x": 23.73,
+                "y": 21.06,
+                "w": 460.53,
+                "h": 27.72,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 39,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Dividend: Impact on Price of Share"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## **Payment of Dividend**",
+            "bbox": [
+              {
+                "x": 258.07,
+                "y": 105.3,
+                "w": 273.17,
+                "h": 28.08,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Payment of Dividend"
+          },
+          {
+            "type": "list",
+            "md": "* Reduces of Market Price of Share by dividend (w\\.e.f ex-record date)\n* Post Dividend Market Price of Share = Pre Dividend Price – Dividend Amount",
+            "bbox": [
+              {
+                "x": 73.75,
+                "y": 196.56,
+                "w": 641.92,
+                "h": 57.4,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Reduces of Market Price of Share by dividend (w\\.e.f ex-record date)",
+                "bbox": [
+                  {
+                    "x": 113.47,
+                    "y": 196.56,
+                    "w": 561.6,
+                    "h": 18.36,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 67,
+                    "label": "text"
+                  }
+                ],
+                "value": "Reduces of Market Price of Share by dividend (w.e.f ex-record date)"
+              },
+              {
+                "type": "text",
+                "md": "Post Dividend Market Price of Share = Pre Dividend Price – Dividend Amount",
+                "bbox": [
+                  {
+                    "x": 73.75,
+                    "y": 239.76,
+                    "w": 641.92,
+                    "h": 14.2,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 73,
+                    "label": "text"
+                  }
+                ],
+                "value": "Post Dividend Market Price of Share = Pre Dividend Price – Dividend Amount"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "Eg: Market Price of One Equity Share (a) = Rs.10/-\\\nDividend declared per Share (b) = Rs.2/-",
+            "bbox": [
+              {
+                "x": 73.57,
+                "y": 335.02,
+                "w": 417.22,
+                "h": 38.59,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 91,
+                "label": "code"
+              }
+            ],
+            "value": "Eg: Market Price of One Equity Share (a) = Rs.10/- Dividend declared per Share (b) = Rs.2/-"
+          },
+          {
+            "type": "text",
+            "md": "**Ex-Dividend Market Price per equity share (a – b) = Rs.8/- (10-2)**",
+            "bbox": [
+              {
+                "x": 98.51,
+                "y": 399.6,
+                "w": 620.02,
+                "h": 20.52,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 68,
+                "label": "text"
+              }
+            ],
+            "value": "Ex-Dividend Market Price per equity share (a – b) = Rs.8/- (10-2)"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **12**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 504.11,
+                "w": 714.81,
+                "h": 16.92
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **12**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.7,
+                    "y": 504.11,
+                    "w": 8.98,
+                    "h": 6.42,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 12"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **Recourse in case of Non-Receipt of Bonus Shares/ Dividends**",
+            "bbox": [
+              {
+                "x": 18.62,
+                "y": 12.96,
+                "w": 578.08,
+                "h": 45.45,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 63,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Recourse in case of Non-Receipt of Bonus Shares/ Dividends"
+          },
+          {
+            "type": "text",
+            "md": "➤ Issue with Non-receipt of Bonus Shares/ Dividend ➔ Immediately contact **<u>RTA and Company.</u>**",
+            "bbox": [
+              {
+                "x": 28.86,
+                "y": 82.12,
+                "w": 505.47,
+                "h": 43.7,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 99,
+                "label": "text"
+              }
+            ],
+            "value": "➤ Issue with Non-receipt of Bonus Shares/ Dividend ➔ Immediately contact <u>RTA and Company.</u>"
+          },
+          {
+            "type": "text",
+            "md": "➤ **<u>Important Contact Details:</u>**",
+            "bbox": [
+              {
+                "x": 29.71,
+                "y": 144.18,
+                "w": 273.71,
+                "h": 18.9,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "➤ <u>Important Contact Details:</u>"
+          },
+          {
+            "type": "table",
+            "md": "| CONTACT DETAILS              | CONTACT DETAILS                                                                                                                              |\n| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |\n| RTA                          | - Company Website.<br/>- SEBI website on link:<br/>*https\\://www\\.sebi.gov.in/sebiweb/other/OtherAction.do?d oRecognisedFpi=yes\\&intmld=10*. |\n| Designated Person in Company | - Investor Relations/ Investor Services Section of Company Website.                                                                          |",
+            "bbox": [
+              {
+                "x": 46.8,
+                "y": 169.56,
+                "w": 673.92,
+                "h": 179.82,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 702,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "CONTACT DETAILS",
+                "CONTACT DETAILS"
+              ],
+              [
+                "RTA",
+                "- Company Website.<br/>- SEBI website on link:<br/>https://www.sebi.gov.in/sebiweb/other/OtherAction.do?d oRecognisedFpi=yes&intmld=10."
+              ],
+              [
+                "Designated Person in Company",
+                "- Investor Relations/ Investor Services Section of Company Website."
+              ]
+            ],
+            "html": "<table><thead><tr><th colspan=\"2\">CONTACT DETAILS</th></tr></thead><tbody><tr><td>RTA</td><td>- Company Website.<br />- SEBI website on link:<br /><u>https://www.sebi.gov.in/sebiweb/other/OtherAction.do?d oRecognisedFpi=yes&#x26;intmld=10</u>.</td></tr><tr><td>Designated Person in Company</td><td>- Investor Relations/ Investor Services Section of Company Website.</td></tr></tbody></table>",
+            "csv": "\"CONTACT DETAILS\",\"CONTACT DETAILS\"\n\"RTA\",\"- Company Website.<br/>- SEBI website on link:<br/>https://www.sebi.gov.in/sebiweb/other/OtherAction.do?d oRecognisedFpi=yes&intmld=10.\"\n\"Designated Person in Company\",\"- Investor Relations/ Investor Services Section of Company Website.\""
+          },
+          {
+            "type": "text",
+            "md": "➤ Non-Satisfactory Resolution by RTA -> File a complaint against RTA on:",
+            "bbox": [
+              {
+                "x": 29.71,
+                "y": 391.43,
+                "w": 656.69,
+                "h": 19.16,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 71,
+                "label": "text"
+              }
+            ],
+            "value": "➤ Non-Satisfactory Resolution by RTA -> File a complaint against RTA on:"
+          },
+          {
+            "type": "list",
+            "md": "* SEBI SCORES (<u>https://scores.sebi.gov.in/</u>).\n* SMART ODR (<u>https://smartodr.in/</u>)",
+            "bbox": [
+              {
+                "x": 64.94,
+                "y": 428.76,
+                "w": 414.76,
+                "h": 57.56,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "SEBI SCORES (<u>https://scores.sebi.gov.in/</u>).",
+                "bbox": [
+                  {
+                    "x": 64.94,
+                    "y": 428.76,
+                    "w": 414.76,
+                    "h": 20.52,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 48,
+                    "label": "text"
+                  }
+                ],
+                "value": "SEBI SCORES (<u>https://scores.sebi.gov.in/</u>)."
+              },
+              {
+                "type": "text",
+                "md": "SMART ODR (<u>https://smartodr.in/</u>)",
+                "bbox": [
+                  {
+                    "x": 64.94,
+                    "y": 466.56,
+                    "w": 332.86,
+                    "h": 19.76,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 38,
+                    "label": "text"
+                  }
+                ],
+                "value": "SMART ODR (<u>https://smartodr.in/</u>)"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "footer",
+            "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 507.65,
+                "w": 175.26,
+                "h": 13.38
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***<u>https://investor.sebi.gov.in</u>***",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u><u>https://investor.sebi.gov.in</u>"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Sample of RTA Details on Company Website**",
+            "bbox": [
+              {
+                "x": 17.89,
+                "y": 19.98,
+                "w": 585.7,
+                "h": 27.73,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 45,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Sample of RTA Details on Company Website"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 661.44,
+                "y": 11.34,
+                "w": 84.24,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## **Registrars & Share Transfer Agent and Debenture Trustees**",
+            "bbox": [
+              {
+                "x": 83.34,
+                "y": 105.99,
+                "w": 596.0,
+                "h": 24.68,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 62,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Registrars & Share Transfer Agent and Debenture Trustees"
+          },
+          {
+            "type": "heading",
+            "md": "### **Registrar & Share Transfer Agent (RTA)**",
+            "bbox": [
+              {
+                "x": 83.98,
+                "y": 149.58,
+                "w": 354.38,
+                "h": 23.08,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 45,
+                "label": "text"
+              }
+            ],
+            "level": 3,
+            "value": "Registrar & Share Transfer Agent (RTA)"
+          },
+          {
+            "type": "text",
+            "md": "The details of Bank’s Registrar & Share Transfer Agent (RTA) is as under:-",
+            "bbox": [
+              {
+                "x": 83.34,
+                "y": 190.93,
+                "w": 521.16,
+                "h": 18.27,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 73,
+                "label": "text"
+              }
+            ],
+            "value": "The details of Bank’s Registrar & Share Transfer Agent (RTA) is as under:-"
+          },
+          {
+            "type": "text",
+            "md": "[Redacted]",
+            "value": "[Redacted]"
+          },
+          {
+            "type": "text",
+            "md": "[Redacted]",
+            "value": "[Redacted]"
+          },
+          {
+            "type": "text",
+            "md": "Fax: [Redacted]",
+            "bbox": [
+              {
+                "x": 80.14,
+                "y": 383.55,
+                "w": 35.3,
+                "h": 23.4,
+                "confidence": 0.537,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "text"
+              }
+            ],
+            "value": "Fax: [Redacted]"
+          },
+          {
+            "type": "text",
+            "md": "Email: [Redacted]",
+            "bbox": [
+              {
+                "x": 81.42,
+                "y": 405.03,
+                "w": 50.4,
+                "h": 23.08,
+                "confidence": 0.537,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "text"
+              }
+            ],
+            "value": "Email: [Redacted]"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **14**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 504.18,
+                "w": 715.0,
+                "h": 16.85
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **14**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.7,
+                    "y": 504.18,
+                    "w": 9.17,
+                    "h": 6.37,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 14"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **Sample of Investor Complaints Contact in Listed Company**",
+            "bbox": [
+              {
+                "x": 15.6,
+                "y": 5.61,
+                "w": 758.31,
+                "h": 60.47,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 60,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Sample of Investor Complaints Contact in Listed Company"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 10.8,
+                "w": 85.8,
+                "h": 45.36,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "## **Investors Services Department**",
+            "bbox": [
+              {
+                "x": 60.36,
+                "y": 104.0,
+                "w": 284.27,
+                "h": 23.68,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 35,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Investors Services Department"
+          },
+          {
+            "type": "text",
+            "md": "The Company Secretary",
+            "bbox": [
+              {
+                "x": 59.65,
+                "y": 145.35,
+                "w": 164.76,
+                "h": 22.27,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "text"
+              }
+            ],
+            "value": "The Company Secretary"
+          },
+          {
+            "type": "text",
+            "md": "Mumbai 400 051",
+            "bbox": [
+              {
+                "x": 61.06,
+                "y": 276.12,
+                "w": 111.02,
+                "h": 18.03,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 13,
+                "label": "text"
+              }
+            ],
+            "value": "Mumbai 400 051"
+          },
+          {
+            "type": "text",
+            "md": "Tel: [Redacted]",
+            "bbox": [
+              {
+                "x": 58.94,
+                "y": 296.27,
+                "w": 26.86,
+                "h": 21.21,
+                "confidence": 0.537,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "text"
+              }
+            ],
+            "value": "Tel: [Redacted]"
+          },
+          {
+            "type": "text",
+            "md": "E-Mail: [Redacted]",
+            "bbox": [
+              {
+                "x": 60.36,
+                "y": 318.89,
+                "w": 47.28,
+                "h": 19.44,
+                "confidence": 0.727,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "text"
+              }
+            ],
+            "value": "E-Mail: [Redacted]"
+          },
+          {
+            "type": "text",
+            "md": "(Exclusive Email ID designated for investors' complaints pursuant to Regulation 46(j) of SEBI (LODR) Regulations, 2015)",
+            "bbox": [
+              {
+                "x": 61.77,
+                "y": 364.13,
+                "w": 658.95,
+                "h": 38.52,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 118,
+                "label": "text"
+              }
+            ],
+            "value": "(Exclusive Email ID designated for investors' complaints pursuant to Regulation 46(j) of SEBI (LODR) Regulations, 2015)"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **15**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.28,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **15**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.64,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 15"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SEBI Investor Certification Exam",
+            "bbox": [
+              {
+                "x": 60.16,
+                "y": 29.54,
+                "w": 481.39,
+                "h": 24.79,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SEBI Investor Certification Exam"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI\n**भारतीय प्रतिभूति और विनिमय बोर्ड**\n**Securities and Exchange Board of India**",
+            "bbox": [
+              {
+                "x": 120.12,
+                "y": 89.1,
+                "w": 65.52,
+                "h": 30.24,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              },
+              {
+                "x": 189.3,
+                "y": 89.1,
+                "w": 208.91,
+                "h": 30.78,
+                "confidence": 0.655,
+                "start_index": 11,
+                "end_index": 89,
+                "label": "text"
+              }
+            ],
+            "value": "logo: SEBI\nभारतीय प्रतिभूति और विनिमय बोर्ड\nSecurities and Exchange Board of India"
+          },
+          {
+            "type": "text",
+            "md": "logo: NISM\n**National Institute of Securities Markets**\nA Capacity Building Initiative of SEBI",
+            "bbox": [
+              {
+                "x": 416.52,
+                "y": 85.32,
+                "w": 115.44,
+                "h": 35.64,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              },
+              {
+                "x": 533.73,
+                "y": 84.23,
+                "w": 124.3,
+                "h": 35.94,
+                "confidence": 1.0,
+                "start_index": 11,
+                "end_index": 93,
+                "label": "text"
+              }
+            ],
+            "value": "logo: NISM\nNational Institute of Securities Markets\nA Capacity Building Initiative of SEBI"
+          },
+          {
+            "type": "text",
+            "md": "TEST YOUR KNOWLEDGE WITH",
+            "bbox": [
+              {
+                "x": 38.22,
+                "y": 135.52,
+                "w": 201.24,
+                "h": 13.52,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 23,
+                "label": "text"
+              }
+            ],
+            "value": "TEST YOUR KNOWLEDGE WITH"
+          },
+          {
+            "type": "heading",
+            "md": "# SEBI-Investor Certification Exam",
+            "bbox": [
+              {
+                "x": 38.04,
+                "y": 163.22,
+                "w": 271.05,
+                "h": 61.03,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SEBI-Investor Certification Exam"
+          },
+          {
+            "type": "text",
+            "md": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead",
+            "bbox": [
+              {
+                "x": 37.3,
+                "y": 232.86,
+                "w": 315.98,
+                "h": 27.42,
+                "confidence": 0.947,
+                "start_index": 0,
+                "end_index": 135,
+                "label": "text"
+              }
+            ],
+            "value": "The registration process is easy just use your Aadhaar and OTP. Don’t miss this opportunity to test your financial skills and stay ahead"
+          },
+          {
+            "type": "text",
+            "md": "photo: person getting certificate",
+            "bbox": [
+              {
+                "x": 355.68,
+                "y": 123.12,
+                "w": 385.32,
+                "h": 154.98,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 32,
+                "label": "image"
+              }
+            ],
+            "value": "photo: person getting certificate"
+          },
+          {
+            "type": "heading",
+            "md": "## Think you know the basics of securities market?",
+            "bbox": [
+              {
+                "x": 131.04,
+                "y": 281.53,
+                "w": 475.02,
+                "h": 22.49,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "Think you know the basics of securities market?"
+          },
+          {
+            "type": "heading",
+            "md": "### **Benefits:**",
+            "bbox": [
+              {
+                "x": 38.04,
+                "y": 308.48,
+                "w": 67.26,
+                "h": 15.35,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "Benefits:"
+          },
+          {
+            "type": "text",
+            "md": "icon: computer Test your knowledge of securities Markets and investment.",
+            "bbox": [
+              {
+                "x": 65.75,
+                "y": 331.32,
+                "w": 259.07,
+                "h": 28.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 71,
+                "label": "text"
+              }
+            ],
+            "value": "icon: computer Test your knowledge of securities Markets and investment."
+          },
+          {
+            "type": "text",
+            "md": "icon: computer Test yor knowledge about investment process and associated risks",
+            "bbox": [
+              {
+                "x": 67.25,
+                "y": 376.99,
+                "w": 283.78,
+                "h": 27.71,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 78,
+                "label": "text"
+              }
+            ],
+            "value": "icon: computer Test yor knowledge about investment process and associated risks"
+          },
+          {
+            "type": "text",
+            "md": "icon: computer Test your attitude and behaviour towards Investment",
+            "bbox": [
+              {
+                "x": 65.75,
+                "y": 426.04,
+                "w": 299.51,
+                "h": 12.35,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 65,
+                "label": "text"
+              }
+            ],
+            "value": "icon: computer Test your attitude and behaviour towards Investment"
+          },
+          {
+            "type": "text",
+            "md": "icon: phone **+91 8080806476**",
+            "bbox": [
+              {
+                "x": 38.22,
+                "y": 417.96,
+                "w": 136.1,
+                "h": 51.13,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "image"
+              }
+            ],
+            "value": "icon: phone +91 8080806476"
+          },
+          {
+            "type": "text",
+            "md": "icon: email **<certification@nism.ac.in>**",
+            "bbox": [
+              {
+                "x": 209.82,
+                "y": 454.68,
+                "w": 139.71,
+                "h": 18.36,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "image"
+              }
+            ],
+            "value": "icon: email certification@nism.ac.in"
+          },
+          {
+            "type": "heading",
+            "md": "### **FREE ONLINE CERTIFICATION EXAM**",
+            "bbox": [
+              {
+                "x": 406.44,
+                "y": 311.48,
+                "w": 253.08,
+                "h": 14.14,
+                "confidence": 0.822,
+                "start_index": 0,
+                "end_index": 37,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 3,
+            "value": "FREE ONLINE CERTIFICATION EXAM"
+          },
+          {
+            "type": "list",
+            "md": "* To test your Knowledge about securities market",
+            "bbox": [
+              {
+                "x": 411.84,
+                "y": 335.81,
+                "w": 290.37,
+                "h": 14.11,
+                "confidence": 0.969,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "To test your Knowledge about securities market",
+                "bbox": [
+                  {
+                    "x": 411.84,
+                    "y": 335.81,
+                    "w": 290.37,
+                    "h": 14.11,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "text"
+                  }
+                ],
+                "value": "To test your Knowledge about securities market"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "icon: free study material **Free Study Material**",
+            "bbox": [
+              {
+                "x": 426.66,
+                "y": 367.26,
+                "w": 96.59,
+                "h": 16.85,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 48,
+                "label": "text"
+              }
+            ],
+            "value": "icon: free study material Free Study Material"
+          },
+          {
+            "type": "text",
+            "md": "icon: no exam fee **No Exam Fee**",
+            "bbox": [
+              {
+                "x": 428.9,
+                "y": 401.7,
+                "w": 63.65,
+                "h": 15.72,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 32,
+                "label": "text"
+              }
+            ],
+            "value": "icon: no exam fee No Exam Fee"
+          },
+          {
+            "type": "text",
+            "md": "code: SCAN FOR REGISTRATION **SCAN FOR REGISTRATION**",
+            "bbox": [
+              {
+                "x": 639.31,
+                "y": 374.75,
+                "w": 70.38,
+                "h": 22.69,
+                "confidence": 0.772,
+                "start_index": 0,
+                "end_index": 52,
+                "label": "text"
+              }
+            ],
+            "value": "code: SCAN FOR REGISTRATION SCAN FOR REGISTRATION"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत\nHar Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 579.54,
+                "y": 420.66,
+                "w": 53.82,
+                "h": 44.28,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "image"
+              },
+              {
+                "x": 469.34,
+                "y": 450.37,
+                "w": 102.58,
+                "h": 12.35,
+                "confidence": 0.715,
+                "start_index": 29,
+                "end_index": 50,
+                "label": "text"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत\nHar Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "code: SCAN TO VISIT SEBI Investor Website **SCAN TO VISIT**\n**SEBI Investor Website**\n**<u><Https://Investor.Sebi.Gov.In></u>**",
+            "bbox": [
+              {
+                "x": 636.31,
+                "y": 427.54,
+                "w": 98.84,
+                "h": 30.38,
+                "confidence": 0.927,
+                "start_index": 0,
+                "end_index": 126,
+                "label": "text"
+              }
+            ],
+            "value": "code: SCAN TO VISIT SEBI Investor Website SCAN TO VISIT\nSEBI Investor Website\n<u>Https://Investor.Sebi.Gov.In</u>"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 16",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.32,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 16",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.68,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 45,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 16"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SEBI Saa<sub>र</sub>thi App",
+            "bbox": [
+              {
+                "x": 60.16,
+                "y": 27.0,
+                "w": 248.72,
+                "h": 34.26,
+                "confidence": 0.836,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SEBI Saa<sub>र</sub>thi App"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 56.16,
+                "y": 90.72,
+                "w": 60.84,
+                "h": 30.78,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "UNLOCK THE **WEALTH** OF **KNOWLEDGE** WITH **Saa<sub>र</sub>thi App**",
+            "bbox": [
+              {
+                "x": 53.63,
+                "y": 132.62,
+                "w": 344.66,
+                "h": 17.5,
+                "confidence": 0.965,
+                "start_index": 0,
+                "end_index": 69,
+                "label": "text"
+              }
+            ],
+            "value": "UNLOCK THE WEALTH OF KNOWLEDGE WITH Saa<sub>र</sub>thi App"
+          },
+          {
+            "type": "text",
+            "md": "icon: user profile icon",
+            "bbox": [
+              {
+                "x": 53.82,
+                "y": 168.48,
+                "w": 26.52,
+                "h": 27.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "image"
+              }
+            ],
+            "value": "icon: user profile icon"
+          },
+          {
+            "type": "text",
+            "md": "User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts.",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 168.46,
+                "w": 290.9,
+                "h": 29.72,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 96,
+                "label": "text"
+              }
+            ],
+            "value": "User-friendly interface with comprehensive tools aimed at simplifying complex financial concepts."
+          },
+          {
+            "type": "text",
+            "md": "icon: video player icon",
+            "bbox": [
+              {
+                "x": 54.6,
+                "y": 206.28,
+                "w": 24.96,
+                "h": 26.46,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "image"
+              }
+            ],
+            "value": "icon: video player icon"
+          },
+          {
+            "type": "text",
+            "md": "Resources and Educational Videos designed to increase investor awareness.",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 206.25,
+                "w": 243.36,
+                "h": 28.03,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 72,
+                "label": "text"
+              }
+            ],
+            "value": "Resources and Educational Videos designed to increase investor awareness."
+          },
+          {
+            "type": "text",
+            "md": "icon: megaphone icon",
+            "bbox": [
+              {
+                "x": 371.28,
+                "y": 260.82,
+                "w": 120.12,
+                "h": 213.3,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "image"
+              }
+            ],
+            "value": "icon: megaphone icon"
+          },
+          {
+            "type": "text",
+            "md": "Unbiased, Objective and Trusted Source of Investment Awareness",
+            "bbox": [
+              {
+                "x": 56.94,
+                "y": 245.01,
+                "w": 316.73,
+                "h": 27.15,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 61,
+                "label": "text"
+              }
+            ],
+            "value": "Unbiased, Objective and Trusted Source of Investment Awareness"
+          },
+          {
+            "type": "text",
+            "md": "icon: magnifying glass icon",
+            "bbox": [
+              {
+                "x": 55.38,
+                "y": 282.42,
+                "w": 24.96,
+                "h": 26.46,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "image"
+              }
+            ],
+            "value": "icon: magnifying glass icon"
+          },
+          {
+            "type": "text",
+            "md": "Reliable and essential insights into the securities market.",
+            "bbox": [
+              {
+                "x": 58.5,
+                "y": 282.56,
+                "w": 282.51,
+                "h": 28.27,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 58,
+                "label": "text"
+              }
+            ],
+            "value": "Reliable and essential insights into the securities market."
+          },
+          {
+            "type": "text",
+            "md": "icon: clock icon",
+            "bbox": [
+              {
+                "x": 55.38,
+                "y": 320.22,
+                "w": 25.74,
+                "h": 27.54,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "image"
+              }
+            ],
+            "value": "icon: clock icon"
+          },
+          {
+            "type": "text",
+            "md": "Vital for young investors, who are at the beginning of their financial journey",
+            "bbox": [
+              {
+                "x": 87.75,
+                "y": 320.1,
+                "w": 209.14,
+                "h": 30.36,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 77,
+                "label": "text"
+              }
+            ],
+            "value": "Vital for young investors, who are at the beginning of their financial journey"
+          },
+          {
+            "type": "text",
+            "md": "icon: calculator icon",
+            "bbox": [
+              {
+                "x": 54.6,
+                "y": 358.56,
+                "w": 26.52,
+                "h": 26.46,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "image"
+              }
+            ],
+            "value": "icon: calculator icon"
+          },
+          {
+            "type": "text",
+            "md": "Access a range of Financial Tools and Calculators,",
+            "bbox": [
+              {
+                "x": 88.14,
+                "y": 368.28,
+                "w": 256.62,
+                "h": 13.5,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "Access a range of Financial Tools and Calculators,"
+          },
+          {
+            "type": "text",
+            "md": "icon: health check icon",
+            "bbox": [
+              {
+                "x": 55.38,
+                "y": 394.74,
+                "w": 25.74,
+                "h": 24.3,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 22,
+                "label": "image"
+              }
+            ],
+            "value": "icon: health check icon"
+          },
+          {
+            "type": "text",
+            "md": "Do your Financial Health Check-up,",
+            "bbox": [
+              {
+                "x": 88.48,
+                "y": 401.04,
+                "w": 183.74,
+                "h": 14.22,
+                "confidence": 0.884,
+                "start_index": 0,
+                "end_index": 33,
+                "label": "text"
+              }
+            ],
+            "value": "Do your Financial Health Check-up,"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI Saa<sub>र</sub>thi Investor Education",
+            "value": "logo: SEBI Saa<sub>र</sub>thi Investor Education"
+          },
+          {
+            "type": "text",
+            "md": "code: SEBI Saa<sub>र</sub>thi app download QR code",
+            "bbox": [
+              {
+                "x": 580.13,
+                "y": 182.36,
+                "w": 34.13,
+                "h": 9.02,
+                "confidence": 0.1,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "code: SEBI Saa<sub>र</sub>thi app download QR code"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI Saa<sub>र</sub>thi app download QR code with App Store and Google Play badges",
+            "bbox": [
+              {
+                "x": 489.84,
+                "y": 223.02,
+                "w": 134.94,
+                "h": 250.56,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 87,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI Saa<sub>र</sub>thi app download QR code with App Store and Google Play badges"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI Saa<sub>र</sub>thi app home screen showing Money Matters, SIP Calculator, and investment guides",
+            "bbox": [
+              {
+                "x": 499.98,
+                "y": 401.22,
+                "w": 31.98,
+                "h": 32.4,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 111,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI Saa<sub>र</sub>thi app home screen showing Money Matters, SIP Calculator, and investment guides"
+          },
+          {
+            "type": "text",
+            "md": "*Empower yourself in the world of investing*",
+            "bbox": [
+              {
+                "x": 53.14,
+                "y": 430.54,
+                "w": 241.31,
+                "h": 27.79,
+                "confidence": 0.969,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "text"
+              }
+            ],
+            "value": "Empower yourself in the world of investing"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | 17",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.37,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | 17",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.73,
+                    "h": 7.02,
+                    "confidence": 0.938,
+                    "start_index": 44,
+                    "end_index": 45,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 17"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **New SEBI Investor Website**",
+            "bbox": [
+              {
+                "x": 56.94,
+                "y": 27.0,
+                "w": 392.02,
+                "h": 27.65,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "New SEBI Investor Website"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 681.72,
+                "y": 12.42,
+                "w": 85.8,
+                "h": 44.82,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat",
+            "bbox": [
+              {
+                "x": 50.7,
+                "y": 98.82,
+                "w": 90.48,
+                "h": 40.5,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI हर निवेशक की ताकत Har Investor Ki Taaqat"
+          },
+          {
+            "type": "text",
+            "md": "<u>**https://investor.sebi.gov.in**</u>",
+            "bbox": [
+              {
+                "x": 454.35,
+                "y": 109.95,
+                "w": 274.95,
+                "h": 26.33,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "text"
+              }
+            ],
+            "value": "<u>https://investor.sebi.gov.in</u>"
+          },
+          {
+            "type": "text",
+            "md": "icon: hand holding a coin with dollar sign",
+            "bbox": [
+              {
+                "x": 51.48,
+                "y": 157.68,
+                "w": 47.58,
+                "h": 37.8,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 41,
+                "label": "image"
+              }
+            ],
+            "value": "icon: hand holding a coin with dollar sign"
+          },
+          {
+            "type": "text",
+            "md": "Dive into Money Matters to grasp Personal Finance concepts.",
+            "bbox": [
+              {
+                "x": 108.23,
+                "y": 162.37,
+                "w": 217.67,
+                "h": 37.05,
+                "confidence": 1.0,
+                "start_index": 0,
+                "end_index": 58,
+                "label": "text"
+              }
+            ],
+            "value": "Dive into Money Matters to grasp Personal Finance concepts."
+          },
+          {
+            "type": "text",
+            "md": "icon: stack of books",
+            "bbox": [
+              {
+                "x": 50.7,
+                "y": 221.4,
+                "w": 47.58,
+                "h": 38.88,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "image"
+              }
+            ],
+            "value": "icon: stack of books"
+          },
+          {
+            "type": "text",
+            "md": "Educational Resources, related to investments , including securities market",
+            "bbox": [
+              {
+                "x": 107.98,
+                "y": 228.19,
+                "w": 218.16,
+                "h": 54.37,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 74,
+                "label": "text"
+              }
+            ],
+            "value": "Educational Resources, related to investments , including securities market"
+          },
+          {
+            "type": "text",
+            "md": "icon: calculator",
+            "bbox": [
+              {
+                "x": 50.7,
+                "y": 157.14,
+                "w": 51.48,
+                "h": 270.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 15,
+                "label": "image"
+              }
+            ],
+            "value": "icon: calculator"
+          },
+          {
+            "type": "text",
+            "md": "Access a range of Financial Tools and Calculators.",
+            "bbox": [
+              {
+                "x": 107.49,
+                "y": 311.32,
+                "w": 244.48,
+                "h": 37.31,
+                "confidence": 0.947,
+                "start_index": 0,
+                "end_index": 49,
+                "label": "text"
+              }
+            ],
+            "value": "Access a range of Financial Tools and Calculators."
+          },
+          {
+            "type": "text",
+            "md": "icon: heart with dollar sign and heartbeat line",
+            "value": "icon: heart with dollar sign and heartbeat line"
+          },
+          {
+            "type": "text",
+            "md": "Evaluate your Financial Health with the easy check.",
+            "bbox": [
+              {
+                "x": 107.98,
+                "y": 376.42,
+                "w": 229.13,
+                "h": 36.68,
+                "confidence": 0.893,
+                "start_index": 0,
+                "end_index": 50,
+                "label": "text"
+              }
+            ],
+            "value": "Evaluate your Financial Health with the easy check."
+          },
+          {
+            "type": "text",
+            "md": "icon: downward arrow",
+            "bbox": [
+              {
+                "x": 329.16,
+                "y": 378.0,
+                "w": 127.92,
+                "h": 94.5,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 19,
+                "label": "image"
+              }
+            ],
+            "value": "icon: downward arrow"
+          },
+          {
+            "type": "text",
+            "md": "**Join on a journey of informed decision-making and confident participation in the securities market.**",
+            "bbox": [
+              {
+                "x": 58.26,
+                "y": 432.73,
+                "w": 257.64,
+                "h": 27.35,
+                "confidence": 0.84,
+                "start_index": 0,
+                "end_index": 102,
+                "label": "text"
+              }
+            ],
+            "value": "Join on a journey of informed decision-making and confident participation in the securities market."
+          },
+          {
+            "type": "heading",
+            "md": "## UNLOCK THE **WEALTH** OF **KNOWLEDGE** AT THE SEBI INVESTOR WEBSITE",
+            "bbox": [
+              {
+                "x": 365.87,
+                "y": 154.08,
+                "w": 340.76,
+                "h": 43.14,
+                "confidence": 0.947,
+                "start_index": 0,
+                "end_index": 69,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "UNLOCK THE WEALTH OF KNOWLEDGE AT THE SEBI INVESTOR WEBSITE"
+          },
+          {
+            "type": "text",
+            "md": "*Empower yourself in the world of investing*",
+            "bbox": [
+              {
+                "x": 399.75,
+                "y": 202.59,
+                "w": 274.71,
+                "h": 28.53,
+                "confidence": 0.719,
+                "start_index": 0,
+                "end_index": 43,
+                "label": "text"
+              }
+            ],
+            "value": "Empower yourself in the world of investing"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: SEBI investor website on a computer monitor",
+            "bbox": [
+              {
+                "x": 49.92,
+                "y": 98.82,
+                "w": 301.08,
+                "h": 40.5,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 54,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: SEBI investor website on a computer monitor"
+          },
+          {
+            "type": "text",
+            "md": "icon: QR code for visiting the SEBI investor website",
+            "bbox": [
+              {
+                "x": 594.36,
+                "y": 385.56,
+                "w": 140.4,
+                "h": 86.4,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 51,
+                "label": "image"
+              }
+            ],
+            "value": "icon: QR code for visiting the SEBI investor website"
+          },
+          {
+            "type": "text",
+            "md": "**TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE**",
+            "bbox": [
+              {
+                "x": 632.53,
+                "y": 274.51,
+                "w": 67.76,
+                "h": 26.08,
+                "confidence": 0.8,
+                "start_index": 0,
+                "end_index": 55,
+                "label": "text"
+              }
+            ],
+            "value": "TO VISIT THE SEBI INVESTOR WEBSITE, SCAN THE QR CODE"
+          },
+          {
+            "type": "text",
+            "md": "screenshot: Laptop, smartphone and tablet showing the SEBI investor website",
+            "bbox": [
+              {
+                "x": 631.8,
+                "y": 305.1,
+                "w": 79.56,
+                "h": 69.12,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 74,
+                "label": "image"
+              }
+            ],
+            "value": "screenshot: Laptop, smartphone and tablet showing the SEBI investor website"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **18**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.75,
+                "w": 715.31,
+                "h": 17.28
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **18**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.51,
+                    "y": 503.75,
+                    "w": 9.67,
+                    "h": 7.2,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 18"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 680.16,
+                "y": 11.88,
+                "w": 87.36,
+                "h": 46.98,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **Thank You**",
+            "bbox": [
+              {
+                "x": 247.26,
+                "y": 221.94,
+                "w": 240.61,
+                "h": 42.78,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "Thank You"
+          },
+          {
+            "type": "footer",
+            "md": "<u>***https://investor.sebi.gov.in***</u> | **19**",
+            "bbox": [
+              {
+                "x": 39.87,
+                "y": 503.68,
+                "w": 715.36,
+                "h": 17.35
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "<u>***https://investor.sebi.gov.in***</u> | **19**",
+                "bbox": [
+                  {
+                    "x": 39.87,
+                    "y": 507.65,
+                    "w": 175.26,
+                    "h": 13.38,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "footer"
+                  },
+                  {
+                    "x": 745.19,
+                    "y": 503.68,
+                    "w": 10.04,
+                    "h": 7.27,
+                    "confidence": 0.938,
+                    "start_index": 46,
+                    "end_index": 49,
+                    "label": "footer"
+                  }
+                ],
+                "value": "<u>https://investor.sebi.gov.in</u> | 19"
+              }
+            ]
+          }
+        ],
+        "page_width": 780.0,
+        "page_height": 540.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 0.5,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 0.777,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 0.755,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 0.92,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 0.747,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 0.768,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 0.883,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 0.822,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 0.804,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 0.949,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 0.953,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 0.892,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 0.677,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 0.851,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 0.915,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 0.698,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 17,
+        "confidence": 0.666,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 18,
+        "confidence": 0.598,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 19,
+        "confidence": 0.678,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-12-07T20:36:58.051536Z",
+      "throttled_at": null,
+      "running_at": "2026-12-07T20:36:58.334352Z",
+      "completed_at": "2026-12-07T20:37:01.056657Z",
+      "failed_at": null,
+      "cancelled_at": null
+    }
+  },
+  "raw_parameters": null,
+  "debug": null
+}

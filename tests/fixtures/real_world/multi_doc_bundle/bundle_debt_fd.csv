@@ -1,0 +1,4 @@
+asset_type,identifier,category_or_sector,units,buy_price_or_rate,buy_date,current_value
+FD,ABC-BANK-FD-00X184,Fixed Deposit,250000,7.10,2024-12-10,285000
+FD,XYZ-BANK-FD-00X295,Fixed Deposit,150000,6.75,2025-03-01,162000
+Govt Security,SGBSEP31II-GB,Sovereign Gold Bond,10,5000,2023-09-20,60000

@@ -1,0 +1,2758 @@
+{
+  "job": {
+    "user_metadata": null,
+    "id": "pjb-p9xk841yt1rvd66wnwe34vomjb2m",
+    "created_at": "2026-12-07T20:40:25.970393Z",
+    "updated_at": "2026-12-07T20:40:31.385382Z",
+    "project_id": "78338161-4d49-40f7-ab32-5547a94f8baa",
+    "status": "COMPLETED",
+    "error_message": null,
+    "name": "mutual-funds-for-beginners.pdf",
+    "tier": "cost_effective",
+    "usage": {
+      "credits": 69.0
+    }
+  },
+  "result_content_metadata": null,
+  "text": null,
+  "markdown": {
+    "pages": [
+      {
+        "page_number": 1,
+        "markdown": "logo: SEBI\n\n# **MUTUAL FUNDS: BEGINNERS**",
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "markdown": "# **OVERCOMING COMMON MONEY MISTAKES**\n\nflow_chart: Overcoming common money mistakes diagram\n\n```mermaid\nflowchart LR\n    A[\"Evaluate risk taking ability\"]\n    B[\"Identify needs and goals\"]\n    C[\"Know your financial situation\"]\n    D[\"Your ability to give time\"]\n    E[\"Invest in what you understand\"]\n    A --> D\n    B --> E\n    C --> E\n```\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "markdown": "# **WHY YOU SHOULD INVEST YOUR MONEY?**\n\nlogo: Inflation illustration with rising arrow and icons for food, fuel, and currency\n\n**Inflation**\n\nicon: Tax money bag illustration\n\n**Taxes**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "markdown": "# SOME SMART INVESTING TIPS\n\n- **Do asset allocation**\n- **Diversify your investments across financial products**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "markdown": "# **BASICS OF FINANCIAL INVESTMENTS**\n\n- **Equity**\n- **Debt**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "markdown": "<table><thead><tr><th>You own this</th><th>You owe this</th><th>Protection</th></tr></thead><tbody><tr><td>Equity</td><td>Debt or fixed income</td><td>Life insurance</td></tr><tr><td>Real estate</td><td>Government bonds</td><td>Health insurance</td></tr><tr><td>Gold</td><td>Small savings schemes like PPF, Senior Citizen Savings Schemes</td><td>Motor insurance</td></tr><tr><td>Equity oriented mutual funds</td><td>Debt oriented mutual funds</td><td>Other insurance</td></tr></tbody></table>\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "markdown": "# **WHY LOOK AT MUTUAL FUNDS**\n\n**Invest across asset classes**\n\n**Professionals and experts manage your money**\n\n**Transparent**\n\n**Convenient and flexible**\n\n**Low cost**\n\n**Liquidity**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "markdown": "# **MORE ABOUT MUTUAL FUNDS**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "markdown": "# **TYPE BASED ON ASSETS**\n\n- **Equity funds**\n- **Debt funds**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "markdown": "# **TYPE BASED ON STRUCTURE**\n\n- **Open end**\n- **Close end**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "markdown": "# **TYPE BASED ON FUND MANAGEMENT STYLE**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "markdown": "# **ACTIVE FUNDS**\n\n- Fund manager has a flexibility to choose where to invest\n- Fund manager can alter the composition of portfolio as and when necessary\n- Actively managed funds constantly seek investments opportunities to try to achieve better-than-average returns\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "markdown": "# **PASSIVE FUNDS**\n\n- Passively managed funds buy into the shares that comprise a specific index\n- The weightage of each asset in the portfolio is the same as the weightage assigned to it in that index\n- The performance of such a fund is largely determined by the markets\n- Two kinds of passive funds – index funds and ETFs\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "markdown": "# **HOW DO MUTUAL FUNDS WORK?**\n\n- Concept of NFO\n- Interests of mutual funds to make money for you\n- Who can run a mutual fund business?\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "markdown": "# **ARE MUTUAL FUNDS SAFE?**\n\n- Can a mutual fund run away with your money?\n- Will you get guaranteed returns?\n- What are market risks?\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "markdown": "# **DIRECT OR REGULAR PLAN**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "markdown": "# **DIRECT PLAN**\n\n## **PROS**\n\n- Offer higher returns compared to regular plans\n\n## **CONS**\n\n- No access to expert advice\n- No help in completing investment formalities\n- You will have to monitor it\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "markdown": "# **REGULAR PLAN**\n\n## **PROS**\n\n- Handholding by distributors\n- One touch point for all mutual fund investments\n- Regular monitoring and review of mutual fund portfolio\n\n## **CONS**\n\n- Lower returns as compared to direct plans\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "markdown": "# **SIPs or LUMPSUM**\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "markdown": "# **SIPs**\n\n## **BENEFITS**\n\n- Convenient for salaried individual\n- Start with small amount\n- Offer flexibility\n- No need to worry about timing\n- Rupee cost averaging\n\n## **DRAWBACK**\n\n- Penalty if SIP fails\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "markdown": "# **LUMPSUM**\n\n## **BENEFITS**\n\n- Convenient for investors with irregular income flow\n- Flexibility in investment\n\n## **DRAWBACK**\n\n- Exposed to risk of buying at a single go\n\nlogo: SBI",
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "markdown": "# **TO SUM UP**\n\n- Beware of making common mistakes like not evaluating your risk taking ability or not identifying your goals\n- You should invest in an instrument which can deliver better inflation and tax adjusted returns\n- Don’t forget to do asset allocation and diversification\n- Mutual funds invest across asset classes with benefits like professional fund management and transparency\n- Direct plans are good for investors who have knowledge and time\n- Regular plans are ideal for people who need hand holding\n- SIPs allow you to invest in mutual funds periodically\n\nlogo: SEBI",
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "markdown": "# **THANK YOU**\n\nlogo: SBI",
+        "success": true
+      }
+    ]
+  },
+  "items": {
+    "pages": [
+      {
+        "page_number": 1,
+        "items": [
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          },
+          {
+            "type": "heading",
+            "md": "# **MUTUAL FUNDS: BEGINNERS**",
+            "bbox": [
+              {
+                "x": 313.92,
+                "y": 383.09,
+                "w": 810.1,
+                "h": 38.45,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "MUTUAL FUNDS: BEGINNERS"
+          },
+          {
+            "type": "image",
+            "md": "",
+            "bbox": [
+              {
+                "x": 613.44,
+                "y": 53.46,
+                "w": 213.12,
+                "h": 93.15,
+                "confidence": 0.9,
+                "label": "image"
+              }
+            ],
+            "caption": "",
+            "url": ""
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 2,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **OVERCOMING COMMON MONEY MISTAKES**",
+            "bbox": [
+              {
+                "x": 377.28000000000003,
+                "y": 54.27,
+                "w": 685.4399999999999,
+                "h": 88.29,
+                "confidence": 0.87,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "OVERCOMING COMMON MONEY MISTAKES"
+          },
+          {
+            "type": "text",
+            "md": "flow_chart: Overcoming common money mistakes diagram",
+            "bbox": [
+              {
+                "x": 903.97,
+                "y": 46.35,
+                "w": 169.0,
+                "h": 49.0,
+                "confidence": 0.919,
+                "start_index": 0,
+                "end_index": 51,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "flow_chart: Overcoming common money mistakes diagram"
+          },
+          {
+            "type": "code",
+            "md": "```mermaid\nflowchart LR\n    A[\"Evaluate risk taking ability\"]\n    B[\"Identify needs and goals\"]\n    C[\"Know your financial situation\"]\n    D[\"Your ability to give time\"]\n    E[\"Invest in what you understand\"]\n    A --> D\n    B --> E\n    C --> E\n```",
+            "bbox": [
+              {
+                "x": 282.24,
+                "y": 229.23,
+                "w": 901.44,
+                "h": 466.56,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 247,
+                "label": "image"
+              }
+            ],
+            "value": "flowchart LR\n    A[\"Evaluate risk taking ability\"]\n    B[\"Identify needs and goals\"]\n    C[\"Know your financial situation\"]\n    D[\"Your ability to give time\"]\n    E[\"Invest in what you understand\"]\n    A --> D\n    B --> E\n    C --> E",
+            "language": "mermaid"
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 136.8,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 3,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **WHY YOU SHOULD INVEST YOUR MONEY?**",
+            "bbox": [
+              {
+                "x": 434.88,
+                "y": 88.57,
+                "w": 567.27,
+                "h": 84.93,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 38,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "WHY YOU SHOULD INVEST YOUR MONEY?"
+          },
+          {
+            "type": "text",
+            "md": "logo: Inflation illustration with rising arrow and icons for food, fuel, and currency",
+            "bbox": [
+              {
+                "x": 344.16,
+                "y": 298.89,
+                "w": 288.0,
+                "h": 243.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 84,
+                "label": "image"
+              }
+            ],
+            "value": "logo: Inflation illustration with rising arrow and icons for food, fuel, and currency"
+          },
+          {
+            "type": "text",
+            "md": "**Inflation**",
+            "bbox": [
+              {
+                "x": 350.4,
+                "y": 483.63,
+                "w": 276.68,
+                "h": 51.64,
+                "confidence": 0.528,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "text"
+              }
+            ],
+            "value": "Inflation"
+          },
+          {
+            "type": "text",
+            "md": "icon: Tax money bag illustration",
+            "bbox": [
+              {
+                "x": 882.72,
+                "y": 300.51,
+                "w": 204.48,
+                "h": 239.76,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 31,
+                "label": "image"
+              }
+            ],
+            "value": "icon: Tax money bag illustration"
+          },
+          {
+            "type": "text",
+            "md": "**Taxes**",
+            "bbox": [
+              {
+                "x": 889.77,
+                "y": 489.29,
+                "w": 192.78,
+                "h": 45.98,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "text"
+              }
+            ],
+            "value": "Taxes"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 4,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# SOME SMART INVESTING TIPS",
+            "bbox": [
+              {
+                "x": 403.2,
+                "y": 88.57,
+                "w": 629.75,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SOME SMART INVESTING TIPS"
+          },
+          {
+            "type": "list",
+            "md": "* **Do asset allocation**\n* **Diversify your investments across financial products**",
+            "bbox": [
+              {
+                "x": 349.92,
+                "y": 266.58,
+                "w": 669.88,
+                "h": 187.8,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Do asset allocation**",
+                "bbox": [
+                  {
+                    "x": 351.36,
+                    "y": 266.58,
+                    "w": 388.01,
+                    "h": 28.58,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  }
+                ],
+                "value": "Do asset allocation"
+              },
+              {
+                "type": "text",
+                "md": "**Diversify your investments across financial products**",
+                "bbox": [
+                  {
+                    "x": 349.92,
+                    "y": 369.14,
+                    "w": 669.88,
+                    "h": 85.24,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 55,
+                    "label": "text"
+                  }
+                ],
+                "value": "Diversify your investments across financial products"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 5,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **BASICS OF FINANCIAL INVESTMENTS**",
+            "bbox": [
+              {
+                "x": 333.8,
+                "y": 88.57,
+                "w": 775.18,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 36,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "BASICS OF FINANCIAL INVESTMENTS"
+          },
+          {
+            "type": "list",
+            "md": "* **Equity**\n* **Debt**",
+            "bbox": [
+              {
+                "x": 386.17,
+                "y": 266.58,
+                "w": 119.05,
+                "h": 131.16,
+                "confidence": 0.581,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Equity**",
+                "bbox": [
+                  {
+                    "x": 386.17,
+                    "y": 266.58,
+                    "w": 119.05,
+                    "h": 35.57,
+                    "confidence": 0.581,
+                    "start_index": 0,
+                    "end_index": 9,
+                    "label": "text"
+                  }
+                ],
+                "value": "Equity"
+              },
+              {
+                "type": "text",
+                "md": "**Debt**",
+                "bbox": [
+                  {
+                    "x": 386.17,
+                    "y": 370.76,
+                    "w": 89.45,
+                    "h": 26.98,
+                    "confidence": 0.581,
+                    "start_index": 0,
+                    "end_index": 7,
+                    "label": "text"
+                  }
+                ],
+                "value": "Debt"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 732.0,
+                "w": 96.63,
+                "h": 78.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 6,
+        "items": [
+          {
+            "type": "table",
+            "md": "| You own this                 | You owe this                                                   | Protection       |\n| ---------------------------- | -------------------------------------------------------------- | ---------------- |\n| Equity                       | Debt or fixed income                                           | Life insurance   |\n| Real estate                  | Government bonds                                               | Health insurance |\n| Gold                         | Small savings schemes like PPF, Senior Citizen Savings Schemes | Motor insurance  |\n| Equity oriented mutual funds | Debt oriented mutual funds                                     | Other insurance  |",
+            "bbox": [
+              {
+                "x": 151.2,
+                "y": 154.71,
+                "w": 1085.76,
+                "h": 468.99,
+                "confidence": 0.9,
+                "start_index": 0,
+                "end_index": 700,
+                "label": "table"
+              }
+            ],
+            "rows": [
+              [
+                "You own this",
+                "You owe this",
+                "Protection"
+              ],
+              [
+                "Equity",
+                "Debt or fixed income",
+                "Life insurance"
+              ],
+              [
+                "Real estate",
+                "Government bonds",
+                "Health insurance"
+              ],
+              [
+                "Gold",
+                "Small savings schemes like PPF, Senior Citizen Savings Schemes",
+                "Motor insurance"
+              ],
+              [
+                "Equity oriented mutual funds",
+                "Debt oriented mutual funds",
+                "Other insurance"
+              ]
+            ],
+            "html": "<table><thead><tr><th>You own this</th><th>You owe this</th><th>Protection</th></tr></thead><tbody><tr><td>Equity</td><td>Debt or fixed income</td><td>Life insurance</td></tr><tr><td>Real estate</td><td>Government bonds</td><td>Health insurance</td></tr><tr><td>Gold</td><td>Small savings schemes like PPF, Senior Citizen Savings Schemes</td><td>Motor insurance</td></tr><tr><td>Equity oriented mutual funds</td><td>Debt oriented mutual funds</td><td>Other insurance</td></tr></tbody></table>",
+            "csv": "\"You own this\",\"You owe this\",\"Protection\"\n\"Equity\",\"Debt or fixed income\",\"Life insurance\"\n\"Real estate\",\"Government bonds\",\"Health insurance\"\n\"Gold\",\"Small savings schemes like PPF, Senior Citizen Savings Schemes\",\"Motor insurance\"\n\"Equity oriented mutual funds\",\"Debt oriented mutual funds\",\"Other insurance\""
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 1231.2,
+                "y": 707.13,
+                "w": 138.24,
+                "h": 60.75,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 7,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **WHY LOOK AT MUTUAL FUNDS**",
+            "bbox": [
+              {
+                "x": 375.84,
+                "y": 88.57,
+                "w": 683.75,
+                "h": 28.89,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 29,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "WHY LOOK AT MUTUAL FUNDS"
+          },
+          {
+            "type": "text",
+            "md": "**Invest across asset classes**",
+            "bbox": [
+              {
+                "x": 540.0,
+                "y": 228.43,
+                "w": 334.42,
+                "h": 17.98,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "text"
+              }
+            ],
+            "value": "Invest across asset classes"
+          },
+          {
+            "type": "text",
+            "md": "**Professionals and experts manage your money**",
+            "bbox": [
+              {
+                "x": 419.04,
+                "y": 357.65,
+                "w": 594.72,
+                "h": 23.74,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 46,
+                "label": "text"
+              }
+            ],
+            "value": "Professionals and experts manage your money"
+          },
+          {
+            "type": "text",
+            "md": "**Transparent**",
+            "bbox": [
+              {
+                "x": 376.06,
+                "y": 490.01,
+                "w": 152.54,
+                "h": 21.43,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "Transparent"
+          },
+          {
+            "type": "text",
+            "md": "**Convenient and flexible**",
+            "bbox": [
+              {
+                "x": 830.14,
+                "y": 487.92,
+                "w": 297.36,
+                "h": 19.15,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 26,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "Convenient and flexible"
+          },
+          {
+            "type": "text",
+            "md": "**Low cost**",
+            "bbox": [
+              {
+                "x": 447.81,
+                "y": 620.59,
+                "w": 110.21,
+                "h": 16.97,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 11,
+                "label": "paragraph_title"
+              }
+            ],
+            "value": "Low cost"
+          },
+          {
+            "type": "text",
+            "md": "**Liquidity**",
+            "bbox": [
+              {
+                "x": 868.32,
+                "y": 618.5,
+                "w": 111.86,
+                "h": 23.71,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "text"
+              }
+            ],
+            "value": "Liquidity"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 729.0,
+                "w": 81.0,
+                "h": 81.0,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 8,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **MORE ABOUT MUTUAL FUNDS**",
+            "bbox": [
+              {
+                "x": 383.04,
+                "y": 365.08,
+                "w": 671.04,
+                "h": 28.91,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "MORE ABOUT MUTUAL FUNDS"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 9,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TYPE BASED ON ASSETS**",
+            "bbox": [
+              {
+                "x": 449.28,
+                "y": 88.57,
+                "w": 540.0,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 25,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "TYPE BASED ON ASSETS"
+          },
+          {
+            "type": "list",
+            "md": "* **Equity funds**\n* **Debt funds**",
+            "bbox": [
+              {
+                "x": 490.43,
+                "y": 229.02,
+                "w": 267.34,
+                "h": 130.89,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Equity funds**",
+                "bbox": [
+                  {
+                    "x": 490.43,
+                    "y": 229.02,
+                    "w": 267.34,
+                    "h": 35.57,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 15,
+                    "label": "text"
+                  }
+                ],
+                "value": "Equity funds"
+              },
+              {
+                "type": "text",
+                "md": "**Debt funds**",
+                "bbox": [
+                  {
+                    "x": 490.43,
+                    "y": 332.64,
+                    "w": 241.09,
+                    "h": 27.27,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 13,
+                    "label": "text"
+                  }
+                ],
+                "value": "Debt funds"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 10,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TYPE BASED ON STRUCTURE**",
+            "bbox": [
+              {
+                "x": 398.88,
+                "y": 88.57,
+                "w": 635.11,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 28,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "TYPE BASED ON STRUCTURE"
+          },
+          {
+            "type": "list",
+            "md": "* **Open end**\n* **Close end**",
+            "bbox": [
+              {
+                "x": 452.58,
+                "y": 268.2,
+                "w": 215.58,
+                "h": 129.69,
+                "confidence": 0.813,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "**Open end**",
+                "bbox": [
+                  {
+                    "x": 452.58,
+                    "y": 268.2,
+                    "w": 215.58,
+                    "h": 33.66,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 11,
+                    "label": "text"
+                  }
+                ],
+                "value": "Open end"
+              },
+              {
+                "type": "text",
+                "md": "**Close end**",
+                "bbox": [
+                  {
+                    "x": 452.58,
+                    "y": 370.76,
+                    "w": 215.58,
+                    "h": 27.13,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 12,
+                    "label": "text"
+                  }
+                ],
+                "value": "Close end"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 11,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TYPE BASED ON FUND MANAGEMENT STYLE**",
+            "bbox": [
+              {
+                "x": 466.56,
+                "y": 361.12,
+                "w": 499.45,
+                "h": 84.93,
+                "confidence": 0.938,
+                "start_index": 0,
+                "end_index": 40,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "TYPE BASED ON FUND MANAGEMENT STYLE"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 12,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **ACTIVE FUNDS**",
+            "bbox": [
+              {
+                "x": 552.96,
+                "y": 88.57,
+                "w": 328.61,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "ACTIVE FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Fund manager has a flexibility to choose where to invest\n* Fund manager can alter the composition of portfolio as and when necessary\n* Actively managed funds constantly seek investments opportunities to try to achieve better-than-average returns",
+            "bbox": [
+              {
+                "x": 218.88,
+                "y": 222.68,
+                "w": 1012.17,
+                "h": 307.59,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Fund manager has a flexibility to choose where to invest",
+                "bbox": [
+                  {
+                    "x": 221.95,
+                    "y": 222.68,
+                    "w": 960.29,
+                    "h": 31.55,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 55,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fund manager has a flexibility to choose where to invest"
+              },
+              {
+                "type": "text",
+                "md": "Fund manager can alter the composition of portfolio as and when necessary",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 314.62,
+                    "w": 1012.17,
+                    "h": 77.63,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 72,
+                    "label": "text"
+                  }
+                ],
+                "value": "Fund manager can alter the composition of portfolio as and when necessary"
+              },
+              {
+                "type": "text",
+                "md": "Actively managed funds constantly seek investments opportunities to try to achieve better-than-average returns",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 452.64,
+                    "w": 1003.68,
+                    "h": 77.63,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 109,
+                    "label": "text"
+                  }
+                ],
+                "value": "Actively managed funds constantly seek investments opportunities to try to achieve better-than-average returns"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 13,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **PASSIVE FUNDS**",
+            "bbox": [
+              {
+                "x": 545.6,
+                "y": 88.57,
+                "w": 349.65,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 18,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "PASSIVE FUNDS"
+          },
+          {
+            "type": "list",
+            "md": "* Passively managed funds buy into the shares that comprise a specific index\n* The weightage of each asset in the portfolio is the same as the weightage assigned to it in that index\n* The performance of such a fund is largely determined by the markets\n* Two kinds of passive funds – index funds and ETFs",
+            "bbox": [
+              {
+                "x": 218.88,
+                "y": 193.25,
+                "w": 1027.98,
+                "h": 445.42,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Passively managed funds buy into the shares that comprise a specific index",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 193.25,
+                    "w": 1014.28,
+                    "h": 77.31,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 73,
+                    "label": "text"
+                  }
+                ],
+                "value": "Passively managed funds buy into the shares that comprise a specific index"
+              },
+              {
+                "type": "text",
+                "md": "The weightage of each asset in the portfolio is the same as the weightage assigned to it in that index",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 331.28,
+                    "w": 994.05,
+                    "h": 77.51,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 101,
+                    "label": "text"
+                  }
+                ],
+                "value": "The weightage of each asset in the portfolio is the same as the weightage assigned to it in that index"
+              },
+              {
+                "type": "text",
+                "md": "The performance of such a fund is largely determined by the markets",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 469.3,
+                    "w": 1027.98,
+                    "h": 71.1,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 66,
+                    "label": "text"
+                  }
+                ],
+                "value": "The performance of such a fund is largely determined by the markets"
+              },
+              {
+                "type": "text",
+                "md": "Two kinds of passive funds – index funds and ETFs",
+                "bbox": [
+                  {
+                    "x": 218.88,
+                    "y": 607.32,
+                    "w": 856.02,
+                    "h": 31.35,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 48,
+                    "label": "text"
+                  }
+                ],
+                "value": "Two kinds of passive funds – index funds and ETFs"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 14,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **HOW DO MUTUAL FUNDS WORK?**",
+            "bbox": [
+              {
+                "x": 350.22,
+                "y": 88.57,
+                "w": 739.86,
+                "h": 28.89,
+                "confidence": 0.906,
+                "start_index": 0,
+                "end_index": 30,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "HOW DO MUTUAL FUNDS WORK?"
+          },
+          {
+            "type": "list",
+            "md": "* Concept of NFO\n* Interests of mutual funds to make money for you\n* Who can run a mutual fund business?",
+            "bbox": [
+              {
+                "x": 263.52,
+                "y": 193.55,
+                "w": 839.52,
+                "h": 208.84,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Concept of NFO",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 193.55,
+                    "w": 291.44,
+                    "h": 31.05,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 13,
+                    "label": "text"
+                  }
+                ],
+                "value": "Concept of NFO"
+              },
+              {
+                "type": "text",
+                "md": "Interests of mutual funds to make money for you",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 285.5,
+                    "w": 839.52,
+                    "h": 31.24,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 46,
+                    "label": "text"
+                  }
+                ],
+                "value": "Interests of mutual funds to make money for you"
+              },
+              {
+                "type": "text",
+                "md": "Who can run a mutual fund business?",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 377.24,
+                    "w": 656.06,
+                    "h": 25.15,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 34,
+                    "label": "text"
+                  }
+                ],
+                "value": "Who can run a mutual fund business?"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 15,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **ARE MUTUAL FUNDS SAFE?**",
+            "bbox": [
+              {
+                "x": 411.84,
+                "y": 88.57,
+                "w": 609.12,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "ARE MUTUAL FUNDS SAFE?"
+          },
+          {
+            "type": "list",
+            "md": "* Can a mutual fund run away with your money?\n* Will you get guaranteed returns?\n* What are market risks?",
+            "bbox": [
+              {
+                "x": 262.08,
+                "y": 204.46,
+                "w": 807.84,
+                "h": 209.13,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Can a mutual fund run away with your money?",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 204.46,
+                    "w": 806.4,
+                    "h": 33.68,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 42,
+                    "label": "text"
+                  }
+                ],
+                "value": "Can a mutual fund run away with your money?"
+              },
+              {
+                "type": "text",
+                "md": "Will you get guaranteed returns?",
+                "bbox": [
+                  {
+                    "x": 262.08,
+                    "y": 296.4,
+                    "w": 577.44,
+                    "h": 31.55,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 31,
+                    "label": "text"
+                  }
+                ],
+                "value": "Will you get guaranteed returns?"
+              },
+              {
+                "type": "text",
+                "md": "What are market risks?",
+                "bbox": [
+                  {
+                    "x": 263.52,
+                    "y": 388.44,
+                    "w": 410.9,
+                    "h": 25.15,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 21,
+                    "label": "text"
+                  }
+                ],
+                "value": "What are market risks?"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 16,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DIRECT OR REGULAR PLAN**",
+            "bbox": [
+              {
+                "x": 419.04,
+                "y": 388.86,
+                "w": 595.74,
+                "h": 28.89,
+                "confidence": 0.875,
+                "start_index": 0,
+                "end_index": 27,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "DIRECT OR REGULAR PLAN"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 17,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **DIRECT PLAN**",
+            "bbox": [
+              {
+                "x": 574.64,
+                "y": 88.57,
+                "w": 289.55,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 16,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "DIRECT PLAN"
+          },
+          {
+            "type": "heading",
+            "md": "## **PROS**",
+            "bbox": [
+              {
+                "x": 387.39,
+                "y": 247.43,
+                "w": 116.96,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "PROS"
+          },
+          {
+            "type": "list",
+            "md": "* Offer higher returns compared to regular plans",
+            "bbox": [
+              {
+                "x": 260.64,
+                "y": 329.2,
+                "w": 336.1,
+                "h": 112.53,
+                "confidence": 0.915,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Offer higher returns compared to regular plans",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 329.2,
+                    "w": 336.1,
+                    "h": 112.53,
+                    "confidence": 0.915,
+                    "start_index": 0,
+                    "end_index": 45,
+                    "label": "text"
+                  }
+                ],
+                "value": "Offer higher returns compared to regular plans"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **CONS**",
+            "bbox": [
+              {
+                "x": 946.08,
+                "y": 247.43,
+                "w": 124.52,
+                "h": 28.89,
+                "confidence": 0.528,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "CONS"
+          },
+          {
+            "type": "list",
+            "md": "* No access to expert advice\n* No help in completing investment formalities\n* You will have to monitor it",
+            "bbox": [
+              {
+                "x": 813.6,
+                "y": 329.2,
+                "w": 424.33,
+                "h": 148.89,
+                "confidence": 0.906,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "No access to expert advice",
+                "bbox": [
+                  {
+                    "x": 815.98,
+                    "y": 329.2,
+                    "w": 421.95,
+                    "h": 28.5,
+                    "confidence": 0.906,
+                    "start_index": 0,
+                    "end_index": 25,
+                    "label": "text"
+                  }
+                ],
+                "value": "No access to expert advice"
+              },
+              {
+                "type": "text",
+                "md": "No help in completing investment formalities",
+                "bbox": [
+                  {
+                    "x": 813.6,
+                    "y": 371.23,
+                    "w": 365.11,
+                    "h": 64.86,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 43,
+                    "label": "text"
+                  }
+                ],
+                "value": "No help in completing investment formalities"
+              },
+              {
+                "type": "text",
+                "md": "You will have to monitor it",
+                "bbox": [
+                  {
+                    "x": 813.6,
+                    "y": 455.23,
+                    "w": 420.07,
+                    "h": 22.86,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 26,
+                    "label": "text"
+                  }
+                ],
+                "value": "You will have to monitor it"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 18,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **REGULAR PLAN**",
+            "bbox": [
+              {
+                "x": 551.0,
+                "y": 88.57,
+                "w": 336.95,
+                "h": 28.89,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 17,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "REGULAR PLAN"
+          },
+          {
+            "type": "heading",
+            "md": "## **PROS**",
+            "bbox": [
+              {
+                "x": 364.95,
+                "y": 247.43,
+                "w": 116.96,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "PROS"
+          },
+          {
+            "type": "list",
+            "md": "* Handholding by distributors\n* One touch point for all mutual fund investments\n* Regular monitoring and review of mutual fund portfolio",
+            "bbox": [
+              {
+                "x": 259.2,
+                "y": 329.2,
+                "w": 409.54,
+                "h": 280.55,
+                "confidence": 0.844,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Handholding by distributors",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 329.2,
+                    "w": 269.38,
+                    "h": 64.89,
+                    "confidence": 0.844,
+                    "start_index": 0,
+                    "end_index": 26,
+                    "label": "text"
+                  }
+                ],
+                "value": "Handholding by distributors"
+              },
+              {
+                "type": "text",
+                "md": "One touch point for all mutual fund investments",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 413.23,
+                    "w": 408.1,
+                    "h": 64.86,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 46,
+                    "label": "text"
+                  }
+                ],
+                "value": "One touch point for all mutual fund investments"
+              },
+              {
+                "type": "text",
+                "md": "Regular monitoring and review of mutual fund portfolio",
+                "bbox": [
+                  {
+                    "x": 259.2,
+                    "y": 497.21,
+                    "w": 387.44,
+                    "h": 112.54,
+                    "confidence": 0.947,
+                    "start_index": 0,
+                    "end_index": 53,
+                    "label": "text"
+                  }
+                ],
+                "value": "Regular monitoring and review of mutual fund portfolio"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **CONS**",
+            "bbox": [
+              {
+                "x": 930.24,
+                "y": 247.43,
+                "w": 124.95,
+                "h": 28.89,
+                "confidence": 0.528,
+                "start_index": 0,
+                "end_index": 10,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "CONS"
+          },
+          {
+            "type": "list",
+            "md": "* Lower returns as compared to direct plans",
+            "bbox": [
+              {
+                "x": 813.6,
+                "y": 330.91,
+                "w": 404.23,
+                "h": 68.82,
+                "confidence": 0.969,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Lower returns as compared to direct plans",
+                "bbox": [
+                  {
+                    "x": 813.6,
+                    "y": 330.91,
+                    "w": 404.23,
+                    "h": 68.82,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 40,
+                    "label": "text"
+                  }
+                ],
+                "value": "Lower returns as compared to direct plans"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 19,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SIPs or LUMPSUM**",
+            "bbox": [
+              {
+                "x": 521.28,
+                "y": 388.86,
+                "w": 394.56,
+                "h": 28.89,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 20,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "SIPs or LUMPSUM"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 20,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **SIPs**",
+            "bbox": [
+              {
+                "x": 671.04,
+                "y": 88.57,
+                "w": 93.59,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "SIPs"
+          },
+          {
+            "type": "heading",
+            "md": "## **BENEFITS**",
+            "bbox": [
+              {
+                "x": 318.82,
+                "y": 247.43,
+                "w": 208.99,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "BENEFITS"
+          },
+          {
+            "type": "list",
+            "md": "* Convenient for salaried individual\n* Start with small amount\n* Offer flexibility\n* No need to worry about timing\n* Rupee cost averaging",
+            "bbox": [
+              {
+                "x": 259.2,
+                "y": 329.2,
+                "w": 391.09,
+                "h": 280.73,
+                "confidence": 0.79,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Convenient for salaried individual",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 329.2,
+                    "w": 371.71,
+                    "h": 64.89,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 33,
+                    "label": "text"
+                  }
+                ],
+                "value": "Convenient for salaried individual"
+              },
+              {
+                "type": "text",
+                "md": "Start with small amount",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 413.23,
+                    "w": 389.65,
+                    "h": 22.92,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 22,
+                    "label": "text"
+                  }
+                ],
+                "value": "Start with small amount"
+              },
+              {
+                "type": "text",
+                "md": "Offer flexibility",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 455.23,
+                    "w": 245.38,
+                    "h": 28.68,
+                    "confidence": 0.813,
+                    "start_index": 0,
+                    "end_index": 16,
+                    "label": "text"
+                  }
+                ],
+                "value": "Offer flexibility"
+              },
+              {
+                "type": "text",
+                "md": "No need to worry about timing",
+                "bbox": [
+                  {
+                    "x": 259.2,
+                    "y": 497.66,
+                    "w": 384.32,
+                    "h": 70.27,
+                    "confidence": 0.938,
+                    "start_index": 0,
+                    "end_index": 28,
+                    "label": "text"
+                  }
+                ],
+                "value": "No need to worry about timing"
+              },
+              {
+                "type": "text",
+                "md": "Rupee cost averaging",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 581.25,
+                    "w": 351.4,
+                    "h": 28.68,
+                    "confidence": 0.79,
+                    "start_index": 0,
+                    "end_index": 19,
+                    "label": "text"
+                  }
+                ],
+                "value": "Rupee cost averaging"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **DRAWBACK**",
+            "bbox": [
+              {
+                "x": 863.46,
+                "y": 247.43,
+                "w": 265.5,
+                "h": 28.89,
+                "confidence": 0.528,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "DRAWBACK"
+          },
+          {
+            "type": "list",
+            "md": "* Penalty if SIP fails",
+            "bbox": [
+              {
+                "x": 815.98,
+                "y": 329.2,
+                "w": 289.94,
+                "h": 28.68,
+                "confidence": 0.875,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Penalty if SIP fails",
+                "bbox": [
+                  {
+                    "x": 815.98,
+                    "y": 329.2,
+                    "w": 289.94,
+                    "h": 28.68,
+                    "confidence": 0.875,
+                    "start_index": 0,
+                    "end_index": 19,
+                    "label": "text"
+                  }
+                ],
+                "value": "Penalty if SIP fails"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 21,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **LUMPSUM**",
+            "bbox": [
+              {
+                "x": 610.16,
+                "y": 88.57,
+                "w": 218.42,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 12,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "LUMPSUM"
+          },
+          {
+            "type": "heading",
+            "md": "## **BENEFITS**",
+            "bbox": [
+              {
+                "x": 318.82,
+                "y": 247.43,
+                "w": 208.99,
+                "h": 28.89,
+                "confidence": 0.581,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "BENEFITS"
+          },
+          {
+            "type": "list",
+            "md": "* Convenient for investors with irregular income flow\n* Flexibility in investment",
+            "bbox": [
+              {
+                "x": 260.64,
+                "y": 329.2,
+                "w": 392.26,
+                "h": 154.71,
+                "confidence": 0.79,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Convenient for investors with irregular income flow",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 329.2,
+                    "w": 392.26,
+                    "h": 106.89,
+                    "confidence": 0.969,
+                    "start_index": 0,
+                    "end_index": 50,
+                    "label": "text"
+                  }
+                ],
+                "value": "Convenient for investors with irregular income flow"
+              },
+              {
+                "type": "text",
+                "md": "Flexibility in investment",
+                "bbox": [
+                  {
+                    "x": 260.64,
+                    "y": 455.23,
+                    "w": 385.09,
+                    "h": 28.68,
+                    "confidence": 0.79,
+                    "start_index": 0,
+                    "end_index": 24,
+                    "label": "text"
+                  }
+                ],
+                "value": "Flexibility in investment"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "heading",
+            "md": "## **DRAWBACK**",
+            "bbox": [
+              {
+                "x": 863.46,
+                "y": 247.43,
+                "w": 265.5,
+                "h": 28.89,
+                "confidence": 0.528,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 2,
+            "value": "DRAWBACK"
+          },
+          {
+            "type": "list",
+            "md": "* Exposed to risk of buying at a single go",
+            "bbox": [
+              {
+                "x": 813.6,
+                "y": 329.2,
+                "w": 402.61,
+                "h": 70.71,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Exposed to risk of buying at a single go",
+                "bbox": [
+                  {
+                    "x": 813.6,
+                    "y": 329.2,
+                    "w": 402.61,
+                    "h": 70.71,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 39,
+                    "label": "text"
+                  }
+                ],
+                "value": "Exposed to risk of buying at a single go"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 22,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **TO SUM UP**",
+            "bbox": [
+              {
+                "x": 593.28,
+                "y": 88.57,
+                "w": 247.59,
+                "h": 28.89,
+                "confidence": 0.844,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "paragraph_title"
+              }
+            ],
+            "level": 1,
+            "value": "TO SUM UP"
+          },
+          {
+            "type": "list",
+            "md": "* Beware of making common mistakes like not evaluating your risk taking ability or not identifying your goals\n* You should invest in an instrument which can deliver better inflation and tax adjusted returns\n* Don’t forget to do asset allocation and diversification\n* Mutual funds invest across asset classes with benefits like professional fund management and transparency\n* Direct plans are good for investors who have knowledge and time\n* Regular plans are ideal for people who need hand holding\n* SIPs allow you to invest in mutual funds periodically",
+            "bbox": [
+              {
+                "x": 240.48,
+                "y": 154.66,
+                "w": 964.58,
+                "h": 503.87,
+                "confidence": 1.0,
+                "label": "list"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "md": "Beware of making common mistakes like not evaluating your risk taking ability or not identifying your goals",
+                "bbox": [
+                  {
+                    "x": 240.48,
+                    "y": 154.66,
+                    "w": 964.58,
+                    "h": 55.94,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 106,
+                    "label": "text"
+                  }
+                ],
+                "value": "Beware of making common mistakes like not evaluating your risk taking ability or not identifying your goals"
+              },
+              {
+                "type": "text",
+                "md": "You should invest in an instrument which can deliver better inflation and tax adjusted returns",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 250.69,
+                    "w": 902.1,
+                    "h": 54.07,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 93,
+                    "label": "text"
+                  }
+                ],
+                "value": "You should invest in an instrument which can deliver better inflation and tax adjusted returns"
+              },
+              {
+                "type": "text",
+                "md": "Don’t forget to do asset allocation and diversification",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 346.42,
+                    "w": 627.42,
+                    "h": 22.3,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 54,
+                    "label": "text"
+                  }
+                ],
+                "value": "Don’t forget to do asset allocation and diversification"
+              },
+              {
+                "type": "text",
+                "md": "Mutual funds invest across asset classes with benefits like professional fund management and transparency",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 410.67,
+                    "w": 889.11,
+                    "h": 54.07,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 104,
+                    "label": "text"
+                  }
+                ],
+                "value": "Mutual funds invest across asset classes with benefits like professional fund management and transparency"
+              },
+              {
+                "type": "text",
+                "md": "Direct plans are good for investors who have knowledge and time",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 506.65,
+                    "w": 780.48,
+                    "h": 22.05,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 62,
+                    "label": "text"
+                  }
+                ],
+                "value": "Direct plans are good for investors who have knowledge and time"
+              },
+              {
+                "type": "text",
+                "md": "Regular plans are ideal for people who need hand holding",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 570.78,
+                    "w": 687.16,
+                    "h": 23.76,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 55,
+                    "label": "text"
+                  }
+                ],
+                "value": "Regular plans are ideal for people who need hand holding"
+              },
+              {
+                "type": "text",
+                "md": "SIPs allow you to invest in mutual funds periodically",
+                "bbox": [
+                  {
+                    "x": 241.92,
+                    "y": 634.74,
+                    "w": 618.94,
+                    "h": 23.79,
+                    "confidence": 1.0,
+                    "start_index": 0,
+                    "end_index": 52,
+                    "label": "text"
+                  }
+                ],
+                "value": "SIPs allow you to invest in mutual funds periodically"
+              }
+            ],
+            "ordered": false
+          },
+          {
+            "type": "text",
+            "md": "logo: SEBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 9,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SEBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      },
+      {
+        "page_number": 23,
+        "items": [
+          {
+            "type": "heading",
+            "md": "# **THANK YOU**",
+            "bbox": [
+              {
+                "x": 478.08,
+                "y": 332.93,
+                "w": 478.08,
+                "h": 52.06,
+                "confidence": 0.813,
+                "start_index": 0,
+                "end_index": 14,
+                "label": "doc_title"
+              }
+            ],
+            "level": 1,
+            "value": "THANK YOU"
+          },
+          {
+            "type": "text",
+            "md": "logo: SBI",
+            "bbox": [
+              {
+                "x": 0.0,
+                "y": 745.42,
+                "w": 176.12,
+                "h": 64.58,
+                "confidence": 0.5,
+                "start_index": 0,
+                "end_index": 8,
+                "label": "image"
+              }
+            ],
+            "value": "logo: SBI"
+          }
+        ],
+        "page_width": 1440.0,
+        "page_height": 810.0,
+        "success": true
+      }
+    ]
+  },
+  "metadata": {
+    "pages": [
+      {
+        "page_number": 1,
+        "confidence": 0.912,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 2,
+        "confidence": 0.614,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 3,
+        "confidence": 0.36,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 4,
+        "confidence": 0.614,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 5,
+        "confidence": 0.668,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 6,
+        "confidence": 0.288,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 7,
+        "confidence": 0.656,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 8,
+        "confidence": 0.522,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 9,
+        "confidence": 0.587,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 10,
+        "confidence": 0.585,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 11,
+        "confidence": 0.526,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 12,
+        "confidence": 0.586,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 13,
+        "confidence": 0.576,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 14,
+        "confidence": 0.633,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 15,
+        "confidence": 0.634,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 16,
+        "confidence": 0.697,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 17,
+        "confidence": 0.62,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 18,
+        "confidence": 0.604,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 19,
+        "confidence": 0.736,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 20,
+        "confidence": 0.616,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 21,
+        "confidence": 0.615,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 22,
+        "confidence": 0.587,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      },
+      {
+        "page_number": 23,
+        "confidence": 0.625,
+        "original_orientation_angle": 0,
+        "cost_optimized": false,
+        "triggered_auto_mode": false
+      }
+    ],
+    "document": {}
+  },
+  "forms": null,
+  "markdown_full": null,
+  "text_full": null,
+  "images_content_metadata": null,
+  "job_metadata": {
+    "state_transitions": {
+      "pending_at": "2026-12-07T20:40:25.962788Z",
+      "throttled_at": null,
+      "running_at": "2026-12-07T20:40:26.145093Z",
+      "completed_at": "2026-12-07T20:40:31.397953Z",
+      "failed_at": null,
+      "cancelled_at": null
+    }
+  },
+  "raw_parameters": null,
+  "debug": null
+}

@@ -1,0 +1,12 @@
+Statement Type,Consolidated Valuation
+Investor Name,Rohan Sharma
+PAN,ABCDE1234F
+Valuation Date,15-Nov-2026
+
+AMC Name,Scheme Name,ISIN,Folio No,Closing Units,NAV Date,NAV,Current Value,Cost Value
+PPFAS Mutual Fund,Parag Parikh Flexi Cap Fund - Direct Plan - Growth,INF000000A11,90012345/67,"1,205.500",15-Nov-2026,84.50,"1,01,864.75","90,000.00"
+HDFC Mutual Fund,HDFC Flexi Cap Fund - Direct Plan - Growth,INF000000B10,81234567/89,"1,650.000",15-Nov-2026,61.00,"1,00,650.00","94,000.00"
+Nippon India Mutual Fund,Nippon India Growth Mid Cap Fund - Direct Plan - Growth,INF000000C19,70045678/12,620.000,15-Nov-2026,180.00,"1,11,600.00","98,000.00"
+ICICI Prudential Mutual Fund,ICICI Prudential Liquid Fund - Direct Plan - Growth,INF000000D18,61239876/34,"2,000.000",15-Nov-2026,30.50,"61,000.00","60,000.00"
+SBI Mutual Fund,SBI Equity Hybrid Fund - Direct Plan - Growth,INF000000E17,52345678/90,"1,350.000",15-Nov-2026,85.00,"1,14,750.00","1,10,000.00"
+TOTAL,AMC subtotal,,,,,,"4,89,864.75","4,52,000.00"

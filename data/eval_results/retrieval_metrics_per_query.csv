@@ -1,0 +1,141 @@
+query_index,query,query_type,strategy,k,precision_at_k,recall_at_k,f1_at_k,map_at_k,mrr_at_k
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,dense,1,1.0,1.0,1.0,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,dense,3,0.3333333333333333,1.0,0.5,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,dense,5,0.2,1.0,0.33333333333333337,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,dense,10,0.1,1.0,0.18181818181818182,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,sparse,1,0.0,0.0,0.0,0.0,0.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,sparse,3,0.3333333333333333,1.0,0.5,0.5,0.5
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,sparse,5,0.2,1.0,0.33333333333333337,0.5,0.5
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,sparse,10,0.1,1.0,0.18181818181818182,0.5,0.5
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,hybrid,1,1.0,1.0,1.0,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,hybrid,3,0.3333333333333333,1.0,0.5,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,hybrid,5,0.2,1.0,0.33333333333333337,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,hybrid,10,0.1,1.0,0.18181818181818182,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,parent_child,1,1.0,1.0,1.0,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,parent_child,3,0.3333333333333333,1.0,0.5,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,parent_child,5,0.2,1.0,0.33333333333333337,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,parent_child,10,0.1,1.0,0.18181818181818182,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,tree,1,1.0,1.0,1.0,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,tree,3,0.3333333333333333,1.0,0.5,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,tree,5,0.2,1.0,0.33333333333333337,1.0,1.0
+1,What is the role of SEBI in protecting investors in India's securities markets?,factual,tree,10,0.1,1.0,0.18181818181818182,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,dense,1,1.0,0.5,0.6666666666666666,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,dense,3,0.3333333333333333,0.5,0.4,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,dense,5,0.2,0.5,0.28571428571428575,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,dense,10,0.1,0.5,0.16666666666666669,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,sparse,1,1.0,0.5,0.6666666666666666,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,sparse,3,0.3333333333333333,0.5,0.4,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,sparse,5,0.2,0.5,0.28571428571428575,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,sparse,10,0.1,0.5,0.16666666666666669,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,hybrid,1,1.0,0.5,0.6666666666666666,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,hybrid,3,0.3333333333333333,0.5,0.4,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,hybrid,5,0.2,0.5,0.28571428571428575,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,hybrid,10,0.1,0.5,0.16666666666666669,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,parent_child,1,1.0,0.5,0.6666666666666666,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,parent_child,3,0.3333333333333333,0.5,0.4,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,parent_child,5,0.2,0.5,0.28571428571428575,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,parent_child,10,0.1,0.5,0.16666666666666669,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,tree,1,1.0,0.5,0.6666666666666666,1.0,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,tree,3,0.3333333333333333,0.5,0.4,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,tree,5,0.2,0.5,0.28571428571428575,0.5,1.0
+2,"What minimum investment amount is required to start a systematic investment plan, and how often can contributions be made?",numerical,tree,10,0.1,0.5,0.16666666666666669,0.5,1.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,dense,1,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,dense,3,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,dense,5,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,dense,10,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,sparse,1,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,sparse,3,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,sparse,5,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,sparse,10,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,hybrid,1,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,hybrid,3,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,hybrid,5,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,hybrid,10,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,parent_child,1,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,parent_child,3,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,parent_child,5,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,parent_child,10,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,tree,1,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,tree,3,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,tree,5,0.0,0.0,0.0,0.0,0.0
+3,What steps should a first-time investor follow to apply for shares in an IPO?,procedural,tree,10,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,dense,1,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,dense,3,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,dense,5,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,dense,10,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,sparse,1,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,sparse,3,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,sparse,5,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,sparse,10,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,hybrid,1,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,hybrid,3,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,hybrid,5,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,hybrid,10,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,parent_child,1,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,parent_child,3,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,parent_child,5,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,parent_child,10,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,tree,1,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,tree,3,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,tree,5,0.0,0.0,0.0,0.0,0.0
+4,How should an investor's time horizon and risk tolerance influence the choice of investments?,contextual,tree,10,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,dense,1,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,dense,3,0.3333333333333333,1.0,0.5,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,dense,5,0.2,1.0,0.33333333333333337,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,dense,10,0.1,1.0,0.18181818181818182,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,sparse,1,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,sparse,3,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,sparse,5,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,sparse,10,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,hybrid,1,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,hybrid,3,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,hybrid,5,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,hybrid,10,0.1,1.0,0.18181818181818182,0.16666666666666666,0.16666666666666666
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,parent_child,1,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,parent_child,3,0.3333333333333333,1.0,0.5,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,parent_child,5,0.2,1.0,0.33333333333333337,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,parent_child,10,0.1,1.0,0.18181818181818182,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,tree,1,0.0,0.0,0.0,0.0,0.0
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,tree,3,0.3333333333333333,1.0,0.5,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,tree,5,0.2,1.0,0.33333333333333337,0.3333333333333333,0.3333333333333333
+5,How do equity mutual funds and debt mutual funds differ in risk and potential returns?,comparative,tree,10,0.1,1.0,0.18181818181818182,0.3333333333333333,0.3333333333333333
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,dense,1,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,dense,3,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,dense,5,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,dense,10,0.1,0.5,0.16666666666666669,0.0625,0.125
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,sparse,1,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,sparse,3,0.3333333333333333,0.5,0.4,0.16666666666666666,0.3333333333333333
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,sparse,5,0.2,0.5,0.28571428571428575,0.16666666666666666,0.3333333333333333
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,sparse,10,0.1,0.5,0.16666666666666669,0.16666666666666666,0.3333333333333333
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,hybrid,1,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,hybrid,3,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,hybrid,5,0.2,0.5,0.28571428571428575,0.125,0.25
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,hybrid,10,0.1,0.5,0.16666666666666669,0.125,0.25
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,parent_child,1,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,parent_child,3,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,parent_child,5,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,parent_child,10,0.1,0.5,0.16666666666666669,0.0625,0.125
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,tree,1,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,tree,3,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,tree,5,0.0,0.0,0.0,0.0,0.0
+6,"How do budgeting, emergency savings, insurance, and retirement planning work together in a household financial plan?",multi-section,tree,10,0.1,0.5,0.16666666666666669,0.0625,0.125
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,dense,1,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,dense,3,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,dense,5,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,dense,10,0.1,0.5,0.16666666666666669,0.0625,0.125
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,sparse,1,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,sparse,3,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,sparse,5,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,sparse,10,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,hybrid,1,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,hybrid,3,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,hybrid,5,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,hybrid,10,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,parent_child,1,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,parent_child,3,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,parent_child,5,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,parent_child,10,0.1,0.5,0.16666666666666669,0.0625,0.125
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,tree,1,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,tree,3,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,tree,5,0.0,0.0,0.0,0.0,0.0
+7,"Across the investor and capital-markets guides, how do the process for investing in an IPO and the risks of equity investing compare?",cross-document,tree,10,0.1,0.5,0.16666666666666669,0.0625,0.125
