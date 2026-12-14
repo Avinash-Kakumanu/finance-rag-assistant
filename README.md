@@ -7,11 +7,20 @@ or chat-only **spot checks**.
 
 ### What’s in this system
 
-- **Technical design:** The work is split across six specialists (Q&A, Portfolio, Goal, Tax, Market, News). An **orchestrator** routes each request; a **synthesizer** merges results when more than one specialist runs. Specialists use **typed tool contracts**. Session **memory** keeps per-agent history plus scoped portfolio, goal, and profile **context**. See `docs/technical-design.md`.
-- **Multi-step workflows, tool use, and failure modes:** Agents run **bounded tool loops**. If retrieval or a tool fails, the path **degrades safely** instead of crashing. **Numeric and citation** checks retry, then fall back to **deterministic** tool output. Unsafe or invalid input/output is **fail-closed**. See `docs/llmops-principles.md`.
-- **Accuracy and reliability:** Quality is measured with **evaluation sets** and **regression suites**, and reported as **defensible numbers** — Core **29/31 PASS**, Guardrails **6/6 PASS**, extraction accuracy 1.0, retrieval recall 0.778 / MRR 0.752, 477 automated tests / 90% coverage. **Cost and latency** are recorded per run. Scorecard: `data/eval_results/e2e_metrics_summary.csv`.
-- **Guardrails and human oversight:** Input and output guards cover **injection** and **PII**; **trade-order** requests are refused. Statement extraction **escalates to a person** (draft → confirm → verified holdings) before agents use the data. Answers stay checkable through **Sources** and **tool-tied numbers**, not “the model decided.” See `src/agents/guardrails.py`, `docs/portfolio-extraction-framework.md`.
-- **Document understanding:** Messy **CSV and PDF** statements are turned into **structured holdings** only after **human confirmation**. Agents consume **verified holdings**, not the raw extract. See `PORTFOLIO.md`.
+**Technical design**  
+Six specialists (Q&A, Portfolio, Goal, Tax, Market, News). Orchestrator routes; synthesizer merges when needed. Typed tool contracts. Session memory with scoped portfolio, goal, and profile context.
+
+**Workflows & failure modes**  
+Bounded tool loops. Safe degrade on retrieval/tool failure. Numeric and citation checks with deterministic fallback. Fail-closed input/output.
+
+**Accuracy & reliability**  
+Evaluation sets and regression suites with defensible numbers: Core 29/31 PASS · Guardrails 6/6 PASS · extraction 1.0 · recall 0.778 / MRR 0.752 · 477 tests / 90% coverage. Cost and latency recorded.
+
+**Guardrails & oversight**  
+Injection/PII guards. Trade-order refusal. Human confirm on statement extraction before agents use holdings. Sources and tool-tied numbers — checkable answers.
+
+**Document understanding**  
+Messy CSV/PDF → structured holdings only after human confirmation. Agents use verified holdings, not raw extract.
 
 ---
 
