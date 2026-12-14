@@ -8,19 +8,19 @@ or chat-only **spot checks**.
 ### What’s in this system
 
 **Technical design**  
-Six specialists handle different kinds of questions (Q&A, Portfolio, Goal, Tax, Market, News). An orchestrator decides who should run; when more than one runs, a synthesizer combines their answers. Each specialist talks to tools through fixed contracts, and the session keeps the right portfolio, goal, and profile context across turns.
+Six specialists handle different kinds of questions (Q&A, Portfolio, Goal, Tax, Market, News). An **orchestrator** decides who should run; when more than one runs, a **synthesizer** combines their answers. Each specialist talks to tools through **fixed contracts**, and the session keeps the right portfolio, goal, and profile **context** across turns.
 
 **Workflows & failure modes**  
-Agents can take several tool steps, but loops are capped. If retrieval or a tool fails, the system continues with a safe message instead of crashing. Numbers and citations are checked against tools or sources before the answer is finalized; bad or unsafe input and output are blocked.
+Agents can take several **tool steps**, but loops are capped. If retrieval or a tool fails, the system continues with a **safe message** instead of crashing. **Numbers and citations** are checked against tools or sources before the answer is finalized; bad or unsafe input and output are **blocked**.
 
 **Accuracy & reliability**  
-Quality is measured with evaluation sets and automated regression tests—not manual spot checks. Recorded scorecards, retrieval metrics, test coverage, and cost/latency live under `data/eval_results/` (details in Accuracy and reliability below).
+Quality is measured with **evaluation sets** and automated **regression tests**—not manual spot checks. Recorded **scorecards**, retrieval metrics, test coverage, and **cost/latency** live under `data/eval_results/` (details in Accuracy and reliability below).
 
 **Guardrails & oversight**  
-The system blocks prompt-injection patterns and raw PII, and refuses trade-order requests. Statement uploads are drafted first, then confirmed by a person, before agents use the holdings. Answers cite Sources or tool-backed figures so a reader can check them—not “the model decided.”
+The system blocks prompt-injection patterns and raw **PII**, and refuses **trade-order** requests. Statement uploads are drafted first, then **confirmed by a person**, before agents use the holdings. Answers cite **Sources** or tool-backed figures so a reader can check them—not “the model decided.”
 
 **Document understanding**  
-Messy CSV and PDF statements are turned into structured holdings only after human confirmation. Portfolio and Goal tools then use those verified holdings, not the raw extract.
+Messy **CSV and PDF** statements are turned into **structured holdings** only after **human confirmation**. Portfolio and Goal tools then use those **verified holdings**, not the raw extract.
 
 ---
 
